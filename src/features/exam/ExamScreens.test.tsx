@@ -119,8 +119,10 @@ describe('exam screens', () => {
     expect(screen.getByRole('timer')).toHaveTextContent('준비 2초')
     advanceSeconds(2)
     expect(screen.getByRole('timer')).toHaveTextContent('답변 15초')
+    expect(screen.queryByRole('heading', { name: '참고 답안' })).not.toBeInTheDocument()
     advanceSeconds(15)
     expect(screen.getByText(question!.question_zh)).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: '참고 답안' })).toBeInTheDocument()
   })
 
   it('runs Part 1 without preparation time and answers for 10 seconds', async () => {
@@ -190,8 +192,10 @@ describe('exam screens', () => {
     expect(screen.getByRole('timer')).toHaveTextContent('준비 30초')
     advanceSeconds(30)
     expect(screen.getByRole('timer')).toHaveTextContent('답변 90초')
+    expect(screen.queryByRole('heading', { name: '참고 답안' })).not.toBeInTheDocument()
     advanceSeconds(90)
     expect(screen.getByText('실전 답변 시간이 끝났습니다.')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: '참고 답안' })).toBeInTheDocument()
     expect(speechPlayer.play).not.toHaveBeenCalled()
     expect(screen.getByRole('link', { name: '다음 세트' })).toHaveAttribute(
       'href',

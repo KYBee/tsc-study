@@ -8,6 +8,8 @@ import { EmptyState } from '../../components/EmptyState'
 import { ErrorState } from '../../components/ErrorState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import type {
   InputLanguage,
   RecallMode,
@@ -323,6 +325,9 @@ function Part7StoryContent({
           <StoryGuidePanel
             guide={guide}
             onRequestReference={() => setReferencePreview(true)}
+          />
+          <ReferenceAnswerPanel
+            answer={findReferenceAnswer('visual_set', visualSetId)}
           />
           {referencePreview && guide && (
             <div

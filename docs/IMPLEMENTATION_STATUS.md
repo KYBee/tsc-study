@@ -173,6 +173,17 @@ RecallAttempt를 보존하며 검수 전용 DB에는 영향을 주지 않는다.
 원문 추천 답변 48개가 있지만 검수 전 출처 답변으로만 표시하며 내 답변으로
 자동 저장하거나 AI 결과로 취급하지 않는다.
 
+## 참고 답안
+
+`D-039`에 따라 프로젝트가 직접 쓴 참고 답안 205개를
+`data/working/reference-answers-v1/reference-answers.json`에 둔다. Part 1
+4개, Part 3 84개, Part 4 50개, Part 5 36개, Part 6 19개, Part 7 그림 세트
+12개다. 모두 `project_created`·`review_needed`이고 원어민·강사 검수 전이다.
+문제 상세, 복습의 답변 보기, 실전 모드 종료 화면, Part 7 세트·이야기 작성
+화면에서 접힌 `참고 답안`으로 표시하며 구조 라벨, 병음, 한국어 해석을 함께
+볼 수 있다. 실전 모드 진행 중에는 보이지 않는다. fixture의 `ModelAnswer`는
+계속 0개이고 내 답변으로 자동 저장하지 않는다.
+
 ## 검증
 
 전체 fixture 생성·검증, Python unittest, IndexedDB migration 테스트,
@@ -186,7 +197,7 @@ Vitest 170개, typecheck, lint, production build, `npm run check:data`와
 ## 알려진 제한
 
 - 50문제는 모두 raw/review_needed working 데이터이며 사람 검수 전이다.
-- 중국어·병음·한국어를 수정하지 않았고 `ModelAnswer`를 만들지 않았다.
+- 중국어·병음·한국어를 수정하지 않았고 fixture의 `ModelAnswer`를 만들지 않았다. 참고 답안 205개는 별도 데이터이며 검수 전이다.
 - 저장소 내부 AI 백엔드, 확정 공급자·모델과 자연스럽게·Level 8 확장 결과는 없다.
 - 강의 기반 가이드는 3급 과정 맥락의 기초 전략이며 Level 8 공식 기준이 아니다.
 - 개인 데이터는 현재 브라우저와 origin에 종속된다.

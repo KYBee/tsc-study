@@ -6,6 +6,8 @@ import { useAsyncData } from '../../app/useAsyncData'
 import { ErrorState } from '../../components/ErrorState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import type { Question, RecallResult } from '../../domain/entities'
 import { mapRecallResultToReviewStatus } from '../answer/part4AnswerDraft'
 import { ExamStage } from './ExamStage'
@@ -128,6 +130,9 @@ function QuestionExamContent({
               연습용으로 질문 다시 듣기
             </button>
           </section>
+          <ReferenceAnswerPanel
+            answer={findReferenceAnswer('question', question.question_id)}
+          />
           <section className="card">
             <h2>스스로 말하기 결과</h2>
             <div className="status-button-group">

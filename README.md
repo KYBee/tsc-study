@@ -169,7 +169,9 @@ mock이 처리한다. API key와 provider secret은 브라우저에 공개되는
 PracticeDraft와 원문을 유지하고 재시도할 수 있다. 성공 결과도 사용자가
 승인하기 전에는 UserAnswer로 저장하지 않는다. Part 2 추천 답변은
 `review_needed` 출처 자료로만 접어 표시한다. Part 7 StoryGuide는
-ModelAnswer가 아니며 자동 답변으로 저장하지 않는다. 이 저장소에는 별도 AI
+ModelAnswer가 아니며 자동 답변으로 저장하지 않는다. Part 1·3·4·5·6 문제와
+Part 7 그림 세트에는 프로젝트가 직접 쓴 검수 전 참고 답안 205개를 접힌
+`참고 답안`으로 함께 보여 준다(`D-039`). 공식 정답이나 등급 보장이 아니다. 이 저장소에는 별도 AI
 백엔드를 추가하지 않았고, 로그인·동기화와 reviewed 전체 데이터 연결도 아직
 구현하지 않았다.
 

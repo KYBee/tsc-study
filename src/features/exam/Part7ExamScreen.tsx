@@ -5,6 +5,8 @@ import { useAppDependencies } from '../../app/dependencies'
 import { useAsyncData } from '../../app/useAsyncData'
 import { ErrorState } from '../../components/ErrorState'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import { REVIEW_VISUAL_ASSETS_ENABLED } from '../../data/localVisualAssetUrl'
 import type { RecallResult } from '../../domain/entities'
 import { mapRecallResultToReviewStatus } from '../answer/part4AnswerDraft'
@@ -114,6 +116,9 @@ export function Part7ExamScreen() {
           <section className="card">
             <StoryGuidePanel guide={data.guide} />
           </section>
+          <ReferenceAnswerPanel
+            answer={findReferenceAnswer('visual_set', visualSetId)}
+          />
           <section className="card">
             <h2>스스로 말하기 결과</h2>
             <div className="status-button-group">

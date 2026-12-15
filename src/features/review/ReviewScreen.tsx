@@ -7,6 +7,7 @@ import { EmptyState } from '../../components/EmptyState'
 import { ErrorState } from '../../components/ErrorState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
 import { StatusBadge } from '../../components/StatusBadge'
 import type {
   LearningTargetType,
@@ -19,6 +20,7 @@ import type {
   VisualQuestion,
 } from '../../domain/entities'
 import { REVIEW_VISUAL_ASSETS_ENABLED } from '../../data/localVisualAssetUrl'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import { Part2VisualImage } from '../part2/Part2VisualImage'
 import { Part7VisualGallery } from '../part7/Part7VisualGallery'
 import type { ReviewFilter } from '../part/questionFilters'
@@ -433,6 +435,12 @@ export function ReviewScreen() {
   const currentReviewState =
     localReviewStates[current.targetId] ?? current.reviewState
   const revealed = revealedTargetId === current.targetId
+  const currentReferenceAnswer =
+    current.kind === 'text'
+      ? findReferenceAnswer('question', current.targetId)
+      : current.kind === 'story'
+        ? findReferenceAnswer('visual_set', current.targetId)
+        : undefined
 
   const saveReviewState = async (learningStatus: ReviewState['learning_status']) => {
     if (savingStatus) return
@@ -542,9 +550,16 @@ export function ReviewScreen() {
                 <p>{current.practiceDraft.original_input}</p>
               </div>
             ) : <EmptyState title="저장된 내 답변 없음" />}
-            {current.kind === 'text' && current.modelAnswers.length === 0 && (
-              <EmptyState title="아직 모범답안 없음" />
-            )}
+            {current.kind === 'text' &&
+              current.modelAnswers.length === 0 &&
+              !currentReferenceAnswer && (
+                <EmptyState title="아직 모범답안 없음" />
+              )}
+            <ReferenceAnswerPanel
+              key={`reference-${current.targetId}`}
+              answer={currentReferenceAnswer}
+              className="guide-details reference-answer-panel"
+            />
             {current.kind === 'visual' && (
               <p className="supporting-text">
                 원본 추천 답변은 문제 상세에서 참고할 수 있으며 내 암기 답변으로 자동 사용하지 않습니다.

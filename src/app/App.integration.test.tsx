@@ -414,7 +414,8 @@ describe('question and answer flow', () => {
 
     expect(await screen.findByRole('heading', { name: 'Part 5 문제' })).toBeInTheDocument()
     expect(screen.getByRole('region', { name: '답변 구성 힌트' })).toBeInTheDocument()
-    expect(screen.getByText('아직 모범답안 없음')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: '참고 답안' })).toBeInTheDocument()
+    expect(screen.queryByText('아직 모범답안 없음')).not.toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: '병음 숨기기' }))
     expect(screen.getByText('병음이 숨겨져 있습니다')).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: '한국어 숨기기' }))
@@ -534,7 +535,12 @@ describe('question and answer flow', () => {
       within(hint).getByText('25초: 직접 답변 + 이유 2개 + 경험/예시 + 결론'),
     ).toBeInTheDocument()
     expect(within(hint).queryByText('모범답안')).not.toBeInTheDocument()
-    expect(screen.getByText('아직 모범답안 없음')).toBeInTheDocument()
+    expect(screen.getByText(/검수된 모범답안은 아직 없습니다/)).toBeInTheDocument()
+    const reference = screen.getByRole('heading', { name: '참고 답안' }).closest('details')
+    expect(reference).not.toHaveAttribute('open')
+    expect(
+      within(reference as HTMLElement).getByText(/직접 쓴 검수 전 답안/),
+    ).toBeInTheDocument()
   })
 
   it('shows learner-facing working data status in direct answer and review contexts', async () => {
@@ -859,7 +865,8 @@ describe('review flow', () => {
 
     await user.click(screen.getByRole('button', { name: '답변 보기' }))
     expect(screen.getByText('저장된 내 답변 없음')).toBeInTheDocument()
-    expect(screen.getByText('아직 모범답안 없음')).toBeInTheDocument()
+    expect(screen.queryByText('아직 모범답안 없음')).not.toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: '참고 답안' })).toBeInTheDocument()
     await expect(userRepository.listReviewStates()).resolves.toEqual([])
 
     await user.click(screen.getByRole('button', { name: '헷갈림' }))
