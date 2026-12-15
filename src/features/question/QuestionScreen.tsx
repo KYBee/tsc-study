@@ -21,6 +21,7 @@ import { LoadingState } from '../../components/LoadingState'
 import { SimpleAnswerEditor } from '../../components/SimpleAnswerEditor'
 import { StatusBadge } from '../../components/StatusBadge'
 import type { StoredPracticeDraft } from '../../data/userDataRepository'
+import { isTextExamPart } from '../exam/examSession'
 import { pickRandomQuestion } from '../part/questionFilters'
 
 const DISPLAY_PREFERENCE_KEY = 'tsc-study:part4:question-language-display'
@@ -265,7 +266,7 @@ export function QuestionScreen() {
               답변 다듬기
             </Link>
           )}
-          {question.part === 3 && (
+          {isTextExamPart(question.part) && (
             <Link
               className="secondary-button"
               to={`/questions/${question.question_id}/exam`}

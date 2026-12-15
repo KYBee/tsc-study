@@ -1571,6 +1571,13 @@
   font-weight: 800;
 }
 
+.exam-question-text {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
 .exam-countdown strong {
   color: var(--accent);
   font-size: 1.35em;

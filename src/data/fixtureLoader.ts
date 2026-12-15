@@ -62,6 +62,7 @@ import {
   type Part4FullFixture,
   type TextPartsFixture,
 } from '../domain/validation'
+import { applyPinyinCorrections } from './pinyinCorrections'
 
 export const PART4_LEGACY_FIXTURE_DATASET_ID = manifest.dataset_id
 export const PART4_FIXTURE_DATASET_ID = fullManifest.dataset_id
@@ -72,14 +73,16 @@ export const PART7_VISUAL_FIXTURE_DATASET_ID = part7Manifest.dataset_id
 let cachedFixture: Part4Fixture | undefined
 
 export const loadPart4Fixture = (): Part4Fixture => {
-  cachedFixture ??= parsePart4Fixture({
-    questions,
-    answerPoints,
-    sources,
-    sourceReferences,
-    modelAnswers,
-    manifest,
-  })
+  cachedFixture ??= applyPinyinCorrections(
+    parsePart4Fixture({
+      questions,
+      answerPoints,
+      sources,
+      sourceReferences,
+      modelAnswers,
+      manifest,
+    }),
+  )
 
   return cachedFixture
 }
@@ -87,18 +90,20 @@ export const loadPart4Fixture = (): Part4Fixture => {
 let cachedFullFixture: Part4FullFixture | undefined
 
 export const loadPart4FullFixture = (): Part4FullFixture => {
-  cachedFullFixture ??= parsePart4FullFixture({
-    questions: fullQuestions,
-    answerPoints: fullAnswerPoints,
-    sources: fullSources,
-    sourceReferences: fullSourceReferences,
-    modelAnswers: fullModelAnswers,
-    partGuides: fullPartGuides,
-    learningExpressions: fullLearningExpressions,
-    practiceDrills: fullPracticeDrills,
-    courseInsights: fullCourseInsights,
-    manifest: fullManifest,
-  })
+  cachedFullFixture ??= applyPinyinCorrections(
+    parsePart4FullFixture({
+      questions: fullQuestions,
+      answerPoints: fullAnswerPoints,
+      sources: fullSources,
+      sourceReferences: fullSourceReferences,
+      modelAnswers: fullModelAnswers,
+      partGuides: fullPartGuides,
+      learningExpressions: fullLearningExpressions,
+      practiceDrills: fullPracticeDrills,
+      courseInsights: fullCourseInsights,
+      manifest: fullManifest,
+    }),
+  )
 
   return cachedFullFixture
 }
@@ -106,18 +111,20 @@ export const loadPart4FullFixture = (): Part4FullFixture => {
 let cachedTextPartsFixture: TextPartsFixture | undefined
 
 export const loadTextPartsFixture = (): TextPartsFixture => {
-  cachedTextPartsFixture ??= parseTextPartsFixture({
-    questions: textQuestions,
-    answerPoints: textAnswerPoints,
-    sources: textSources,
-    sourceReferences: textSourceReferences,
-    modelAnswers: textModelAnswers,
-    partGuides: textPartGuides,
-    learningExpressions: textLearningExpressions,
-    practiceDrills: textPracticeDrills,
-    courseInsights: textCourseInsights,
-    manifest: textManifest,
-  })
+  cachedTextPartsFixture ??= applyPinyinCorrections(
+    parseTextPartsFixture({
+      questions: textQuestions,
+      answerPoints: textAnswerPoints,
+      sources: textSources,
+      sourceReferences: textSourceReferences,
+      modelAnswers: textModelAnswers,
+      partGuides: textPartGuides,
+      learningExpressions: textLearningExpressions,
+      practiceDrills: textPracticeDrills,
+      courseInsights: textCourseInsights,
+      manifest: textManifest,
+    }),
+  )
 
   return cachedTextPartsFixture
 }
@@ -125,41 +132,45 @@ export const loadTextPartsFixture = (): TextPartsFixture => {
 let cachedPart2VisualFixture: Part2VisualFixture | undefined
 
 export const loadPart2VisualFixture = (): Part2VisualFixture => {
-  cachedPart2VisualFixture ??= parsePart2VisualFixture({
-    visualSets: part2VisualSets,
-    visualAssets: part2VisualAssets,
-    visualSetAssets: part2VisualSetAssets,
-    visualQuestions: part2VisualQuestions,
-    modelAnswers: part2ModelAnswers,
-    sources: part2Sources,
-    sourceReferences: part2SourceReferences,
-    partGuides: part2PartGuides,
-    learningExpressions: part2LearningExpressions,
-    practiceDrills: part2PracticeDrills,
-    courseInsights: part2CourseInsights,
-    manifest: part2Manifest,
-  })
+  cachedPart2VisualFixture ??= applyPinyinCorrections(
+    parsePart2VisualFixture({
+      visualSets: part2VisualSets,
+      visualAssets: part2VisualAssets,
+      visualSetAssets: part2VisualSetAssets,
+      visualQuestions: part2VisualQuestions,
+      modelAnswers: part2ModelAnswers,
+      sources: part2Sources,
+      sourceReferences: part2SourceReferences,
+      partGuides: part2PartGuides,
+      learningExpressions: part2LearningExpressions,
+      practiceDrills: part2PracticeDrills,
+      courseInsights: part2CourseInsights,
+      manifest: part2Manifest,
+    }),
+  )
   return cachedPart2VisualFixture
 }
 
 let cachedPart7VisualFixture: Part7VisualFixture | undefined
 
 export const loadPart7VisualFixture = (): Part7VisualFixture => {
-  cachedPart7VisualFixture ??= parsePart7VisualFixture({
-    visualSets: part7VisualSets,
-    visualAssets: part7VisualAssets,
-    visualSetAssets: part7VisualSetAssets,
-    storyGuides: part7StoryGuides,
-    questions: part7Questions,
-    questionVisualLinkCandidates: part7QuestionVisualLinkCandidates,
-    modelAnswers: part7ModelAnswers,
-    sources: part7Sources,
-    sourceReferences: part7SourceReferences,
-    partGuides: part7PartGuides,
-    learningExpressions: part7LearningExpressions,
-    practiceDrills: part7PracticeDrills,
-    courseInsights: part7CourseInsights,
-    manifest: part7Manifest,
-  })
+  cachedPart7VisualFixture ??= applyPinyinCorrections(
+    parsePart7VisualFixture({
+      visualSets: part7VisualSets,
+      visualAssets: part7VisualAssets,
+      visualSetAssets: part7VisualSetAssets,
+      storyGuides: part7StoryGuides,
+      questions: part7Questions,
+      questionVisualLinkCandidates: part7QuestionVisualLinkCandidates,
+      modelAnswers: part7ModelAnswers,
+      sources: part7Sources,
+      sourceReferences: part7SourceReferences,
+      partGuides: part7PartGuides,
+      learningExpressions: part7LearningExpressions,
+      practiceDrills: part7PracticeDrills,
+      courseInsights: part7CourseInsights,
+      manifest: part7Manifest,
+    }),
+  )
   return cachedPart7VisualFixture
 }

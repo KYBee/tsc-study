@@ -104,6 +104,8 @@ TSC 1~7강 분석 자료의 대표 근거를 working 데이터로 구조화하�
 | `D-034` | 실전 타이밍과 브라우저 질문 음성 | Part 2는 그림만 노출한 채 3초 준비·질문 1회 재생·6초 답변, Part 3은 질문 1회 재생·2초 준비·15초 답변을 사용한다. `idle/preparing/playing_question/answering/finished` 상태와 cleanup-safe timer/SpeechSynthesis 경계를 공유하며 음성 실패 시 타이머는 계속된다. | 실제 시험 규칙 검수 또는 공식 음원 제공 시 |
 | `D-035` | working 시각 자산 생성 교체 provenance | 질문·답·StoryGuide 원문은 유지하고 Part 2 의미·스타일과 Part 7 사건 연속성에 필요한 그림만 생성 교체한다. importer manifest의 `asset_provenance_kind`와 `generated_replacement_assets`로 교체본을 기존 묶음 자산과 구분하며 audited archive 바이트의 SHA·크기·치수를 검증한다. 권리 상태와 canonical 관계는 승격하지 않는다. | 이미지 원출처·생성물 권리 및 reviewed 시각 데이터 승인 시 |
 | `D-036` | 일반 학습의 단순 기본 동선 | 홈·목록·상세의 기본 우선순위를 `Part → 문제 → 내 답변 저장 → 못 외움/외움 → 다음`으로 둔다. 답변은 기존 `PracticeDraft`, 암기 상태는 기존 `ReviewState`에 대상별로 독립 저장한다. 실전·교정·Part 4 구조화 편집·상세 회상·가이드·provenance는 삭제하지 않고 보조 행동이나 닫힌 상세 영역에 유지한다. | 충분한 개인 답변 데이터가 쌓여 기본 동선에 추천·상세 복습을 통합할 근거가 생길 때 |
+| `D-037` | 병음 working 교정 overlay | `D-008`(병음 생성·검수 방식)은 계속 미결정이다. 그 전까지 `data/working/quality-review-v1/pinyin-corrections.json`에 사전 기반 규칙으로 만든 교정(다음자·경성·一/不 성조 변화·儿化)을 두고, 앱은 fixture를 읽을 때 현재 값이 점검 당시 원래 값과 같을 때만 교정 값을 표시한다. 원본 Excel·`full-import-v1`·앱 fixture는 수정하지 않으며 `review_status`도 승격하지 않는다. | 원어민 검수 또는 `D-008` 결정으로 병음 원본을 직접 교정할 때 |
+| `D-038` | Part 1·4·5·6·7 실전 타이밍 | `D-034`의 상태·타이머·음성 경계를 그대로 써서 Part 1은 질문 1회 재생·10초 답변, Part 4는 15초 준비·25초 답변, Part 5는 30초 준비·50초 답변, Part 6은 30초 준비·40초 답변, Part 7은 그림만 노출한 채 30초 준비·90초 답변을 사용한다. Part 4~6은 진행 중 중국어 질문 문장을 표시한다. 공식 안내 페이지는 확인하지 못했고 2차 자료와 workbook 표기에 근거한다. | 공식 시험 규칙을 직접 확인했을 때 |
 
 설치되어 `package-lock.json`에 고정된 직접 의존성은 다음과 같다.
 

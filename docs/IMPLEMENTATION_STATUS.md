@@ -39,6 +39,18 @@ Part 3 실전 모드
 → 2초 준비·15초 답변·자동 종료
 → 종료 후 질문 확인과 자가 회상 평가
 
+Part 1·4·5·6 실전 모드
+→ Part 1: 중국어 질문 음성 1회 → 10초 답변
+→ Part 4: 질문 음성과 중국어 질문 표시 → 15초 준비·25초 답변
+→ Part 5: 질문 음성과 중국어 질문 표시 → 30초 준비·50초 답변
+→ Part 6: 질문 음성과 중국어 질문 표시 → 30초 준비·40초 답변
+→ 종료 후 질문 확인과 자가 회상 평가
+
+Part 7 실전 모드
+→ 그림 4장만 표시·30초 준비
+→ 90초 답변·자동 종료
+→ 종료 후 StoryGuide 확인과 자가 회상 평가
+
 HOME
 → Part 7 스토리 그림 12세트
 → VisualSet과 원본 StoryGuide
@@ -55,6 +67,15 @@ Part 2 12장과 Part 7 48장의 이름 지정 working 이미지 바이트는 Git
 운영자가 `VITE_ENABLE_TSC_REVIEW_VISUAL_ASSETS=true`를 명시한 build에서는
 동일한 60개 allowlist와 무결성 검증을 통과한 바이트만 제공한다. 이 설정은
 권리 승인으로 간주하지 않는다.
+
+## 병음 교정 overlay
+
+`data/working/quality-review-v1/pinyin-corrections.json`은 2026-12 품질 점검에서
+찾은 병음 오류 140개의 교정과 병음이 비어 있던 `LearningExpression` 34개의
+병음을 담는다. `scripts/build_pinyin_corrections.py`가 결정적으로 생성하고,
+앱은 fixture를 읽을 때 현재 값이 점검 당시 원래 값과 같을 때만 교정 값으로
+바꾼다. fixture와 원본은 그대로다. 사람 검수를 거치지 않은 working 교정이며
+상세는 [데이터·문제 품질 점검](DATA_QUALITY_AUDIT_2026-12.md)에 있다.
 
 ## 앱 개발 fixture
 

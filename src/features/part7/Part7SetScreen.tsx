@@ -134,6 +134,12 @@ export function Part7SetScreen() {
       <div className="secondary-actions">
         <Link
           className="secondary-button"
+          to={`/parts/7/sets/${visualSetId}/exam`}
+        >
+          실전 모드
+        </Link>
+        <Link
+          className="secondary-button"
           to={`/parts/7/sets/${visualSetId}/answer`}
         >
           이야기 구조 연습하기

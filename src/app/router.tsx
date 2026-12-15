@@ -18,7 +18,8 @@ import { Part7SetScreen } from '../features/part7/Part7SetScreen'
 import { Part7SetsScreen } from '../features/part7/Part7SetsScreen'
 import { Part7StoryAnswerScreen } from '../features/part7/Part7StoryAnswerScreen'
 import { Part2ExamScreen } from '../features/exam/Part2ExamScreen'
-import { Part3ExamScreen } from '../features/exam/Part3ExamScreen'
+import { Part7ExamScreen } from '../features/exam/Part7ExamScreen'
+import { QuestionExamScreen } from '../features/exam/QuestionExamScreen'
 
 function VisualQuestionRecallRoute() {
   const { visualQuestionId = '' } = useParams()
@@ -51,6 +52,7 @@ export function AppRouter() {
       />
       <Route path="/parts/7" element={<Part7SetsScreen />} />
       <Route path="/parts/7/sets/:visualSetId" element={<Part7SetScreen />} />
+      <Route path="/parts/7/sets/:visualSetId/exam" element={<Part7ExamScreen />} />
       <Route
         path="/parts/7/sets/:visualSetId/answer"
         element={<Part7StoryAnswerScreen />}
@@ -61,7 +63,7 @@ export function AppRouter() {
       />
       <Route path="/parts/:part" element={<PartDetailScreen />} />
       <Route path="/questions/:questionId" element={<QuestionScreen />} />
-      <Route path="/questions/:questionId/exam" element={<Part3ExamScreen />} />
+      <Route path="/questions/:questionId/exam" element={<QuestionExamScreen />} />
       <Route
         path="/questions/:questionId/answer"
         element={<AnswerEditorScreen />}

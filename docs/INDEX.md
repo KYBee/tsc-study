@@ -15,7 +15,7 @@
 9. [MVP 데이터 형식 결정](DATA_FORMAT_DECISION.md)
 10. [MVP UI 명세](UI_SPEC.md), [화면 데이터 계약](SCREEN_DATA_CONTRACT.md), [화면 이동 흐름](NAVIGATION_FLOW.md)
 11. [MVP 구현 기준](IMPLEMENTATION_BASELINE.md), [Part 4 첫 수직 기능 계획](VERTICAL_SLICE_PLAN.md)
-12. [현재 구현 상태](IMPLEMENTATION_STATUS.md), [전체 텍스트 파트 앱 slice](TEXT_PARTS_APP_SLICE.md), [Part 2 로컬 시각 학습 slice](PART2_VISUAL_APP_SLICE.md), [Part 2 시각 문제 전수검사](PART2_VISUAL_QUESTION_AUDIT.md), [Part 7 스토리 그림 로컬 학습 slice](PART7_STORY_VISUAL_APP_SLICE.md), [Part 7 이미지-스토리 전수검사](PART7_STORY_VISUAL_AUDIT.md), [Part 4 전체 working slice](PART4_FULL_WORKING_SLICE.md), [Part 4 로컬 검수 워크플로](PART4_REVIEW_WORKFLOW.md)
+12. [현재 구현 상태](IMPLEMENTATION_STATUS.md), [전체 텍스트 파트 앱 slice](TEXT_PARTS_APP_SLICE.md), [Part 2 로컬 시각 학습 slice](PART2_VISUAL_APP_SLICE.md), [Part 2 시각 문제 전수검사](PART2_VISUAL_QUESTION_AUDIT.md), [Part 7 스토리 그림 로컬 학습 slice](PART7_STORY_VISUAL_APP_SLICE.md), [Part 7 이미지-스토리 전수검사](PART7_STORY_VISUAL_AUDIT.md), [Part 4 전체 working slice](PART4_FULL_WORKING_SLICE.md), [Part 4 로컬 검수 워크플로](PART4_REVIEW_WORKFLOW.md), [데이터·문제 품질 점검 2026-12](DATA_QUALITY_AUDIT_2026-12.md)
 13. [AI 답변 교정 규칙](AI_CORRECTION_RULES.md)
 14. [Level 8 공백 분석](LEVEL8_GAP_ANALYSIS.md), [고득점 목표 데이터 계획](HIGH_SCORE_DATA_PLAN.md)
 15. [로드맵](ROADMAP.md), [백로그](BACKLOG.md), [의사결정 기록](DECISIONS.md)

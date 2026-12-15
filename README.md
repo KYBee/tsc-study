@@ -152,7 +152,8 @@ npm run check:data
 - `/parts/7/sets/:visualSetId/answer`: 내 이야기 키워드·포인트·전체 답변
 - `/parts/7/sets/:visualSetId/recall`: 그림·내 포인트 기반 회상
 - `/questions/:questionId`: 텍스트 문제
-- `/questions/:questionId/exam`: Part 3 질문 음성·2초 준비·15초 답변 실전 연습
+- `/questions/:questionId/exam`: Part 1·3·4·5·6 실전 연습 (Part 1 10초 답변, Part 3 2초 준비·15초 답변, Part 4 15초·25초, Part 5 30초·50초, Part 6 30초·40초)
+- `/parts/7/sets/:visualSetId/exam`: Part 7 그림 4장·30초 준비·90초 답변 실전 연습
 - `/questions/:questionId/answer`: 답변 작성
 - `/questions/:questionId/correction`: mock 교정 결과
 - `/my-answers`: 교정 완료 답변과 연습 초안

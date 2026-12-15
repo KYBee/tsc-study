@@ -9,7 +9,12 @@ import { LoadingState } from '../../components/LoadingState'
 import type { Question, RecallResult } from '../../domain/entities'
 import { mapRecallResultToReviewStatus } from '../answer/part4AnswerDraft'
 import { ExamStage } from './ExamStage'
-import { PART3_EXAM_CONFIG } from './examSession'
+import {
+  TEXT_EXAM_PART_SETTINGS,
+  isTextExamPart,
+  speechWatchdogMsFor,
+  type TextExamPart,
+} from './examSession'
 import { createBrowserQuestionSpeechPlayer } from './questionSpeech'
 import { useExamSession } from './useExamSession'
 
@@ -20,30 +25,33 @@ const RECALL_RESULTS: Array<{ value: RecallResult; label: string }> = [
   { value: 'memorized', label: '외워서 말함' },
 ]
 
-export function Part3ExamScreen() {
+export function QuestionExamScreen() {
   const { questionId = '' } = useParams()
   const { publicRepository } = useAppDependencies()
   const { data, error, loading } = useAsyncData(async () => {
     const question = await publicRepository.getQuestionById(questionId)
-    if (!question || question.part !== 3) return undefined
-    const questions = await publicRepository.listQuestionsByPart(3)
-    return { question, questions }
+    if (!question || !isTextExamPart(question.part)) return undefined
+    const questions = await publicRepository.listQuestionsByPart(question.part)
+    return { question, questions, part: question.part }
   }, [publicRepository, questionId])
 
-  if (loading) return <LoadingState message="Part 3 실전 문제를 준비하는 중입니다" />
+  if (loading) return <LoadingState message="실전 문제를 준비하는 중입니다" />
   if (error || !data) {
-    return <ErrorState title="Part 3 실전 문제를 찾을 수 없습니다" message={questionId} />
+    return <ErrorState title="실전 문제를 찾을 수 없습니다" message={questionId} />
   }
-  return <Part3ExamContent key={questionId} {...data} />
+  return <QuestionExamContent key={questionId} {...data} />
 }
 
-function Part3ExamContent({
+function QuestionExamContent({
   question,
   questions,
+  part,
 }: {
   question: Question
   questions: Question[]
+  part: TextExamPart
 }) {
+  const setting = TEXT_EXAM_PART_SETTINGS[part]
   const { userRepository, questionSpeechPlayer } = useAppDependencies()
   const [message, setMessage] = useState('')
   const speechPlayer = useMemo(
@@ -51,10 +59,13 @@ function Part3ExamContent({
     [questionSpeechPlayer],
   )
   const exam = useExamSession({
-    config: PART3_EXAM_CONFIG,
+    config: setting.config,
     questionText: question.question_zh,
     speechPlayer,
+    speechWatchdogMs: speechWatchdogMsFor(question.question_zh),
   })
+  const running =
+    exam.state.phase !== 'idle' && exam.state.phase !== 'finished'
   const questionIndex = questions.findIndex((item) => item.question_id === question.question_id)
   const nextQuestion = questions[questionIndex + 1]
 
@@ -85,13 +96,20 @@ function Part3ExamContent({
         <Link className="back-link" to={`/questions/${question.question_id}`}>
           ← 학습 문제로 돌아가기
         </Link>
-        <p className="eyebrow">PART 3 · {question.question_id}</p>
-        <h1>Part 3 실전 모드</h1>
-        <p>질문 음성을 듣고 준비 2초 뒤 15초 동안 답합니다.</p>
+        <p className="eyebrow">PART {part} · {question.question_id}</p>
+        <h1>Part {part} 실전 모드</h1>
+        <p>{setting.description}</p>
       </header>
       <aside className="notice">
-        실전 진행 중에는 질문 중국어·병음·한국어를 표시하지 않습니다.
+        {setting.showsQuestionText
+          ? '실전 진행 중에는 질문을 중국어로만 표시합니다. 병음·한국어는 종료 후 확인할 수 있습니다.'
+          : '실전 진행 중에는 질문 중국어·병음·한국어를 표시하지 않습니다.'}
       </aside>
+      {setting.showsQuestionText && running && (
+        <section className="card" aria-label="실전 질문">
+          <p className="exam-question-text" lang="zh-CN">{question.question_zh}</p>
+        </section>
+      )}
       <ExamStage state={exam.state} onStart={exam.start} />
 
       {exam.state.phase === 'finished' && (
@@ -99,7 +117,7 @@ function Part3ExamContent({
           <section className="card">
             <h2>문제 확인</h2>
             <LanguageBlock
-              label="Part 3 질문"
+              label={`Part ${part} 질문`}
               language={{
                 zh: question.question_zh,
                 pinyin: question.question_pinyin,
