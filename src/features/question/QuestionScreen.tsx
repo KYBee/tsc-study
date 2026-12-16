@@ -18,9 +18,12 @@ import { ErrorState } from '../../components/ErrorState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { LearningStatusButtons } from '../../components/LearningStatusButtons'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
 import { SimpleAnswerEditor } from '../../components/SimpleAnswerEditor'
 import { StatusBadge } from '../../components/StatusBadge'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import type { StoredPracticeDraft } from '../../data/userDataRepository'
+import { isTextExamPart } from '../exam/examSession'
 import { pickRandomQuestion } from '../part/questionFilters'
 
 const DISPLAY_PREFERENCE_KEY = 'tsc-study:part4:question-language-display'
@@ -156,6 +159,7 @@ export function QuestionScreen() {
     practiceDrills,
     courseInsights,
   } = data
+  const referenceAnswer = findReferenceAnswer('question', question.question_id)
   const currentDraft =
     draftOverride?.questionId === questionId
       ? draftOverride.draft
@@ -265,7 +269,7 @@ export function QuestionScreen() {
               답변 다듬기
             </Link>
           )}
-          {question.part === 3 && (
+          {isTextExamPart(question.part) && (
             <Link
               className="secondary-button"
               to={`/questions/${question.question_id}/exam`}
@@ -286,6 +290,11 @@ export function QuestionScreen() {
           userRepository={userRepository}
         />
       </section>
+
+      <ReferenceAnswerPanel
+        key={`reference-${question.question_id}`}
+        answer={referenceAnswer}
+      />
 
       <nav className="question-navigation simple-question-navigation" aria-label="문제 이동">
         {previousQuestion ? (
@@ -422,6 +431,11 @@ export function QuestionScreen() {
           <h3>모범답안 비교</h3>
           {modelAnswers.length > 0 ? (
             <p>검수된 모범답안이 있습니다.</p>
+          ) : referenceAnswer ? (
+            <p className="supporting-text">
+              검수된 모범답안은 아직 없습니다. 검수 전 참고 답안은 위의 참고
+              답안에서 볼 수 있습니다.
+            </p>
           ) : (
             <EmptyState
               title="아직 모범답안 없음"

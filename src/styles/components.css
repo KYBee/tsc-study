@@ -1459,6 +1459,29 @@
   font-weight: 800;
 }
 
+.reference-answer-segments {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reference-answer-segments p {
+  margin: 0;
+}
+
+.reference-answer-extra {
+  margin-bottom: 0.4rem;
+}
+
+.reference-answer-extra > summary {
+  min-height: 44px;
+  color: var(--secondary-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .supporting-text {
   color: var(--secondary-text);
   font-size: 0.9rem;
@@ -1569,6 +1592,13 @@
   margin: 0;
   font-size: clamp(1.4rem, 8vw, 2.5rem);
   font-weight: 800;
+}
+
+.exam-question-text {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.6;
 }
 
 .exam-countdown strong {

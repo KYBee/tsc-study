@@ -152,7 +152,8 @@ npm run check:data
 - `/parts/7/sets/:visualSetId/answer`: 내 이야기 키워드·포인트·전체 답변
 - `/parts/7/sets/:visualSetId/recall`: 그림·내 포인트 기반 회상
 - `/questions/:questionId`: 텍스트 문제
-- `/questions/:questionId/exam`: Part 3 질문 음성·2초 준비·15초 답변 실전 연습
+- `/questions/:questionId/exam`: Part 1·3·4·5·6 실전 연습 (Part 1 10초 답변, Part 3 2초 준비·15초 답변, Part 4 15초·25초, Part 5 30초·50초, Part 6 30초·40초)
+- `/parts/7/sets/:visualSetId/exam`: Part 7 그림 4장·30초 준비·90초 답변 실전 연습
 - `/questions/:questionId/answer`: 답변 작성
 - `/questions/:questionId/correction`: mock 교정 결과
 - `/my-answers`: 교정 완료 답변과 연습 초안
@@ -168,7 +169,9 @@ mock이 처리한다. API key와 provider secret은 브라우저에 공개되는
 PracticeDraft와 원문을 유지하고 재시도할 수 있다. 성공 결과도 사용자가
 승인하기 전에는 UserAnswer로 저장하지 않는다. Part 2 추천 답변은
 `review_needed` 출처 자료로만 접어 표시한다. Part 7 StoryGuide는
-ModelAnswer가 아니며 자동 답변으로 저장하지 않는다. 이 저장소에는 별도 AI
+ModelAnswer가 아니며 자동 답변으로 저장하지 않는다. Part 1·3·4·5·6 문제와
+Part 7 그림 세트에는 프로젝트가 직접 쓴 검수 전 참고 답안 205개를 접힌
+`참고 답안`으로 함께 보여 준다(`D-039`). 공식 정답이나 등급 보장이 아니다. 이 저장소에는 별도 AI
 백엔드를 추가하지 않았고, 로그인·동기화와 reviewed 전체 데이터 연결도 아직
 구현하지 않았다.
 

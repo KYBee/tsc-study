@@ -100,6 +100,17 @@ describe('Part 7 story visual learning slice', () => {
     expect(screen.queryByText('ModelAnswer')).not.toBeInTheDocument()
     expect(screen.queryByText('모범 정답')).not.toBeInTheDocument()
 
+    const reference = screen.getByRole('heading', { name: '참고 답안' }).closest('details')
+    expect(reference).not.toHaveAttribute('open')
+    expect(
+      within(reference as HTMLElement).getByText(/직접 쓴 검수 전 답안/),
+    ).toBeInTheDocument()
+    expect(
+      within(reference as HTMLElement).getAllByRole('listitem').map(
+        (item) => item.querySelector('.language-label')?.textContent,
+      ),
+    ).toEqual(['그림 1', '그림 2', '그림 3', '그림 4'])
+
     await user.click(screen.getByText('데이터 연결 상태'))
     expect(screen.getByText('확정 연결 없음')).toBeInTheDocument()
     expect(screen.getByText(/원본 문제 번호의 연결은 아직 검수되지/)).toBeInTheDocument()

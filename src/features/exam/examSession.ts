@@ -29,6 +29,83 @@ export const PART3_EXAM_CONFIG: ExamConfig = {
   afterQuestionPhase: 'preparing',
 }
 
+// Text parts: the question is played first. Part 1 has no preparation time.
+export const PART1_EXAM_CONFIG: ExamConfig = {
+  preparationSeconds: 0,
+  answerSeconds: 10,
+  firstPhase: 'playing_question',
+  afterPreparationPhase: 'answering',
+  afterQuestionPhase: 'answering',
+}
+
+const questionThenPrepare = (
+  preparationSeconds: number,
+  answerSeconds: number,
+): ExamConfig => ({
+  preparationSeconds,
+  answerSeconds,
+  firstPhase: 'playing_question',
+  afterPreparationPhase: 'answering',
+  afterQuestionPhase: 'preparing',
+})
+
+export const PART4_EXAM_CONFIG = questionThenPrepare(15, 25)
+export const PART5_EXAM_CONFIG = questionThenPrepare(30, 50)
+export const PART6_EXAM_CONFIG = questionThenPrepare(30, 40)
+
+// Part 7 has no spoken question: look at the four pictures, then tell the story.
+export const PART7_EXAM_CONFIG: ExamConfig = {
+  preparationSeconds: 30,
+  answerSeconds: 90,
+  firstPhase: 'preparing',
+  afterPreparationPhase: 'answering',
+  afterQuestionPhase: 'answering',
+}
+
+export type TextExamPart = 1 | 3 | 4 | 5 | 6
+
+export interface TextExamPartSetting {
+  config: ExamConfig
+  // Parts 4-6 keep the Chinese question on screen while the timer runs.
+  showsQuestionText: boolean
+  description: string
+}
+
+export const TEXT_EXAM_PART_SETTINGS: Record<TextExamPart, TextExamPartSetting> = {
+  1: {
+    config: PART1_EXAM_CONFIG,
+    showsQuestionText: false,
+    description: '질문 음성을 듣고 준비 시간 없이 10초 동안 답합니다.',
+  },
+  3: {
+    config: PART3_EXAM_CONFIG,
+    showsQuestionText: false,
+    description: '질문 음성을 듣고 준비 2초 뒤 15초 동안 답합니다.',
+  },
+  4: {
+    config: PART4_EXAM_CONFIG,
+    showsQuestionText: true,
+    description: '질문을 듣고 준비 15초 뒤 25초 동안 답합니다.',
+  },
+  5: {
+    config: PART5_EXAM_CONFIG,
+    showsQuestionText: true,
+    description: '질문을 듣고 준비 30초 뒤 50초 동안 답합니다.',
+  },
+  6: {
+    config: PART6_EXAM_CONFIG,
+    showsQuestionText: true,
+    description: '상황을 듣고 준비 30초 뒤 40초 동안 답합니다.',
+  },
+}
+
+export const isTextExamPart = (part: number): part is TextExamPart =>
+  part === 1 || part === 3 || part === 4 || part === 5 || part === 6
+
+// Long Part 5 and 6 questions need more than the default playback window.
+export const speechWatchdogMsFor = (questionText: string) =>
+  Math.max(8_000, 3_000 + questionText.length * 400)
+
 export interface ExamState {
   phase: ExamPhase
   remainingSeconds: number

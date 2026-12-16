@@ -1,0 +1,1568 @@
+[
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-001",
+    "field": "pinyin",
+    "text_zh": "我叫XX。",
+    "original": "",
+    "corrected": "Wǒ jiào XX.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-002",
+    "field": "pinyin",
+    "text_zh": "我家有XX口人。",
+    "original": "",
+    "corrected": "Wǒ jiā yǒu XX kǒu rén.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-003",
+    "field": "pinyin",
+    "text_zh": "我在XX工作。",
+    "original": "",
+    "corrected": "Wǒ zài XX gōngzuò.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-004",
+    "field": "pinyin",
+    "text_zh": "哥哥比弟弟更高。",
+    "original": "",
+    "corrected": "Gēge bǐ dìdi gèng gāo.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-005",
+    "field": "pinyin",
+    "text_zh": "今天没有昨天冷。",
+    "original": "",
+    "corrected": "Jīntiān méiyǒu zuótiān lěng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-006",
+    "field": "pinyin",
+    "text_zh": "公司附近有很多餐厅。",
+    "original": "",
+    "corrected": "Gōngsī fùjìn yǒu hěn duō cāntīng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-007",
+    "field": "pinyin",
+    "text_zh": "面包在牛奶旁边。",
+    "original": "",
+    "corrected": "Miànbāo zài niúnǎi pángbiān.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-008",
+    "field": "pinyin",
+    "text_zh": "香蕉更重。",
+    "original": "",
+    "corrected": "Xiāngjiāo gèng zhòng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-009",
+    "field": "pinyin",
+    "text_zh": "不是，她在跳舞。",
+    "original": "",
+    "corrected": "Bú shì, tā zài tiàowǔ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-010",
+    "field": "pinyin",
+    "text_zh": "当然可以。",
+    "original": "",
+    "corrected": "Dāngrán kěyǐ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-011",
+    "field": "pinyin",
+    "text_zh": "没问题。",
+    "original": "",
+    "corrected": "Méi wèntí.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-012",
+    "field": "pinyin",
+    "text_zh": "不好意思，我现在很忙。",
+    "original": "",
+    "corrected": "Bù hǎoyìsi, wǒ xiànzài hěn máng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-013",
+    "field": "pinyin",
+    "text_zh": "请等一下。",
+    "original": "",
+    "corrected": "Qǐng děng yíxià.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-014",
+    "field": "pinyin",
+    "text_zh": "你能帮我一个忙吗？",
+    "original": "",
+    "corrected": "Nǐ néng bāng wǒ yí gè máng ma?",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-015",
+    "field": "pinyin",
+    "text_zh": "谢谢，不用了。",
+    "original": "",
+    "corrected": "Xièxie, búyòng le.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-019",
+    "field": "pinyin",
+    "text_zh": "结果出来的话，我马上告诉你。",
+    "original": "",
+    "corrected": "Jiéguǒ chūlai dehuà, wǒ mǎshàng gàosu nǐ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-020",
+    "field": "pinyin",
+    "text_zh": "在家做菜又省钱又健康。",
+    "original": "",
+    "corrected": "Zài jiā zuò cài yòu shěng qián yòu jiànkāng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-021",
+    "field": "pinyin",
+    "text_zh": "我有很多用外语的机会。",
+    "original": "",
+    "corrected": "Wǒ yǒu hěn duō yòng wàiyǔ de jīhuì.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-022",
+    "field": "pinyin",
+    "text_zh": "一部分存钱和投资。",
+    "original": "",
+    "corrected": "Yí bùfen cúnqián hé tóuzī.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-023",
+    "field": "pinyin",
+    "text_zh": "我觉得有利有弊。",
+    "original": "",
+    "corrected": "Wǒ juéde yǒu lì yǒu bì.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-024",
+    "field": "pinyin",
+    "text_zh": "根据情况不一样。",
+    "original": "",
+    "corrected": "Gēnjù qíngkuàng bù yíyàng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-025",
+    "field": "pinyin",
+    "text_zh": "我比较在意价格。",
+    "original": "",
+    "corrected": "Wǒ bǐjiào zàiyì jiàgé.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-026",
+    "field": "pinyin",
+    "text_zh": "我一有时间，就去书店。",
+    "original": "",
+    "corrected": "Wǒ yì yǒu shíjiān, jiù qù shūdiàn.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-027",
+    "field": "pinyin",
+    "text_zh": "我更喜欢秋天。",
+    "original": "",
+    "corrected": "Wǒ gèng xǐhuan qiūtiān.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-028",
+    "field": "pinyin",
+    "text_zh": "我觉得秋天很适合旅行。",
+    "original": "",
+    "corrected": "Wǒ juéde qiūtiān hěn shìhé lǚxíng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-029",
+    "field": "pinyin",
+    "text_zh": "其中我最满意的是公司食堂。",
+    "original": "",
+    "corrected": "Qízhōng wǒ zuì mǎnyì de shì gōngsī shítáng.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-030",
+    "field": "pinyin",
+    "text_zh": "对我来说，很有意义。",
+    "original": "",
+    "corrected": "Duì wǒ lái shuō, hěn yǒu yìyì.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-031",
+    "field": "pinyin",
+    "text_zh": "我觉得买二手货很划算。",
+    "original": "",
+    "corrected": "Wǒ juéde mǎi èrshǒuhuò hěn huásuàn.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-032",
+    "field": "pinyin",
+    "text_zh": "我想去哪儿就去哪儿。",
+    "original": "",
+    "corrected": "Wǒ xiǎng qù nǎr jiù qù nǎr.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-033",
+    "field": "pinyin",
+    "text_zh": "一边旅行，一边学汉语。",
+    "original": "",
+    "corrected": "Yìbiān lǚxíng, yìbiān xué Hànyǔ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-034",
+    "field": "pinyin",
+    "text_zh": "第一，工资和福利待遇。",
+    "original": "",
+    "corrected": "Dì-yī, gōngzī hé fúlì dàiyù.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-035",
+    "field": "pinyin",
+    "text_zh": "我们可以互补。",
+    "original": "",
+    "corrected": "Wǒmen kěyǐ hùbǔ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-036",
+    "field": "pinyin",
+    "text_zh": "第一，我觉得人们应该提高安全意识。",
+    "original": "",
+    "corrected": "Dì-yī, wǒ juéde rénmen yīnggāi tígāo ānquán yìshí.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "learning_expression",
+    "target_id": "le-course-037",
+    "field": "pinyin",
+    "text_zh": "以上是我的想法。",
+    "original": "",
+    "corrected": "Yǐshàng shì wǒ de xiǎngfǎ.",
+    "change_kind": "added"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V01-Q2-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "女的坐在长椅上。",
+    "original": "nǚ de zuò zài zhǎng yǐ shàng 。",
+    "corrected": "nǚ de zuò zài cháng yǐ shang 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V01-Q3-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "猫在长椅下面。",
+    "original": "māo zài zhǎng yǐ xià miàn 。",
+    "corrected": "māo zài cháng yǐ xià miàn 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V03-Q3-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "葡萄五块钱。",
+    "original": "pú táo wǔ kuài qián 。",
+    "corrected": "pú tao wǔ kuài qián 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V04-Q1-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "右边的面包更贵。",
+    "original": "yòu biān de miàn bāo gèng guì 。",
+    "corrected": "yòu bian de miàn bāo gèng guì 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V04-Q2-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "左边的面包五块钱。",
+    "original": "zuǒ biān de miàn bāo wǔ kuài qián 。",
+    "corrected": "zuǒ bian de miàn bāo wǔ kuài qián 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V05-Q3-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "从家到地铁站有一公里。",
+    "original": "cóng jiā dào dì tiě zhàn yǒu yī gōng lǐ 。",
+    "corrected": "cóng jiā dào dì tiě zhàn yǒu yì gōng lǐ 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V06-Q1-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "书在苹果的右边。",
+    "original": "shū zài píng guǒ de yòu biān 。",
+    "corrected": "shū zài píng guǒ de yòu bian 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V06-Q2-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "猫在屋子外边。",
+    "original": "māo zài wū zi wài biān 。",
+    "corrected": "māo zài wū zi wài bian 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V06-Q3-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "地上有一双鞋。",
+    "original": "dì shàng yǒu yī shuāng xié 。",
+    "corrected": "dì shang yǒu yì shuāng xié 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V10-Q1-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "男的一米八。",
+    "original": "nán de yī mǐ bā 。",
+    "corrected": "nán de yì mǐ bā 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V10-Q2-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "女的一米六二。",
+    "original": "nǚ de yī mǐ liù èr 。",
+    "corrected": "nǚ de yì mǐ liù èr 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V10-Q4-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "行李十五公斤。",
+    "original": "xíng lǐ shí wǔ gōng jīn 。",
+    "corrected": "xíng li shí wǔ gōng jīn 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V11-Q3-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "墙上有两条裤子。",
+    "original": "qiáng shàng yǒu liǎng tiáo kù zi 。",
+    "corrected": "qiáng shang yǒu liǎng tiáo kù zi 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "model_answer",
+    "target_id": "ma-P2-V11-Q4-basic-01",
+    "field": "answer_pinyin",
+    "text_zh": "地上有一双鞋。",
+    "original": "dì shàng yǒu yī shuāng xié 。",
+    "corrected": "dì shang yǒu yì shuāng xié 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P1-001",
+    "field": "question_pinyin",
+    "text_zh": "你叫什么名字？",
+    "original": "nǐ jiào shén me míng zì ？",
+    "corrected": "nǐ jiào shén me míng zi ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P1-004",
+    "field": "question_pinyin",
+    "text_zh": "你在什么地方工作？或者你在哪个学校上学？",
+    "original": "nǐ zài shén me dì fāng gōng zuò ？ huò zhě nǐ zài nǎ ge xué xiào shàng xué ？",
+    "corrected": "nǐ zài shén me dì fang gōng zuò ？ huò zhě nǐ zài nǎ ge xué xiào shàng xué ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-007",
+    "field": "question_pinyin",
+    "text_zh": "谁在跑步？",
+    "original": "shuí zài pǎo bù ？",
+    "corrected": "shéi zài pǎo bù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-009",
+    "field": "question_pinyin",
+    "text_zh": "猫在哪儿？",
+    "original": "māo zài nǎ ér ？",
+    "corrected": "māo zài nǎr ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-012",
+    "field": "question_pinyin",
+    "text_zh": "墙上有什么？",
+    "original": "qiáng shàng yǒu shén me ？",
+    "corrected": "qiáng shang yǒu shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-017",
+    "field": "question_pinyin",
+    "text_zh": "右边的面包比左边的贵吗？",
+    "original": "yòu biān de miàn bāo bǐ zuǒ biān de guì ma ？",
+    "corrected": "yòu bian de miàn bāo bǐ zuǒ bian de guì ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-018",
+    "field": "question_pinyin",
+    "text_zh": "一共多少钱？",
+    "original": "yī gòng duō shǎo qián ？",
+    "corrected": "yí gòng duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-019",
+    "field": "question_pinyin",
+    "text_zh": "这杯咖啡多少钱？",
+    "original": "zhè bēi kā fēi duō shǎo qián ？",
+    "corrected": "zhè bēi kā fēi duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-020",
+    "field": "question_pinyin",
+    "text_zh": "这本杂志多少钱？",
+    "original": "zhè běn zá zhì duō shǎo qián ？",
+    "corrected": "zhè běn zá zhì duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-021",
+    "field": "question_pinyin",
+    "text_zh": "这个行李多重？",
+    "original": "zhè ge xíng lǐ duō zhòng ？",
+    "corrected": "zhè ge xíng li duō zhòng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-022",
+    "field": "question_pinyin",
+    "text_zh": "葡萄多重？",
+    "original": "pú táo duō zhòng ？",
+    "corrected": "pú tao duō zhòng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-025",
+    "field": "question_pinyin",
+    "text_zh": "今天最高气温多少度？",
+    "original": "jīn tiān zuì gāo qì wēn duō shǎo dù ？",
+    "corrected": "jīn tiān zuì gāo qì wēn duō shao dù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-028",
+    "field": "question_pinyin",
+    "text_zh": "演唱会什么时候结束？",
+    "original": "yǎn chàng huì shén me shí hòu jié shù ？",
+    "corrected": "yǎn chàng huì shén me shí hou jié shù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-033",
+    "field": "question_pinyin",
+    "text_zh": "桌子上有几本书？",
+    "original": "zhuō zi shàng yǒu jǐ běn shū ？",
+    "corrected": "zhuō zi shang yǒu jǐ běn shū ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-042",
+    "field": "question_pinyin",
+    "text_zh": "书在苹果的右边吗？",
+    "original": "shū zài píng guǒ de yòu biān ma ？",
+    "corrected": "shū zài píng guǒ de yòu bian ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P2-043",
+    "field": "question_pinyin",
+    "text_zh": "他要坐多少路公交车？",
+    "original": "tā yào zuò duō shǎo lù gōng jiāo chē ？",
+    "corrected": "tā yào zuò duō shao lù gōng jiāo chē ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-001",
+    "field": "question_pinyin",
+    "text_zh": "你剪头发了？真漂亮。",
+    "original": "nǐ jiǎn tóu fà le ？ zhēn piào liàng 。",
+    "corrected": "nǐ jiǎn tóu fa le ？ zhēn piào liang 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-002",
+    "field": "question_pinyin",
+    "text_zh": "你做头发了？新发型真漂亮。",
+    "original": "nǐ zuò tóu fà le ？ xīn fà xíng zhēn piào liàng 。",
+    "corrected": "nǐ zuò tóu fa le ？ xīn fà xíng zhēn piào liang 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-004",
+    "field": "question_pinyin",
+    "text_zh": "你要买几点去哪儿的票？",
+    "original": "nǐ yào mǎi jǐ diǎn qù nǎ ér de piào ？",
+    "corrected": "nǐ yào mǎi jǐ diǎn qù nǎr de piào ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-007",
+    "field": "question_pinyin",
+    "text_zh": "你喝咖啡还是茶？",
+    "original": "nǐ hē kā fēi hái shì chá ？",
+    "corrected": "nǐ hē kā fēi hái shi chá ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-009",
+    "field": "question_pinyin",
+    "text_zh": "你喝果汁还是可乐？",
+    "original": "nǐ hē guǒ zhī hái shì kě lè ？",
+    "corrected": "nǐ hē guǒ zhī hái shi kě lè ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-010",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢甜的吗？",
+    "original": "nǐ xǐ huān tián de ma ？",
+    "corrected": "nǐ xǐ huan tián de ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-011",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢吃什么水果？",
+    "original": "nǐ xǐ huān chī shén me shuǐ guǒ ？",
+    "corrected": "nǐ xǐ huan chī shén me shuǐ guǒ ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-013",
+    "field": "question_pinyin",
+    "text_zh": "你可以改一下会议时间吗？",
+    "original": "nǐ kě yǐ gǎi yī xià huì yì shí jiān ma ？",
+    "corrected": "nǐ kě yǐ gǎi yí xià huì yì shí jiān ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-016",
+    "field": "question_pinyin",
+    "text_zh": "会议什么时候结束？",
+    "original": "huì yì shén me shí hòu jié shù ？",
+    "corrected": "huì yì shén me shí hou jié shù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-023",
+    "field": "question_pinyin",
+    "text_zh": "已经九点了，为什么还不下班？",
+    "original": "yǐ jīng jiǔ diǎn le ， wèi shén me hái bù xià bān ？",
+    "corrected": "yǐ jīng jiǔ diǎn le ， wèi shén me hái bú xià bān ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-025",
+    "field": "question_pinyin",
+    "text_zh": "我找了你半天，你去哪儿了？",
+    "original": "wǒ zhǎo le nǐ bàn tiān ， nǐ qù nǎ ér le ？",
+    "corrected": "wǒ zhǎo le nǐ bàn tiān ， nǐ qù nǎr le ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-027",
+    "field": "question_pinyin",
+    "text_zh": "我已经到公司门口了，你能出来吗？",
+    "original": "wǒ yǐ jīng dào gōng sī mén kǒu le ， nǐ néng chū lái ma ？",
+    "corrected": "wǒ yǐ jīng dào gōng sī mén kǒu le ， nǐ néng chū lai ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-028",
+    "field": "question_pinyin",
+    "text_zh": "你能帮我修改一下资料吗？",
+    "original": "nǐ néng bāng wǒ xiū gǎi yī xià zī liào ma ？",
+    "corrected": "nǐ néng bāng wǒ xiū gǎi yí xià zī liào ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-029",
+    "field": "question_pinyin",
+    "text_zh": "你能帮我翻译一下吗？",
+    "original": "nǐ néng bāng wǒ fān yì yī xià ma ？",
+    "corrected": "nǐ néng bāng wǒ fān yì yí xià ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-032",
+    "field": "question_pinyin",
+    "text_zh": "你能告诉我李部长的电话号码吗？",
+    "original": "nǐ néng gào sù wǒ lǐ bù zhǎng de diàn huà hào mǎ ma ？",
+    "corrected": "nǐ néng gào su wǒ lǐ bù zhǎng de diàn huà hào mǎ ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-033",
+    "field": "question_pinyin",
+    "text_zh": "你把我的房间打扫一下好吗？",
+    "original": "nǐ bǎ wǒ de fáng jiān dǎ sǎo yī xià hǎo ma ？",
+    "corrected": "nǐ bǎ wǒ de fáng jiān dǎ sǎo yí xià hǎo ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-034",
+    "field": "question_pinyin",
+    "text_zh": "房间很乱，你能帮我整理一下吗？",
+    "original": "fáng jiān hěn luàn ， nǐ néng bāng wǒ zhěng lǐ yī xià ma ？",
+    "corrected": "fáng jiān hěn luàn ， nǐ néng bāng wǒ zhěng lǐ yí xià ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-038",
+    "field": "question_pinyin",
+    "text_zh": "你的行李超重了。",
+    "original": "nǐ de xíng lǐ chāo zhòng le 。",
+    "corrected": "nǐ de xíng li chāo zhòng le 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-039",
+    "field": "question_pinyin",
+    "text_zh": "我没有零钱，你能借我一点儿吗？",
+    "original": "wǒ méi yǒu líng qián ， nǐ néng jiè wǒ yì diǎn ér ma ？",
+    "corrected": "wǒ méi yǒu líng qián ， nǐ néng jiè wǒ yì diǎnr ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-043",
+    "field": "question_pinyin",
+    "text_zh": "这次考试你准备得怎么样了？",
+    "original": "zhè cì kǎo shì nǐ zhǔn bèi dé zěn me yàng le ？",
+    "corrected": "zhè cì kǎo shì nǐ zhǔn bèi de zěn me yàng le ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-046",
+    "field": "question_pinyin",
+    "text_zh": "这次汉语考试的成绩什么时候出来？",
+    "original": "zhè cì hàn yǔ kǎo shì de chéng jì shén me shí hòu chū lái ？",
+    "corrected": "zhè cì hàn yǔ kǎo shì de chéng jì shén me shí hou chū lai ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-050",
+    "field": "question_pinyin",
+    "text_zh": "这次考试我得了第一名。",
+    "original": "zhè cì kǎo shì wǒ dé le dì yì míng 。",
+    "corrected": "zhè cì kǎo shì wǒ dé le dì yī míng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-052",
+    "field": "question_pinyin",
+    "text_zh": "好久不见，最近过得怎么样？",
+    "original": "hǎo jiǔ bú jiàn ， zuì jìn guò dé zěn me yàng ？",
+    "corrected": "hǎo jiǔ bú jiàn ， zuì jìn guò de zěn me yàng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-053",
+    "field": "question_pinyin",
+    "text_zh": "小张出国六个月了，你有没有他的消息？",
+    "original": "xiǎo zhāng chū guó liù gè yuè le ， nǐ yǒu méi yǒu tā de xiāo xī ？",
+    "corrected": "xiǎo zhāng chū guó liù gè yuè le ， nǐ yǒu méi yǒu tā de xiāo xi ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-054",
+    "field": "question_pinyin",
+    "text_zh": "听说小李开了一家咖啡厅。",
+    "original": "tīng shuō xiǎo lǐ kāi le yī jiā kā fēi tīng 。",
+    "corrected": "tīng shuō xiǎo lǐ kāi le yì jiā kā fēi tīng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-059",
+    "field": "question_pinyin",
+    "text_zh": "这个孩子真可爱，她是谁？",
+    "original": "zhè ge hái zi zhēn kě ài ， tā shì shuí ？",
+    "corrected": "zhè ge hái zi zhēn kě ài ， tā shì shéi ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-060",
+    "field": "question_pinyin",
+    "text_zh": "你跟你爱人是怎么认识的？",
+    "original": "nǐ gēn nǐ ài rén shì zěn me rèn shí de ？",
+    "corrected": "nǐ gēn nǐ ài ren shì zěn me rèn shi de ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-062",
+    "field": "question_pinyin",
+    "text_zh": "你和同事的关系怎么样？",
+    "original": "nǐ hé tóng shì de guān xì zěn me yàng ？",
+    "corrected": "nǐ hé tóng shì de guān xi zěn me yàng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-064",
+    "field": "question_pinyin",
+    "text_zh": "你们公司成立多长时间了？",
+    "original": "nǐ men gōng sī chéng lì duō zhǎng shí jiān le ？",
+    "corrected": "nǐ men gōng sī chéng lì duō cháng shí jiān le ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-065",
+    "field": "question_pinyin",
+    "text_zh": "你和谁住在一起？",
+    "original": "nǐ hé shuí zhù zài yì qǐ ？",
+    "corrected": "nǐ hé shéi zhù zài yì qǐ ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-066",
+    "field": "question_pinyin",
+    "text_zh": "你性格很急还是很慢？",
+    "original": "nǐ xìng gé hěn jí hái shì hěn màn ？",
+    "corrected": "nǐ xìng gé hěn jí hái shi hěn màn ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-069",
+    "field": "question_pinyin",
+    "text_zh": "外边很冷，我们去哪儿运动？",
+    "original": "wài biān hěn lěng ， wǒ men qù nǎ ér yùn dòng ？",
+    "corrected": "wài bian hěn lěng ， wǒ men qù nǎr yùn dòng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-070",
+    "field": "question_pinyin",
+    "text_zh": "你来这儿上课多长时间了？",
+    "original": "nǐ lái zhè ér shàng kè duō zhǎng shí jiān le ？",
+    "corrected": "nǐ lái zhèr shàng kè duō cháng shí jiān le ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-071",
+    "field": "question_pinyin",
+    "text_zh": "你哪儿不舒服？",
+    "original": "nǐ nǎ ér bù shū fú ？",
+    "corrected": "nǐ nǎr bù shū fu ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-072",
+    "field": "question_pinyin",
+    "text_zh": "你可以帮我翻译一下这个资料吗？",
+    "original": "nǐ kě yǐ bāng wǒ fān yì yī xià zhè ge zī liào ma ？",
+    "corrected": "nǐ kě yǐ bāng wǒ fān yì yí xià zhè ge zī liào ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-074",
+    "field": "question_pinyin",
+    "text_zh": "你教我们唱一首歌吧。",
+    "original": "nǐ jiào wǒ men chàng yī shǒu gē ba 。",
+    "corrected": "nǐ jiāo wǒ men chàng yì shǒu gē ba 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-075",
+    "field": "question_pinyin",
+    "text_zh": "有小一号的鞋吗？",
+    "original": "yǒu xiǎo yī hào de xié ma ？",
+    "corrected": "yǒu xiǎo yí hào de xié ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-081",
+    "field": "question_pinyin",
+    "text_zh": "今天吃面还是吃饭？",
+    "original": "jīn tiān chī miàn hái shì chī fàn ？",
+    "corrected": "jīn tiān chī miàn hái shi chī fàn ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P3-083",
+    "field": "question_pinyin",
+    "text_zh": "你最近看起来很累，怎么了？",
+    "original": "nǐ zuì jìn kàn qǐ lái hěn lèi ， zěn me le ？",
+    "corrected": "nǐ zuì jìn kàn qǐ lai hěn lèi ， zěn me le ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-001",
+    "field": "question_pinyin",
+    "text_zh": "你有没有跟你兴趣爱好非常相似的朋友？请简单说一说。",
+    "original": "nǐ yǒu méi yǒu gēn nǐ xìng qù ài hào fēi cháng xiāng sì de péng yǒu ？ qǐng jiǎn dān shuō yī shuō 。",
+    "corrected": "nǐ yǒu méi yǒu gēn nǐ xìng qù ài hào fēi cháng xiāng sì de péng you ？ qǐng jiǎn dān shuō yi shuō 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-002",
+    "field": "question_pinyin",
+    "text_zh": "你一般会在早上洗澡还是在晚上洗澡？请简单谈谈。",
+    "original": "nǐ yì bān huì zài zǎo shàng xǐ zǎo hái shì zài wǎn shàng xǐ zǎo ？ qǐng jiǎn dān tán tán 。",
+    "corrected": "nǐ yì bān huì zài zǎo shang xǐ zǎo hái shi zài wǎn shang xǐ zǎo ？ qǐng jiǎn dān tán tan 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-003",
+    "field": "question_pinyin",
+    "text_zh": "从小到大，你一直在同一个地区生活吗？请简单说说。",
+    "original": "cóng xiǎo dào dà ， nǐ yì zhí zài tóng yī gè dì qū shēng huó ma ？ qǐng jiǎn dān shuō shuō 。",
+    "corrected": "cóng xiǎo dào dà ， nǐ yì zhí zài tóng yī gè dì qū shēng huó ma ？ qǐng jiǎn dān shuō shuo 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-004",
+    "field": "question_pinyin",
+    "text_zh": "心情不好的时候，你一般会怎么调节情绪？请简单谈谈。",
+    "original": "xīn qíng bù hǎo de shí hòu ， nǐ yì bān huì zěn me tiáo jié qíng xù ？ qǐng jiǎn dān tán tán 。",
+    "corrected": "xīn qíng bù hǎo de shí hou ， nǐ yì bān huì zěn me tiáo jié qíng xù ？ qǐng jiǎn dān tán tan 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-005",
+    "field": "question_pinyin",
+    "text_zh": "你买衣服或鞋子等服饰时，喜欢买名牌吗？请简单谈一谈。",
+    "original": "nǐ mǎi yī fú huò xié zi děng fú shì shí ， xǐ huān mǎi míng pái ma ？ qǐng jiǎn dān tán yī tán 。",
+    "corrected": "nǐ mǎi yī fu huò xié zi děng fú shì shí ， xǐ huan mǎi míng pái ma ？ qǐng jiǎn dān tán yi tán 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-006",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢在哪儿运动？",
+    "original": "nǐ xǐ huān zài nǎ ér yùn dòng ？",
+    "corrected": "nǐ xǐ huan zài nǎr yùn dòng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-009",
+    "field": "question_pinyin",
+    "text_zh": "你最尊敬的人是谁？",
+    "original": "nǐ zuì zūn jìng de rén shì shuí ？",
+    "corrected": "nǐ zuì zūn jìng de rén shì shéi ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-011",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢西餐吗？请简单谈谈。",
+    "original": "nǐ xǐ huān xī cān ma ？ qǐng jiǎn dān tán tán 。",
+    "corrected": "nǐ xǐ huan xī cān ma ？ qǐng jiǎn dān tán tan 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-013",
+    "field": "question_pinyin",
+    "text_zh": "跟朋友吃饭的时候，你一般AA制吗？",
+    "original": "gēn péng yǒu chī fàn de shí hòu ， nǐ yì bān A A zhì ma ？",
+    "corrected": "gēn péng you chī fàn de shí hou ， nǐ yì bān AA zhì ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-015",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢纸质书还是电子书？",
+    "original": "nǐ xǐ huān zhǐ zhì shū hái shì diàn zi shū ？",
+    "corrected": "nǐ xǐ huan zhǐ zhì shū hái shi diàn zǐ shū ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-016",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢春天还是秋天？",
+    "original": "nǐ xǐ huān chūn tiān hái shì qiū tiān ？",
+    "corrected": "nǐ xǐ huan chūn tiān hái shi qiū tiān ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-017",
+    "field": "question_pinyin",
+    "text_zh": "你对公司的工作环境中哪个部分比较满意？",
+    "original": "nǐ duì gōng sī de gōng zuò huán jìng zhōng nǎ ge bù fèn bǐ jiào mǎn yì ？",
+    "corrected": "nǐ duì gōng sī de gōng zuò huán jìng zhōng nǎ ge bù fen bǐ jiào mǎn yì ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-019",
+    "field": "question_pinyin",
+    "text_zh": "丢的东西中最可惜的是什么？",
+    "original": "diū de dōng xī zhōng zuì kě xī de shì shén me ？",
+    "corrected": "diū de dōng xi zhōng zuì kě xī de shì shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-021",
+    "field": "question_pinyin",
+    "text_zh": "你跟明星见过面吗？",
+    "original": "nǐ gēn míng xīng jiàn guò miàn ma ？",
+    "corrected": "nǐ gēn míng xīng jiàn guo miàn ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-022",
+    "field": "question_pinyin",
+    "text_zh": "一天当中最开心的时候是什么时候？",
+    "original": "yī tiān dāng zhōng zuì kāi xīn de shí hòu shì shén me shí hòu ？",
+    "corrected": "yì tiān dāng zhōng zuì kāi xīn de shí hou shì shén me shí hou ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-023",
+    "field": "question_pinyin",
+    "text_zh": "请说一说吃早饭的好处。",
+    "original": "qǐng shuō yī shuō chī zǎo fàn de hǎo chù 。",
+    "corrected": "qǐng shuō yi shuō chī zǎo fàn de hǎo chù 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-024",
+    "field": "question_pinyin",
+    "text_zh": "请谈谈看漫画书的好处和坏处。",
+    "original": "qǐng tán tán kàn màn huà shū de hǎo chù hé huài chù 。",
+    "corrected": "qǐng tán tan kàn màn huà shū de hǎo chù hé huài chù 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-025",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢吃辣的菜吗？",
+    "original": "nǐ xǐ huān chī là de cài ma ？",
+    "corrected": "nǐ xǐ huan chī là de cài ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-027",
+    "field": "question_pinyin",
+    "text_zh": "你在穿衣打扮上花很多钱吗？",
+    "original": "nǐ zài chuān yī dǎ bàn shàng huā hěn duō qián ma ？",
+    "corrected": "nǐ zài chuān yī dǎ ban shàng huā hěn duō qián ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-028",
+    "field": "question_pinyin",
+    "text_zh": "看望住院的朋友时，你会带什么礼物？",
+    "original": "kàn wàng zhù yuàn de péng yǒu shí ， nǐ huì dài shén me lǐ wù ？",
+    "corrected": "kàn wàng zhù yuàn de péng you shí ， nǐ huì dài shén me lǐ wù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-029",
+    "field": "question_pinyin",
+    "text_zh": "你称赞过别人吗？",
+    "original": "nǐ chēng zàn guò bié rén ma ？",
+    "corrected": "nǐ chēng zàn guo bié rén ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-030",
+    "field": "question_pinyin",
+    "text_zh": "同事和上司之间的关系好吗？",
+    "original": "tóng shì hé shàng sī zhī jiān de guān xì hǎo ma ？",
+    "corrected": "tóng shì hé shàng sī zhī jiān de guān xi hǎo ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-032",
+    "field": "question_pinyin",
+    "text_zh": "使用电子邮件有什么好处？",
+    "original": "shǐ yòng diàn zi yóu jiàn yǒu shén me hǎo chù ？",
+    "corrected": "shǐ yòng diàn zǐ yóu jiàn yǒu shén me hǎo chù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-033",
+    "field": "question_pinyin",
+    "text_zh": "工作的时候用汉语吗？",
+    "original": "gōng zuò de shí hòu yòng hàn yǔ ma ？",
+    "corrected": "gōng zuò de shí hou yòng hàn yǔ ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-034",
+    "field": "question_pinyin",
+    "text_zh": "你养过宠物吗？",
+    "original": "nǐ yǎng guò chǒng wù ma ？",
+    "corrected": "nǐ yǎng guo chǒng wù ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-035",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢养猫还是养狗？",
+    "original": "nǐ xǐ huān yǎng māo hái shì yǎng gǒu ？",
+    "corrected": "nǐ xǐ huan yǎng māo hái shi yǎng gǒu ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-036",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢一个人去旅行吗？",
+    "original": "nǐ xǐ huān yí gè rén qù lǚ xíng ma ？",
+    "corrected": "nǐ xǐ huan yí gè rén qù lǚ xíng ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-037",
+    "field": "question_pinyin",
+    "text_zh": "请说说一次坐飞机的经历。",
+    "original": "qǐng shuō shuō yī cì zuò fēi jī de jīng lì 。",
+    "corrected": "qǐng shuō shuo yí cì zuò fēi jī de jīng lì 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-038",
+    "field": "question_pinyin",
+    "text_zh": "请说说你最喜欢的地方。",
+    "original": "qǐng shuō shuō nǐ zuì xǐ huān de dì fāng 。",
+    "corrected": "qǐng shuō shuo nǐ zuì xǐ huan de dì fang 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-039",
+    "field": "question_pinyin",
+    "text_zh": "你最喜欢的节日是什么？",
+    "original": "nǐ zuì xǐ huān de jié rì shì shén me ？",
+    "corrected": "nǐ zuì xǐ huan de jié rì shì shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-043",
+    "field": "question_pinyin",
+    "text_zh": "有机会的话，你想去国内旅行还是国外旅行？",
+    "original": "yǒu jī huì de huà ， nǐ xiǎng qù guó nèi lǚ xíng hái shì guó wài lǚ xíng ？",
+    "corrected": "yǒu jī huì de huà ， nǐ xiǎng qù guó nèi lǚ xíng hái shi guó wài lǚ xíng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-044",
+    "field": "question_pinyin",
+    "text_zh": "你最喜欢什么季节？为什么？",
+    "original": "nǐ zuì xǐ huān shén me jì jié ？ wèi shén me ？",
+    "corrected": "nǐ zuì xǐ huan shén me jì jié ？ wèi shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-045",
+    "field": "question_pinyin",
+    "text_zh": "上下班的路上你一般做什么？",
+    "original": "shàng xià bān de lù shàng nǐ yì bān zuò shén me ？",
+    "corrected": "shàng xià bān de lù shang nǐ yì bān zuò shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-046",
+    "field": "question_pinyin",
+    "text_zh": "你喜欢散步吗？",
+    "original": "nǐ xǐ huān sàn bù ma ？",
+    "corrected": "nǐ xǐ huan sàn bù ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-048",
+    "field": "question_pinyin",
+    "text_zh": "请简单介绍一下你的家人。",
+    "original": "qǐng jiǎn dān jiè shào yī xià nǐ de jiā rén 。",
+    "corrected": "qǐng jiǎn dān jiè shào yí xià nǐ de jiā rén 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-049",
+    "field": "question_pinyin",
+    "text_zh": "请简单介绍一下你住的地方。",
+    "original": "qǐng jiǎn dān jiè shào yī xià nǐ zhù de dì fāng 。",
+    "corrected": "qǐng jiǎn dān jiè shào yí xià nǐ zhù de dì fang 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P4-050",
+    "field": "question_pinyin",
+    "text_zh": "请简单介绍一下你的工作。",
+    "original": "qǐng jiǎn dān jiè shào yī xià nǐ de gōng zuò 。",
+    "corrected": "qǐng jiǎn dān jiè shào yí xià nǐ de gōng zuò 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P5-001",
+    "field": "question_pinyin",
+    "text_zh": "你认为一个人的学历和收入有关系吗？请说说你的看法。",
+    "original": "nǐ rèn wéi yí gè rén de xué lì hé shōu rù yǒu guān xì ma ？ qǐng shuō shuō nǐ de kàn fǎ 。",
+    "corrected": "nǐ rèn wéi yí gè rén de xué lì hé shōu rù yǒu guān xi ma ？ qǐng shuō shuo nǐ de kàn fǎ 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P5-002",
+    "field": "question_pinyin",
+    "text_zh": "如果价格差不多，在小型新车和大型二手车当中你会选哪一种？为什么？",
+    "original": "rú guǒ jià gé chà bu duō ， zài xiǎo xíng xīn chē hé dà xíng èr shǒu chē dāng zhōng nǐ huì xuǎn nǎ yī zhǒng ？ wèi shén me ？",
+    "corrected": "rú guǒ jià gé chà bu duō ， zài xiǎo xíng xīn chē hé dà xíng èr shǒu chē dāng zhōng nǐ huì xuǎn nǎ yì zhǒng ？ wèi shén me ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P5-013",
+    "field": "question_pinyin",
+    "text_zh": "让妈妈和孩子出国、爸爸独自在国内生活，你怎么看？",
+    "original": "ràng mā mā hé hái zi chū guó 、 bà bà dú zì zài guó nèi shēng huó ， nǐ zěn me kàn ？",
+    "corrected": "ràng mā ma hé hái zi chū guó 、 bà ba dú zì zài guó nèi shēng huó ， nǐ zěn me kàn ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P5-033",
+    "field": "question_pinyin",
+    "text_zh": "政府和个人谁应该承担更多的环保责任？",
+    "original": "zhèng fǔ hé gè rén shuí yīng gāi chéng dān gèng duō de huán bǎo zé rèn ？",
+    "corrected": "zhèng fǔ hé gè rén shéi yīng gāi chéng dān gèng duō de huán bǎo zé rèn ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P5-035",
+    "field": "question_pinyin",
+    "text_zh": "电子书会取代纸质书吗？",
+    "original": "diàn zi shū huì qǔ dài zhǐ zhì shū ma ？",
+    "corrected": "diàn zǐ shū huì qǔ dài zhǐ zhì shū ma ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-001",
+    "field": "question_pinyin",
+    "text_zh": "你每周三去练瑜伽，可今天特别累想回家休息。请给老师打电话说明情况，并改约时间。",
+    "original": "nǐ měi zhōu sān qù liàn yú jiā ， kě jīn tiān tè bié lèi xiǎng huí jiā xiū xī 。 qǐng gěi lǎo shī dǎ diàn huà shuō míng qíng kuàng ， bìng gǎi yuē shí jiān 。",
+    "corrected": "nǐ měi zhōu sān qù liàn yú jiā ， kě jīn tiān tè bié lèi xiǎng huí jiā xiū xi 。 qǐng gěi lǎo shī dǎ diàn huà shuō míng qíng kuàng ， bìng gǎi yuē shí jiān 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-002",
+    "field": "question_pinyin",
+    "text_zh": "朋友建议晚上吃烤肉，可是你不想吃。请委婉拒绝，并提出你的意见。",
+    "original": "péng yǒu jiàn yì wǎn shàng chī kǎo ròu ， kě shì nǐ bù xiǎng chī 。 qǐng wěi wǎn jù jué ， bìng tí chū nǐ de yì jiàn 。",
+    "corrected": "péng you jiàn yì wǎn shang chī kǎo ròu ， kě shì nǐ bù xiǎng chī 。 qǐng wěi wǎn jù jué ， bìng tí chū nǐ de yì jiàn 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-003",
+    "field": "question_pinyin",
+    "text_zh": "长途汽车就要出发，朋友突然去卫生间了。请向司机说明情况，请他等一等。",
+    "original": "cháng tú qì chē jiù yào chū fā ， péng yǒu tū rán qù wèi shēng jiān le 。 qǐng xiàng sī jī shuō míng qíng kuàng ， qǐng tā děng yī děng 。",
+    "corrected": "cháng tú qì chē jiù yào chū fā ， péng you tū rán qù wèi shēng jiān le 。 qǐng xiàng sī jī shuō míng qíng kuàng ， qǐng tā děng yi děng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-004",
+    "field": "question_pinyin",
+    "text_zh": "朋友的手机可能落在出租车上了。请安慰他，并提出解决办法。",
+    "original": "péng yǒu de shǒu jī kě néng luò zài chū zū chē shàng le 。 qǐng ān wèi tā ， bìng tí chū jiě jué bàn fǎ 。",
+    "corrected": "péng you de shǒu jī kě néng là zài chū zū chē shang le 。 qǐng ān wèi tā ， bìng tí chū jiě jué bàn fǎ 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-005",
+    "field": "question_pinyin",
+    "text_zh": "朋友考试没通过，非常难过。请安慰并鼓励他。",
+    "original": "péng yǒu kǎo shì méi tōng guò ， fēi cháng nán guò 。 qǐng ān wèi bìng gǔ lì tā 。",
+    "corrected": "péng you kǎo shì méi tōng guò ， fēi cháng nán guò 。 qǐng ān wèi bìng gǔ lì tā 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-006",
+    "field": "question_pinyin",
+    "text_zh": "朋友约你星期天见面，但你已有重要约会。请说明情况并重新约时间。",
+    "original": "péng yǒu yuē nǐ xīng qī tiān jiàn miàn ， dàn nǐ yǐ yǒu zhòng yào yuē huì 。 qǐng shuō míng qíng kuàng bìng zhòng xīn yuē shí jiān 。",
+    "corrected": "péng you yuē nǐ xīng qī tiān jiàn miàn ， dàn nǐ yǐ yǒu zhòng yào yuē huì 。 qǐng shuō míng qíng kuàng bìng chóng xīn yuē shí jiān 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-007",
+    "field": "question_pinyin",
+    "text_zh": "室友每天很晚回家，影响你休息。请跟他说明问题并提出要求。",
+    "original": "shì yǒu měi tiān hěn wǎn huí jiā ， yǐng xiǎng nǐ xiū xī 。 qǐng gēn tā shuō míng wèn tí bìng tí chū yāo qiú 。",
+    "corrected": "shì yǒu měi tiān hěn wǎn huí jiā ， yǐng xiǎng nǐ xiū xi 。 qǐng gēn tā shuō míng wèn tí bìng tí chū yāo qiú 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-010",
+    "field": "question_pinyin",
+    "text_zh": "路上有外国人遇到困难。请主动询问并帮助他。",
+    "original": "lù shàng yǒu wài guó rén yù dào kùn nán 。 qǐng zhǔ dòng xún wèn bìng bāng zhù tā 。",
+    "corrected": "lù shang yǒu wài guó rén yù dào kùn nan 。 qǐng zhǔ dòng xún wèn bìng bāng zhù tā 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-011",
+    "field": "question_pinyin",
+    "text_zh": "朋友送给你两张游乐园门票。请表示感谢，并约他一起去。",
+    "original": "péng yǒu sòng gěi nǐ liǎng zhāng yóu lè yuán mén piào 。 qǐng biǎo shì gǎn xiè ， bìng yuē tā yì qǐ qù 。",
+    "corrected": "péng you sòng gěi nǐ liǎng zhāng yóu lè yuán mén piào 。 qǐng biǎo shì gǎn xiè ， bìng yuē tā yì qǐ qù 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-012",
+    "field": "question_pinyin",
+    "text_zh": "机场工作人员说你的行李超重了。请询问解决办法并协商。",
+    "original": "jī chǎng gōng zuò rén yuán shuō nǐ de xíng lǐ chāo zhòng le 。 qǐng xún wèn jiě jué bàn fǎ bìng xié shāng 。",
+    "corrected": "jī chǎng gōng zuò rén yuán shuō nǐ de xíng li chāo zhòng le 。 qǐng xún wèn jiě jué bàn fǎ bìng xié shāng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-014",
+    "field": "question_pinyin",
+    "text_zh": "邻居晚上声音太大。请礼貌说明并请求降低音量。",
+    "original": "lín jū wǎn shǎng shēng yīn tài dà 。 qǐng lǐ mào shuō míng bìng qǐng qiú xiáng dī yīn liàng 。",
+    "corrected": "lín jū wǎn shang shēng yīn tài dà 。 qǐng lǐ mào shuō míng bìng qǐng qiú jiàng dī yīn liàng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-016",
+    "field": "question_pinyin",
+    "text_zh": "朋友约会迟到了四十分钟。请表达感受并提出以后准时的要求。",
+    "original": "péng yǒu yuē huì chí dào le sì shí fēn zhōng 。 qǐng biǎo dá gǎn shòu bìng tí chū yǐ hòu zhǔn shí de yāo qiú 。",
+    "corrected": "péng you yuē huì chí dào le sì shí fēn zhōng 。 qǐng biǎo dá gǎn shòu bìng tí chū yǐ hòu zhǔn shí de yāo qiú 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-017",
+    "field": "question_pinyin",
+    "text_zh": "朋友生病了却不想去医院。请劝他去看医生。",
+    "original": "péng yǒu shēng bìng liǎo què bù xiǎng qù yī yuàn 。 qǐng quàn tā qù kàn yī shēng 。",
+    "corrected": "péng you shēng bìng le què bù xiǎng qù yī yuàn 。 qǐng quàn tā qù kàn yī shēng 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-018",
+    "field": "question_pinyin",
+    "text_zh": "网购的衣服尺寸不合适。请联系客服要求换货或退款。",
+    "original": "wǎng gòu de yī fú chǐ cùn bù hé shì 。 qǐng lián xì kè fú yāo qiú huàn huò huò tuì kuǎn 。",
+    "corrected": "wǎng gòu de yī fu chǐ cùn bù hé shì 。 qǐng lián xì kè fú yāo qiú huàn huò huò tuì kuǎn 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "question",
+    "target_id": "P6-019",
+    "field": "question_pinyin",
+    "text_zh": "因为交通堵塞你没赶上飞机。请向航空公司说明并询问下一班航班。",
+    "original": "yīn wèi jiāo tōng dǔ sè nǐ méi gǎn shàng fēi jī 。 qǐng xiàng háng kōng gōng sī shuō míng bìng xún wèn xià yī bān háng bān 。",
+    "corrected": "yīn wèi jiāo tōng dǔ sè nǐ méi gǎn shàng fēi jī 。 qǐng xiàng háng kōng gōng sī shuō míng bìng xún wèn xià yì bān háng bān 。",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V01-Q2",
+    "field": "question_pinyin",
+    "text_zh": "谁坐在长椅上？",
+    "original": "shuí zuò zài zhǎng yǐ shàng ？",
+    "corrected": "shéi zuò zài cháng yǐ shang ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V01-Q3",
+    "field": "question_pinyin",
+    "text_zh": "猫在哪儿？",
+    "original": "māo zài nǎ ér ？",
+    "corrected": "māo zài nǎr ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V02-Q3",
+    "field": "question_pinyin",
+    "text_zh": "今天多少度？",
+    "original": "jīn tiān duō shǎo dù ？",
+    "corrected": "jīn tiān duō shao dù ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V03-Q3",
+    "field": "question_pinyin",
+    "text_zh": "葡萄多少钱？",
+    "original": "pú táo duō shǎo qián ？",
+    "corrected": "pú tao duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V04-Q2",
+    "field": "question_pinyin",
+    "text_zh": "左边的面包多少钱？",
+    "original": "zuǒ biān de miàn bāo duō shǎo qián ？",
+    "corrected": "zuǒ bian de miàn bāo duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V04-Q3",
+    "field": "question_pinyin",
+    "text_zh": "这本杂志多少钱？",
+    "original": "zhè běn zá zhì duō shǎo qián ？",
+    "corrected": "zhè běn zá zhì duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V04-Q4",
+    "field": "question_pinyin",
+    "text_zh": "手表多少钱？",
+    "original": "shǒu biǎo duō shǎo qián ？",
+    "corrected": "shǒu biǎo duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V06-Q2",
+    "field": "question_pinyin",
+    "text_zh": "猫在哪儿？",
+    "original": "māo zài nǎ ér ？",
+    "corrected": "māo zài nǎr ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V06-Q3",
+    "field": "question_pinyin",
+    "text_zh": "地上有几双鞋？",
+    "original": "dì shàng yǒu jǐ shuāng xié ？",
+    "corrected": "dì shang yǒu jǐ shuāng xié ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V10-Q4",
+    "field": "question_pinyin",
+    "text_zh": "行李有多重？",
+    "original": "xíng lǐ yǒu duō zhòng ？",
+    "corrected": "xíng li yǒu duō zhòng ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V11-Q3",
+    "field": "question_pinyin",
+    "text_zh": "墙上有几条裤子？",
+    "original": "qiáng shàng yǒu jǐ tiáo kù zi ？",
+    "corrected": "qiáng shang yǒu jǐ tiáo kù zi ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V11-Q4",
+    "field": "question_pinyin",
+    "text_zh": "地上有几双鞋？",
+    "original": "dì shàng yǒu jǐ shuāng xié ？",
+    "corrected": "dì shang yǒu jǐ shuāng xié ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V12-Q2",
+    "field": "question_pinyin",
+    "text_zh": "咖啡多少钱？",
+    "original": "kā fēi duō shǎo qián ？",
+    "corrected": "kā fēi duō shao qián ？",
+    "change_kind": "corrected"
+  },
+  {
+    "target_type": "visual_question",
+    "target_id": "vq-P2-V12-Q4",
+    "field": "question_pinyin",
+    "text_zh": "雨伞是干的还是湿的？",
+    "original": "yǔ sǎn shì gàn de hái shì shī de ？",
+    "corrected": "yǔ sǎn shì gān de hái shi shī de ？",
+    "change_kind": "corrected"
+  }
+]

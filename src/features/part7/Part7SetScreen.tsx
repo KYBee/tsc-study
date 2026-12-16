@@ -8,6 +8,8 @@ import { ErrorState } from '../../components/ErrorState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { LearningStatusButtons } from '../../components/LearningStatusButtons'
 import { LoadingState } from '../../components/LoadingState'
+import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
+import { findReferenceAnswer } from '../../data/referenceAnswers'
 import { SimpleAnswerEditor } from '../../components/SimpleAnswerEditor'
 import { REVIEW_VISUAL_ASSETS_ENABLED } from '../../data/localVisualAssetUrl'
 import { StoryGuidePanel } from './StoryGuidePanel'
@@ -134,6 +136,12 @@ export function Part7SetScreen() {
       <div className="secondary-actions">
         <Link
           className="secondary-button"
+          to={`/parts/7/sets/${visualSetId}/exam`}
+        >
+          실전 모드
+        </Link>
+        <Link
+          className="secondary-button"
           to={`/parts/7/sets/${visualSetId}/answer`}
         >
           이야기 구조 연습하기
@@ -147,6 +155,10 @@ export function Part7SetScreen() {
           </Link>
         )}
       </div>
+      <ReferenceAnswerPanel
+        key={`reference-${visualSetId}`}
+        answer={findReferenceAnswer('visual_set', visualSetId)}
+      />
       <details className="card details-panel supporting-materials">
         <summary>추가 학습 자료 보기</summary>
         <p className="source-context">

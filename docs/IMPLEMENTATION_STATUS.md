@@ -39,6 +39,18 @@ Part 3 실전 모드
 → 2초 준비·15초 답변·자동 종료
 → 종료 후 질문 확인과 자가 회상 평가
 
+Part 1·4·5·6 실전 모드
+→ Part 1: 중국어 질문 음성 1회 → 10초 답변
+→ Part 4: 질문 음성과 중국어 질문 표시 → 15초 준비·25초 답변
+→ Part 5: 질문 음성과 중국어 질문 표시 → 30초 준비·50초 답변
+→ Part 6: 질문 음성과 중국어 질문 표시 → 30초 준비·40초 답변
+→ 종료 후 질문 확인과 자가 회상 평가
+
+Part 7 실전 모드
+→ 그림 4장만 표시·30초 준비
+→ 90초 답변·자동 종료
+→ 종료 후 StoryGuide 확인과 자가 회상 평가
+
 HOME
 → Part 7 스토리 그림 12세트
 → VisualSet과 원본 StoryGuide
@@ -55,6 +67,15 @@ Part 2 12장과 Part 7 48장의 이름 지정 working 이미지 바이트는 Git
 운영자가 `VITE_ENABLE_TSC_REVIEW_VISUAL_ASSETS=true`를 명시한 build에서는
 동일한 60개 allowlist와 무결성 검증을 통과한 바이트만 제공한다. 이 설정은
 권리 승인으로 간주하지 않는다.
+
+## 병음 교정 overlay
+
+`data/working/quality-review-v1/pinyin-corrections.json`은 2026-12 품질 점검에서
+찾은 병음 오류 140개의 교정과 병음이 비어 있던 `LearningExpression` 34개의
+병음을 담는다. `scripts/build_pinyin_corrections.py`가 결정적으로 생성하고,
+앱은 fixture를 읽을 때 현재 값이 점검 당시 원래 값과 같을 때만 교정 값으로
+바꾼다. fixture와 원본은 그대로다. 사람 검수를 거치지 않은 working 교정이며
+상세는 [데이터·문제 품질 점검](DATA_QUALITY_AUDIT_2026-12.md)에 있다.
 
 ## 앱 개발 fixture
 
@@ -152,6 +173,17 @@ RecallAttempt를 보존하며 검수 전용 DB에는 영향을 주지 않는다.
 원문 추천 답변 48개가 있지만 검수 전 출처 답변으로만 표시하며 내 답변으로
 자동 저장하거나 AI 결과로 취급하지 않는다.
 
+## 참고 답안
+
+`D-039`에 따라 프로젝트가 직접 쓴 참고 답안 205개를
+`data/working/reference-answers-v1/reference-answers.json`에 둔다. Part 1
+4개, Part 3 84개, Part 4 50개, Part 5 36개, Part 6 19개, Part 7 그림 세트
+12개다. 모두 `project_created`·`review_needed`이고 원어민·강사 검수 전이다.
+문제 상세, 복습의 답변 보기, 실전 모드 종료 화면, Part 7 세트·이야기 작성
+화면에서 접힌 `참고 답안`으로 표시하며 구조 라벨, 병음, 한국어 해석을 함께
+볼 수 있다. 실전 모드 진행 중에는 보이지 않는다. fixture의 `ModelAnswer`는
+계속 0개이고 내 답변으로 자동 저장하지 않는다.
+
 ## 검증
 
 전체 fixture 생성·검증, Python unittest, IndexedDB migration 테스트,
@@ -165,7 +197,7 @@ Vitest 170개, typecheck, lint, production build, `npm run check:data`와
 ## 알려진 제한
 
 - 50문제는 모두 raw/review_needed working 데이터이며 사람 검수 전이다.
-- 중국어·병음·한국어를 수정하지 않았고 `ModelAnswer`를 만들지 않았다.
+- 중국어·병음·한국어를 수정하지 않았고 fixture의 `ModelAnswer`를 만들지 않았다. 참고 답안 205개는 별도 데이터이며 검수 전이다.
 - 저장소 내부 AI 백엔드, 확정 공급자·모델과 자연스럽게·Level 8 확장 결과는 없다.
 - 강의 기반 가이드는 3급 과정 맥락의 기초 전략이며 Level 8 공식 기준이 아니다.
 - 개인 데이터는 현재 브라우저와 origin에 종속된다.
