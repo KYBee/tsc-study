@@ -260,7 +260,7 @@
     "part": 3,
     "answer_zh": "太好了，谢谢你！那我就不客气了，今天有点儿热，我要一杯冰咖啡。这次你请我，下次一定让我请你吃饭。",
     "answer_pinyin": "tài hǎo le ， xiè xie nǐ ！ nà wǒ jiù bú kè qi le ， jīn tiān yǒu diǎnr rè ， wǒ yào yì bēi bīng kā fēi 。 zhè cì nǐ qǐng wǒ ， xià cì yí dìng ràng wǒ qǐng nǐ chī fàn 。",
-    "answer_ko": "정말 좋습니다. 감사합니다! 그럼 사양하지 않겠습니다. 오늘은 조금 더우니 아이스커피 한 잔으로 하겠습니다. 이번에는 사 주셨으니 다음에는 꼭 제가 식사를 대접하겠습니다.",
+    "answer_ko": "정말 좋습니다. 감사합니다! 그럼 사양하지 않겠습니다. 오늘은 조금 더우니 아이스커피 한 잔으로 하겠습니다. 이번에는 사 주시니 다음에는 꼭 제가 식사를 대접하겠습니다.",
     "structure_segments": [
       {
         "label": "반응",
@@ -338,7 +338,7 @@
     "part": 3,
     "answer_zh": "我最喜欢吃西瓜。因为西瓜又甜又好吃，夏天热的时候吃几块冰西瓜，马上就觉得凉快了。你也喜欢吃西瓜吗？",
     "answer_pinyin": "wǒ zuì xǐ huan chī xī guā 。 yīn wèi xī guā yòu tián yòu hǎo chī ， xià tiān rè de shí hou chī jǐ kuài bīng xī guā ， mǎ shàng jiù jué de liáng kuai le 。 nǐ yě xǐ huan chī xī guā ma ？",
-    "answer_ko": "저는 수박을 가장 좋아합니다. 수박은 달고 맛있어서, 여름에 더울 때 시원한 수박을 몇 조각 먹으면 금방 시원해지기 때문입니다. 당신도 수박을 좋아합니까?",
+    "answer_ko": "저는 수박을 가장 좋아합니다. 수박은 달고 맛있고, 여름에 더울 때 시원한 수박을 몇 조각 먹으면 금방 시원해지기 때문입니다. 당신도 수박을 좋아합니까?",
     "structure_segments": [
       {
         "label": "반응",
@@ -388,8 +388,8 @@
     "target_type": "question",
     "target_id": "P3-013",
     "part": 3,
-    "answer_zh": "可以，没问题。我今天下午没有别的安排，所以会议改到几点都行。你告诉我方便的时间，我马上通知其他同事。",
-    "answer_pinyin": "kě yǐ ， méi wèn tí 。 wǒ jīn tiān xià wǔ méi yǒu bié de ān pái ， suǒ yǐ huì yì gǎi dào jǐ diǎn dōu xíng 。 nǐ gào su wǒ fāng biàn de shí jiān ， wǒ mǎ shàng tōng zhī qí tā tóng shì 。",
+    "answer_zh": "可以，没问题。我今天下午没有别的安排，所以会议改到几点都行。你告诉我你方便的时间，我马上通知其他同事。",
+    "answer_pinyin": "kě yǐ ， méi wèn tí 。 wǒ jīn tiān xià wǔ méi yǒu bié de ān pái ， suǒ yǐ huì yì gǎi dào jǐ diǎn dōu xíng 。 nǐ gào su wǒ nǐ fāng biàn de shí jiān ， wǒ mǎ shàng tōng zhī qí tā tóng shì 。",
     "answer_ko": "네, 문제없습니다. 저는 오늘 오후에 다른 일정이 없어서 회의를 몇 시로 바꿔도 괜찮습니다. 편한 시간을 알려 주시면 제가 바로 다른 동료들에게 알리겠습니다.",
     "structure_segments": [
       {
@@ -402,7 +402,7 @@
       },
       {
         "label": "후속",
-        "content": "你告诉我方便的时间，我马上通知其他同事。"
+        "content": "你告诉我你方便的时间，我马上通知其他同事。"
       }
     ],
     "answer_status": "review_needed",
@@ -442,7 +442,7 @@
     "part": 3,
     "answer_zh": "定在明天下午三点了。客户说上午有别的事，所以我们决定下午开，地点在三楼会议室。到时候你也一起参加吧。",
     "answer_pinyin": "dìng zài míng tiān xià wǔ sān diǎn le 。 kè hù shuō shàng wǔ yǒu bié de shì ， suǒ yǐ wǒ men jué dìng xià wǔ kāi ， dì diǎn zài sān lóu huì yì shì 。 dào shí hou nǐ yě yì qǐ cān jiā ba 。",
-    "answer_ko": "내일 오후 세 시로 정했습니다. 고객이 오전에는 다른 일이 있다고 해서 오후에 하기로 결정했고, 장소는 삼 층 회의실입니다. 그때 당신도 같이 참석합시다.",
+    "answer_ko": "내일 오후 세 시로 정했습니다. 고객이 오전에는 다른 일이 있다고 해서 오후에 하기로 결정했고, 장소는 삼 층 회의실입니다. 그때 당신도 같이 참석해 주십시오.",
     "structure_segments": [
       {
         "label": "반응",
@@ -805,7 +805,7 @@
     "target_id": "P3-029",
     "part": 3,
     "answer_zh": "没问题，让我看看。这是中文的电子邮件吧，内容不太长，十分钟左右就能翻译完。要是有不清楚的地方，我再问你。",
-    "answer_pinyin": "méi wèn tí ， ràng wǒ kàn kan 。 zhè shì zhōng wén de diàn zǐ yóu jiàn ba ， nèi róng bú tài cháng ， shí fēn zhōng zuǒ yòu jiù néng fān yì wán 。 yào shì yǒu bù qīng chu de dì fang ， wǒ zài wèn nǐ 。",
+    "answer_pinyin": "méi wèn tí ， ràng wǒ kàn kan 。 zhè shì zhōng wén de diàn zǐ yóu jiàn ba ， nèi róng bú tài cháng ， shí fēn zhōng zuǒ yòu jiù néng fān yì wán 。 yào shi yǒu bù qīng chu de dì fang ， wǒ zài wèn nǐ 。",
     "answer_ko": "문제없습니다. 제가 한번 보겠습니다. 중국어로 된 이메일이군요. 내용이 그리 길지 않아서 십 분 정도면 번역을 끝낼 수 있습니다. 잘 모르는 부분이 있으면 다시 여쭤보겠습니다.",
     "structure_segments": [
       {
@@ -1116,8 +1116,8 @@
     "target_type": "question",
     "target_id": "P3-041",
     "part": 3,
-    "answer_zh": "别紧张，第一天上班大家都这样。我刚进公司的时候也特别紧张，不过同事们都很热情，很快就适应了。相信你也一定能做好。",
-    "answer_pinyin": "bié jǐn zhāng ， dì yī tiān shàng bān dà jiā dōu zhè yàng 。 wǒ gāng jìn gōng sī de shí hou yě tè bié jǐn zhāng ， bú guò tóng shì men dōu hěn rè qíng ， hěn kuài jiù shì yìng le 。 xiāng xìn nǐ yě yí dìng néng zuò hǎo 。",
+    "answer_zh": "别紧张，第一天上班大家都这样。我刚进公司的时候也特别紧张，不过同事们都很热情，我很快就适应了。相信你也一定能做好。",
+    "answer_pinyin": "bié jǐn zhāng ， dì yī tiān shàng bān dà jiā dōu zhè yàng 。 wǒ gāng jìn gōng sī de shí hou yě tè bié jǐn zhāng ， bú guò tóng shì men dōu hěn rè qíng ， wǒ hěn kuài jiù shì yìng le 。 xiāng xìn nǐ yě yí dìng néng zuò hǎo 。",
     "answer_ko": "긴장하지 마십시오. 첫 출근 날에는 누구나 다 그렇습니다. 저도 회사에 막 들어왔을 때 무척 긴장했지만, 동료들이 모두 친절해서 금방 적응했습니다. 당신도 틀림없이 잘 해낼 거라고 믿습니다.",
     "structure_segments": [
       {
@@ -1126,7 +1126,7 @@
       },
       {
         "label": "설명",
-        "content": "我刚进公司的时候也特别紧张，不过同事们都很热情，很快就适应了。"
+        "content": "我刚进公司的时候也特别紧张，不过同事们都很热情，我很快就适应了。"
       },
       {
         "label": "후속",
@@ -1326,7 +1326,7 @@
     "part": 3,
     "answer_zh": "谢谢，其实我自己也没想到。这几年多亏了同事们的帮助，我才能有这样的机会。以后我会更加努力工作的。",
     "answer_pinyin": "xiè xie ， qí shí wǒ zì jǐ yě méi xiǎng dào 。 zhè jǐ nián duō kuī le tóng shì men de bāng zhù ， wǒ cái néng yǒu zhè yàng de jī huì 。 yǐ hòu wǒ huì gèng jiā nǔ lì gōng zuò de 。",
-    "answer_ko": "고맙습니다. 사실 저 자신도 생각하지 못했습니다. 지난 몇 년 동안 동료들이 도와준 덕분에 이런 기회를 얻을 수 있었습니다. 앞으로 더욱 열심히 일하겠습니다.",
+    "answer_ko": "고맙습니다. 사실 저 자신도 예상하지 못했습니다. 지난 몇 년 동안 동료들이 도와준 덕분에 이런 기회를 얻을 수 있었습니다. 앞으로 더욱 열심히 일하겠습니다.",
     "structure_segments": [
       {
         "label": "반응",
@@ -1352,7 +1352,7 @@
     "part": 3,
     "answer_zh": "真的吗？太厉害了，恭喜你！你每天都学习到很晚，能取得这么好的成绩，我一点儿也不觉得奇怪。今天我们一起庆祝一下吧。",
     "answer_pinyin": "zhēn de ma ？ tài lì hai le ， gōng xǐ nǐ ！ nǐ měi tiān dōu xué xí dào hěn wǎn ， néng qǔ dé zhè me hǎo de chéng jì ， wǒ yì diǎnr yě bù jué de qí guài 。 jīn tiān wǒ men yì qǐ qìng zhù yí xià ba 。",
-    "answer_ko": "정말입니까? 정말 대단합니다. 축하합니다! 매일 늦게까지 공부했으니 이렇게 좋은 성적을 받은 것이 저는 조금도 이상하지 않습니다. 오늘 같이 축하합시다.",
+    "answer_ko": "정말입니까? 정말 대단합니다. 축하합니다! 매일 늦게까지 공부했으니 이렇게 좋은 성적을 받은 것이 저는 조금도 놀랍지 않습니다. 오늘 같이 축하합시다.",
     "structure_segments": [
       {
         "label": "반응",
@@ -1558,9 +1558,9 @@
     "target_type": "question",
     "target_id": "P3-058",
     "part": 3,
-    "answer_zh": "我在网上订机票呢。下个月我打算跟家人一起去中国旅行，现在买的话，价格比较便宜。你有没有推荐的地方？",
-    "answer_pinyin": "wǒ zài wǎng shàng dìng jī piào ne 。 xià gè yuè wǒ dǎ suàn gēn jiā rén yì qǐ qù zhōng guó lǚ xíng ， xiàn zài mǎi de huà ， jià gé bǐ jiào pián yi 。 nǐ yǒu méi yǒu tuī jiàn de dì fang ？",
-    "answer_ko": "저는 인터넷으로 비행기표를 예매하고 있습니다. 다음 달에 가족과 함께 중국으로 여행을 갈 계획인데, 지금 사면 가격이 비교적 쌉니다. 추천할 만한 곳이 있습니까?",
+    "answer_zh": "我在网上订机票呢。下个月我打算跟家人一起去中国旅行，现在买的话，比较便宜。你有没有推荐的地方？",
+    "answer_pinyin": "wǒ zài wǎng shàng dìng jī piào ne 。 xià gè yuè wǒ dǎ suàn gēn jiā rén yì qǐ qù zhōng guó lǚ xíng ， xiàn zài mǎi de huà ， bǐ jiào pián yi 。 nǐ yǒu méi yǒu tuī jiàn de dì fang ？",
+    "answer_ko": "저는 인터넷으로 비행기표를 예매하고 있습니다. 다음 달에 가족과 함께 중국으로 여행을 갈 계획인데, 지금 사면 비교적 쌉니다. 추천할 만한 곳이 있습니까?",
     "structure_segments": [
       {
         "label": "반응",
@@ -1568,7 +1568,7 @@
       },
       {
         "label": "설명",
-        "content": "下个月我打算跟家人一起去中国旅行，现在买的话，价格比较便宜。"
+        "content": "下个月我打算跟家人一起去中国旅行，现在买的话，比较便宜。"
       },
       {
         "label": "후속",
@@ -1612,7 +1612,7 @@
     "part": 3,
     "answer_zh": "我们是通过朋友介绍认识的。第一次见面的时候，我们聊得特别开心，后来就开始交往了。现在已经结婚三年了。",
     "answer_pinyin": "wǒ men shì tōng guò péng you jiè shào rèn shi de 。 dì yī cì jiàn miàn de shí hou ， wǒ men liáo de tè bié kāi xīn ， hòu lái jiù kāi shǐ jiāo wǎng le 。 xiàn zài yǐ jīng jié hūn sān nián le 。",
-    "answer_ko": "저희는 친구의 소개로 알게 되었습니다. 처음 만났을 때 이야기가 정말 즐겁게 잘 통했고, 그 뒤로 사귀기 시작했습니다. 지금은 결혼한 지 벌써 삼 년이 되었습니다.",
+    "answer_ko": "저희는 친구의 소개로 알게 되었습니다. 처음 만났을 때 정말 즐겁게 이야기를 나눴고, 그 뒤로 사귀기 시작했습니다. 지금은 결혼한 지 벌써 삼 년이 되었습니다.",
     "structure_segments": [
       {
         "label": "반응",
@@ -1950,7 +1950,7 @@
     "part": 3,
     "answer_zh": "好啊，我正好想出去活动活动。最近一直坐在办公室里工作，很长时间没运动了。我们星期六早上八点在地铁站见面，怎么样？",
     "answer_pinyin": "hǎo a ， wǒ zhèng hǎo xiǎng chū qu huó dòng huó dòng 。 zuì jìn yì zhí zuò zài bàn gōng shì lǐ gōng zuò ， hěn cháng shí jiān méi yùn dòng le 。 wǒ men xīng qī liù zǎo shang bā diǎn zài dì tiě zhàn jiàn miàn ， zěn me yàng ？",
-    "answer_ko": "좋습니다. 저도 마침 밖에 나가서 몸을 좀 움직이고 싶었습니다. 요즘 계속 사무실에 앉아서 일만 하느라 오랫동안 운동을 하지 못했습니다. 토요일 아침 여덟 시에 지하철역에서 만나는 것이 어떻습니까?",
+    "answer_ko": "좋습니다. 저도 마침 밖에 나가서 몸을 좀 움직이고 싶었습니다. 요즘 계속 사무실에 앉아서 일했고, 오랫동안 운동을 하지 않았습니다. 토요일 아침 여덟 시에 지하철역에서 만나는 것이 어떻습니까?",
     "structure_segments": [
       {
         "label": "반응",
@@ -2028,7 +2028,7 @@
     "part": 3,
     "answer_zh": "对，我差不多每个星期都来一次。这儿离我们公司很近，菜做得很地道，价格也不贵。今天我给你推荐几个好吃的菜吧。",
     "answer_pinyin": "duì ， wǒ chà bu duō měi gè xīng qī dōu lái yí cì 。 zhèr lí wǒ men gōng sī hěn jìn ， cài zuò de hěn dì dao ， jià gé yě bú guì 。 jīn tiān wǒ gěi nǐ tuī jiàn jǐ gè hǎo chī de cài ba 。",
-    "answer_ko": "네, 저는 거의 매주 한 번씩 옵니다. 여기는 저희 회사에서 가깝고, 음식 맛이 제대로이며 가격도 비싸지 않습니다. 오늘은 제가 맛있는 요리를 몇 가지 추천해 드리겠습니다.",
+    "answer_ko": "네, 저는 거의 매주 한 번씩 옵니다. 여기는 저희 회사에서 가깝고, 음식 맛이 본고장 그대로이고 가격도 비싸지 않습니다. 오늘은 제가 맛있는 요리를 몇 가지 추천해 드리겠습니다.",
     "structure_segments": [
       {
         "label": "반응",
@@ -2380,9 +2380,9 @@
     "target_type": "question",
     "target_id": "P4-005",
     "part": 4,
-    "answer_zh": "我买衣服和鞋子的时候，不太喜欢买名牌。因为名牌的价格太贵了，而且我觉得穿着舒服比牌子更重要。比如，我现在穿的这双运动鞋不是名牌，可是又轻又舒服，已经穿了两年了。所以我一般只买适合自己的东西。",
-    "answer_pinyin": "wǒ mǎi yī fu hé xié zi de shí hou ， bú tài xǐ huan mǎi míng pái 。 yīn wèi míng pái de jià gé tài guì le ， ér qiě wǒ jué de chuān zhe shū fu bǐ pái zi gèng zhòng yào 。 bǐ rú ， wǒ xiàn zài chuān de zhè shuāng yùn dòng xié bú shì míng pái ， kě shì yòu qīng yòu shū fu ， yǐ jīng chuān le liǎng nián le 。 suǒ yǐ wǒ yì bān zhǐ mǎi shì hé zì jǐ de dōng xi 。",
-    "answer_ko": "저는 옷과 신발을 살 때 명품을 사는 것을 그다지 좋아하지 않습니다. 명품은 가격이 너무 비싸고, 또 저는 입었을 때 편한 것이 브랜드보다 더 중요하다고 생각하기 때문입니다. 예를 들어 제가 지금 신고 있는 이 운동화는 명품이 아니지만, 가볍고 편해서 벌써 이 년째 신고 있습니다. 그래서 저는 보통 저에게 맞는 물건만 삽니다.",
+    "answer_zh": "我买衣服和鞋子的时候，不太喜欢买名牌。因为名牌的价格太高了，而且我觉得穿着舒服比牌子更重要。比如，我现在穿的这双运动鞋不是名牌，可是又轻又舒服，已经穿了两年了。所以我一般只买适合自己的东西。",
+    "answer_pinyin": "wǒ mǎi yī fu hé xié zi de shí hou ， bú tài xǐ huan mǎi míng pái 。 yīn wèi míng pái de jià gé tài gāo le ， ér qiě wǒ jué de chuān zhe shū fu bǐ pái zi gèng zhòng yào 。 bǐ rú ， wǒ xiàn zài chuān de zhè shuāng yùn dòng xié bú shì míng pái ， kě shì yòu qīng yòu shū fu ， yǐ jīng chuān le liǎng nián le 。 suǒ yǐ wǒ yì bān zhǐ mǎi shì hé zì jǐ de dōng xi 。",
+    "answer_ko": "저는 옷과 신발을 살 때 명품을 사는 것을 그다지 좋아하지 않습니다. 명품은 가격이 너무 높고, 또 저는 입었을 때 편한 것이 브랜드보다 더 중요하다고 생각하기 때문입니다. 예를 들어 제가 지금 신고 있는 이 운동화는 명품이 아니지만, 가볍고 편해서 벌써 이 년째 신고 있습니다. 그래서 저는 보통 저에게 맞는 물건만 삽니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2390,7 +2390,7 @@
       },
       {
         "label": "이유",
-        "content": "因为名牌的价格太贵了，而且我觉得穿着舒服比牌子更重要。"
+        "content": "因为名牌的价格太高了，而且我觉得穿着舒服比牌子更重要。"
       },
       {
         "label": "예시·경험",
@@ -2442,7 +2442,7 @@
     "part": 4,
     "answer_zh": "我一个星期大概运动三次。因为我每天坐在办公室里工作，如果不运动，身体就会越来越差。比如，星期二和星期四下班后，我会去健身房锻炼一个小时，星期六早上还会去爬山。总之，坚持运动让我觉得更有精神。",
     "answer_pinyin": "wǒ yí gè xīng qī dà gài yùn dòng sān cì 。 yīn wèi wǒ měi tiān zuò zài bàn gōng shì lǐ gōng zuò ， rú guǒ bú yùn dòng ， shēn tǐ jiù huì yuè lái yuè chà 。 bǐ rú ， xīng qī èr hé xīng qī sì xià bān hòu ， wǒ huì qù jiàn shēn fáng duàn liàn yí gè xiǎo shí ， xīng qī liù zǎo shang hái huì qù pá shān 。 zǒng zhī ， jiān chí yùn dòng ràng wǒ jué de gèng yǒu jīng shen 。",
-    "answer_ko": "저는 일주일에 대략 세 번 운동합니다. 매일 사무실에 앉아서 일하기 때문에, 운동을 하지 않으면 몸이 점점 나빠질 것이기 때문입니다. 예를 들어 화요일과 목요일 퇴근 후에는 헬스장에 가서 한 시간 동안 운동하고, 토요일 아침에는 등산도 갑니다. 결론적으로 꾸준한 운동은 제가 더 활기차다고 느끼게 해 줍니다.",
+    "answer_ko": "저는 일주일에 대략 세 번 운동합니다. 매일 사무실에 앉아서 일하다 보니, 운동을 하지 않으면 몸이 점점 나빠질 것이기 때문입니다. 예를 들어 화요일과 목요일 퇴근 후에는 헬스장에 가서 한 시간 동안 운동하고, 토요일 아침에는 등산도 갑니다. 결론적으로 꾸준한 운동은 제가 더 활기차다고 느끼게 해 줍니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2532,7 +2532,7 @@
     "part": 4,
     "answer_zh": "我周末一般不早起。因为平时每天六点半就要起床上班，所以周末我想多睡一会儿。比如上个星期六，我睡到上午十点才起来，然后慢慢地吃了早饭，觉得身体轻松多了。总之，周末睡懒觉是我最好的休息方式。",
     "answer_pinyin": "wǒ zhōu mò yì bān bù zǎo qǐ 。 yīn wèi píng shí měi tiān liù diǎn bàn jiù yào qǐ chuáng shàng bān ， suǒ yǐ zhōu mò wǒ xiǎng duō shuì yí huìr 。 bǐ rú shàng gè xīng qī liù ， wǒ shuì dào shàng wǔ shí diǎn cái qǐ lai ， rán hòu màn màn de chī le zǎo fàn ， jué de shēn tǐ qīng sōng duō le 。 zǒng zhī ， zhōu mò shuì lǎn jiào shì wǒ zuì hǎo de xiū xi fāng shì 。",
-    "answer_ko": "저는 주말에는 보통 일찍 일어나지 않습니다. 평소에는 매일 여섯 시 반이면 일어나서 출근해야 하기 때문에, 주말에는 좀 더 자고 싶습니다. 예를 들어 지난주 토요일에 저는 오전 열 시가 되어서야 일어났고, 그 후 천천히 아침을 먹었더니 몸이 훨씬 가벼워진 느낌이었습니다. 결론적으로 주말에 늦잠을 자는 것이 저에게 가장 좋은 휴식 방법입니다.",
+    "answer_ko": "저는 주말에는 보통 일찍 일어나지 않습니다. 평소에는 매일 여섯 시 반이면 일어나서 출근해야 하기 때문에, 주말에는 좀 더 자고 싶습니다. 예를 들어 지난주 토요일에 저는 오전 열 시가 되어서야 일어났고, 그 후 천천히 아침을 먹었는데, 몸이 훨씬 가벼워진 느낌이었습니다. 결론적으로 주말에 늦잠을 자는 것이 저에게 가장 좋은 휴식 방법입니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2680,9 +2680,9 @@
     "target_type": "question",
     "target_id": "P4-015",
     "part": 4,
-    "answer_zh": "我更喜欢纸质书。因为看纸质书的时候眼睛不容易累，而且可以直接在书上写自己的想法。比如我学汉语的时候，常常在书上画线、写笔记，这样复习起来很方便。所以虽然电子书很轻，但是我还是习惯看纸质书。",
-    "answer_pinyin": "wǒ gèng xǐ huan zhǐ zhì shū 。 yīn wèi kàn zhǐ zhì shū de shí hou yǎn jing bù róng yì lèi ， ér qiě kě yǐ zhí jiē zài shū shang xiě zì jǐ de xiǎng fǎ 。 bǐ rú wǒ xué hàn yǔ de shí hou ， cháng cháng zài shū shang huà xiàn 、 xiě bǐ jì ， zhè yàng fù xí qǐ lai hěn fāng biàn 。 suǒ yǐ suī rán diàn zǐ shū hěn qīng ， dàn shì wǒ hái shi xí guàn kàn zhǐ zhì shū 。",
-    "answer_ko": "저는 종이책을 더 좋아합니다. 종이책을 볼 때는 눈이 쉽게 피곤해지지 않고, 또 책에 직접 자기 생각을 적을 수 있기 때문입니다. 예를 들어 저는 중국어를 공부할 때 자주 책에 줄을 긋고 필기를 하는데, 이렇게 하면 복습하기가 매우 편리합니다. 그래서 비록 전자책이 가볍기는 하지만, 저는 여전히 종이책을 보는 것이 익숙합니다.",
+    "answer_zh": "我更喜欢纸质书。因为看纸质书的时候眼睛不容易累，而且可以直接在书上写自己的想法。比如我学汉语的时候，常常在书上画线、写笔记，这样复习起来很方便。所以虽然电子书很方便，但是我还是习惯看纸质书。",
+    "answer_pinyin": "wǒ gèng xǐ huan zhǐ zhì shū 。 yīn wèi kàn zhǐ zhì shū de shí hou yǎn jing bù róng yì lèi ， ér qiě kě yǐ zhí jiē zài shū shang xiě zì jǐ de xiǎng fǎ 。 bǐ rú wǒ xué hàn yǔ de shí hou ， cháng cháng zài shū shang huà xiàn 、 xiě bǐ jì ， zhè yàng fù xí qǐ lai hěn fāng biàn 。 suǒ yǐ suī rán diàn zǐ shū hěn fāng biàn ， dàn shì wǒ hái shi xí guàn kàn zhǐ zhì shū 。",
+    "answer_ko": "저는 종이책을 더 좋아합니다. 종이책을 볼 때는 눈이 쉽게 피곤해지지 않고, 또 책에 직접 자기 생각을 적을 수 있기 때문입니다. 예를 들어 저는 중국어를 공부할 때 자주 책에 줄을 긋고 필기를 하는데, 이렇게 하면 복습하기가 매우 편리합니다. 그래서 비록 전자책이 편리하기는 하지만, 저는 여전히 종이책을 보는 것이 익숙합니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2698,7 +2698,7 @@
       },
       {
         "label": "정리",
-        "content": "所以虽然电子书很轻，但是我还是习惯看纸质书。"
+        "content": "所以虽然电子书很方便，但是我还是习惯看纸质书。"
       }
     ],
     "answer_status": "review_needed",
@@ -2920,9 +2920,9 @@
     "target_type": "question",
     "target_id": "P4-023",
     "part": 4,
-    "answer_zh": "我觉得吃早饭对身体和工作都有很多好处。首先，吃了早饭上午才有精神；其次，按时吃饭对胃也很好。以前我常常不吃早饭就去上班，结果十点多就饿得没办法认真工作。所以现在不管多忙，我每天都坚持吃早饭。",
-    "answer_pinyin": "wǒ jué de chī zǎo fàn duì shēn tǐ hé gōng zuò dōu yǒu hěn duō hǎo chù 。 shǒu xiān ， chī le zǎo fàn shàng wǔ cái yǒu jīng shen ； qí cì ， àn shí chī fàn duì wèi yě hěn hǎo 。 yǐ qián wǒ cháng cháng bù chī zǎo fàn jiù qù shàng bān ， jié guǒ shí diǎn duō jiù è de méi bàn fǎ rèn zhēn gōng zuò 。 suǒ yǐ xiàn zài bù guǎn duō máng ， wǒ měi tiān dōu jiān chí chī zǎo fàn 。",
-    "answer_ko": "저는 아침을 먹는 것이 몸과 일 모두에 좋은 점이 많다고 생각합니다. 우선 아침을 먹어야 오전에 기운이 나고, 다음으로 제때 식사하는 것은 위에도 좋습니다. 예전에 저는 자주 아침을 먹지 않고 출근했는데, 그 결과 열 시가 조금 넘으면 배가 고파서 제대로 일할 수가 없었습니다. 그래서 지금은 아무리 바빠도 저는 매일 꾸준히 아침을 먹습니다.",
+    "answer_zh": "我觉得吃早饭对身体和工作都有很多好处。首先，吃了早饭上午才有精神；其次，按时吃早饭对胃也很好。以前我常常不吃早饭就去上班，结果十点多就饿得没办法认真工作。所以现在不管多忙，我每天都坚持吃早饭。",
+    "answer_pinyin": "wǒ jué de chī zǎo fàn duì shēn tǐ hé gōng zuò dōu yǒu hěn duō hǎo chù 。 shǒu xiān ， chī le zǎo fàn shàng wǔ cái yǒu jīng shen ； qí cì ， àn shí chī zǎo fàn duì wèi yě hěn hǎo 。 yǐ qián wǒ cháng cháng bù chī zǎo fàn jiù qù shàng bān ， jié guǒ shí diǎn duō jiù è de méi bàn fǎ rèn zhēn gōng zuò 。 suǒ yǐ xiàn zài bù guǎn duō máng ， wǒ měi tiān dōu jiān chí chī zǎo fàn 。",
+    "answer_ko": "저는 아침을 먹는 것이 몸과 일 모두에 좋은 점이 많다고 생각합니다. 우선 아침을 먹어야 오전에 기운이 나고, 다음으로 제때 아침을 먹는 것은 위에도 좋습니다. 예전에 저는 자주 아침을 먹지 않고 출근했는데, 그 결과 열 시가 조금 넘으면 배가 고파서 제대로 일할 수가 없었습니다. 그래서 지금은 아무리 바빠도 저는 매일 꾸준히 아침을 먹습니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2930,7 +2930,7 @@
       },
       {
         "label": "이유",
-        "content": "首先，吃了早饭上午才有精神；其次，按时吃饭对胃也很好。"
+        "content": "首先，吃了早饭上午才有精神；其次，按时吃早饭对胃也很好。"
       },
       {
         "label": "예시·경험",
@@ -2952,7 +2952,7 @@
     "part": 4,
     "answer_zh": "我觉得看漫画书有好处，也有坏处。好处是漫画书又有意思又容易懂，可以让人放松心情。坏处是看得太多会浪费时间，比如我上中学的时候，常常因为看漫画没写完作业。所以只要控制好时间，看漫画书就没有问题。",
     "answer_pinyin": "wǒ jué de kàn màn huà shū yǒu hǎo chù ， yě yǒu huài chù 。 hǎo chù shì màn huà shū yòu yǒu yì si yòu róng yì dǒng ， kě yǐ ràng rén fàng sōng xīn qíng 。 huài chù shì kàn de tài duō huì làng fèi shí jiān ， bǐ rú wǒ shàng zhōng xué de shí hou ， cháng cháng yīn wèi kàn màn huà méi xiě wán zuò yè 。 suǒ yǐ zhǐ yào kòng zhì hǎo shí jiān ， kàn màn huà shū jiù méi yǒu wèn tí 。",
-    "answer_ko": "저는 만화책을 보는 것에는 장점도 있고 단점도 있다고 생각합니다. 장점은 만화책이 재미있고 이해하기 쉬워서 기분을 편안하게 해 줄 수 있다는 것입니다. 단점은 너무 많이 보면 시간을 낭비하게 된다는 것인데, 예를 들어 저는 중학교에 다닐 때 만화를 보느라 숙제를 다 하지 못한 적이 자주 있었습니다. 그래서 시간만 잘 조절하면 만화책을 보는 것은 문제가 없습니다.",
+    "answer_ko": "저는 만화책을 보는 것에는 장점도 있고 단점도 있다고 생각합니다. 장점은 만화책이 재미있고 이해하기 쉬워서 기분을 편안하게 해 줄 수 있다는 것입니다. 단점은 너무 많이 보면 시간을 낭비하게 된다는 것인데, 예를 들어 저는 중고등학교에 다닐 때 만화를 보느라 숙제를 다 하지 못한 적이 자주 있었습니다. 그래서 시간만 잘 조절하면 만화책을 보는 것은 문제가 없습니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -2980,8 +2980,8 @@
     "target_type": "question",
     "target_id": "P4-025",
     "part": 4,
-    "answer_zh": "我非常喜欢吃辣的菜。因为辣的菜味道很香，吃的时候会出汗，吃完以后觉得特别舒服。比如，我去中国旅行的时候吃过一次四川火锅，虽然辣得一直喝水，但是觉得非常好吃。所以我每个星期都会吃一两次辣的菜。",
-    "answer_pinyin": "wǒ fēi cháng xǐ huan chī là de cài 。 yīn wèi là de cài wèi dào hěn xiāng ， chī de shí hou huì chū hàn ， chī wán yǐ hòu jué de tè bié shū fu 。 bǐ rú ， wǒ qù zhōng guó lǚ xíng de shí hou chī guo yí cì sì chuān huǒ guō ， suī rán là de yì zhí hē shuǐ ， dàn shì jué de fēi cháng hǎo chī 。 suǒ yǐ wǒ měi gè xīng qī dōu huì chī yì liǎng cì là de cài 。",
+    "answer_zh": "我非常喜欢吃辣的菜。因为辣的菜味道很香，吃的时候会出汗，吃完以后觉得特别舒服。比如，我去中国旅行的时候吃过一次四川火锅，虽然辣得我一直喝水，但是觉得非常好吃。所以我每个星期都会吃一两次辣的菜。",
+    "answer_pinyin": "wǒ fēi cháng xǐ huan chī là de cài 。 yīn wèi là de cài wèi dào hěn xiāng ， chī de shí hou huì chū hàn ， chī wán yǐ hòu jué de tè bié shū fu 。 bǐ rú ， wǒ qù zhōng guó lǚ xíng de shí hou chī guo yí cì sì chuān huǒ guō ， suī rán là de wǒ yì zhí hē shuǐ ， dàn shì jué de fēi cháng hǎo chī 。 suǒ yǐ wǒ měi gè xīng qī dōu huì chī yì liǎng cì là de cài 。",
     "answer_ko": "저는 매운 음식을 먹는 것을 매우 좋아합니다. 매운 음식은 향이 아주 좋고, 먹을 때 땀이 나서 다 먹고 나면 특히 개운하게 느껴지기 때문입니다. 예를 들어 저는 중국에 여행 갔을 때 쓰촨 훠궈를 한 번 먹어 봤는데, 비록 매워서 계속 물을 마셨지만 매우 맛있다고 느꼈습니다. 그래서 저는 매주 한두 번은 매운 음식을 먹습니다.",
     "structure_segments": [
       {
@@ -2994,7 +2994,7 @@
       },
       {
         "label": "예시·경험",
-        "content": "比如，我去中国旅行的时候吃过一次四川火锅，虽然辣得一直喝水，但是觉得非常好吃。"
+        "content": "比如，我去中国旅行的时候吃过一次四川火锅，虽然辣得我一直喝水，但是觉得非常好吃。"
       },
       {
         "label": "정리",
@@ -3132,7 +3132,7 @@
     "part": 4,
     "answer_zh": "在我们公司，同事和上司之间的关系比较好。因为上司常常听大家的意见，也愿意帮助我们。比如每个星期开会的时候，经理都会先问大家有什么困难，然后一起想办法。所以大家工作的时候都很愉快。",
     "answer_pinyin": "zài wǒ men gōng sī ， tóng shì hé shàng sī zhī jiān de guān xi bǐ jiào hǎo 。 yīn wèi shàng sī cháng cháng tīng dà jiā de yì jiàn ， yě yuàn yì bāng zhù wǒ men 。 bǐ rú měi gè xīng qī kāi huì de shí hou ， jīng lǐ dōu huì xiān wèn dà jiā yǒu shén me kùn nan ， rán hòu yì qǐ xiǎng bàn fǎ 。 suǒ yǐ dà jiā gōng zuò de shí hou dōu hěn yú kuài 。",
-    "answer_ko": "우리 회사에서는 동료들과 상사 사이의 관계가 좋은 편입니다. 상사가 모두의 의견을 자주 듣고, 우리를 기꺼이 도와주기 때문입니다. 예를 들어 매주 회의를 할 때 부장님은 항상 먼저 모두에게 어떤 어려움이 있는지 묻고, 그다음에 함께 방법을 생각합니다. 그래서 모두가 일할 때 즐겁습니다.",
+    "answer_ko": "우리 회사에서는 동료들과 상사 사이의 관계가 좋은 편입니다. 상사가 모두의 의견을 자주 듣고, 우리를 기꺼이 도와주기 때문입니다. 예를 들어 매주 회의를 할 때 매니저는 항상 먼저 모두에게 어떤 어려움이 있는지 묻고, 그다음에 함께 방법을 생각합니다. 그래서 모두가 일할 때 즐겁습니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -3520,9 +3520,9 @@
     "target_type": "question",
     "target_id": "P4-043",
     "part": 4,
-    "answer_zh": "有机会的话，我更想去国外旅行。因为在国外可以看到不一样的风景，还能了解那里的文化。前年我去中国旅行的时候，吃了很多当地的小吃，还用汉语跟当地人聊了天，非常有意思。所以有假期的话，我想去国外看看。",
-    "answer_pinyin": "yǒu jī huì de huà ， wǒ gèng xiǎng qù guó wài lǚ xíng 。 yīn wèi zài guó wài kě yǐ kàn dào bù yí yàng de fēng jǐng ， hái néng liǎo jiě nà lǐ de wén huà 。 qián nián wǒ qù zhōng guó lǚ xíng de shí hou ， chī le hěn duō dāng dì de xiǎo chī ， hái yòng hàn yǔ gēn dāng dì rén liáo le tiān ， fēi cháng yǒu yì si 。 suǒ yǐ yǒu jià qī de huà ， wǒ xiǎng qù guó wài kàn kan 。",
-    "answer_ko": "기회가 있다면 저는 해외로 여행을 더 가고 싶습니다. 해외에서는 색다른 풍경을 볼 수 있고, 그곳의 문화도 알 수 있기 때문입니다. 재작년에 중국으로 여행을 갔을 때 현지의 간식을 많이 먹었고, 중국어로 현지 사람들과 이야기도 나누었는데 아주 재미있었습니다. 그래서 휴가가 생기면 저는 해외에 가 보고 싶습니다.",
+    "answer_zh": "有机会的话，我更想去国外旅行。因为在国外可以看到不一样的风景，还能了解那里的文化。前年我去中国旅行的时候，吃了很多当地的小吃，还用汉语跟当地人聊了聊，非常有意思。所以有假期的话，我想去国外看看。",
+    "answer_pinyin": "yǒu jī huì de huà ， wǒ gèng xiǎng qù guó wài lǚ xíng 。 yīn wèi zài guó wài kě yǐ kàn dào bù yí yàng de fēng jǐng ， hái néng liǎo jiě nà lǐ de wén huà 。 qián nián wǒ qù zhōng guó lǚ xíng de shí hou ， chī le hěn duō dāng dì de xiǎo chī ， hái yòng hàn yǔ gēn dāng dì rén liáo le liao ， fēi cháng yǒu yì si 。 suǒ yǐ yǒu jià qī de huà ， wǒ xiǎng qù guó wài kàn kan 。",
+    "answer_ko": "기회가 있다면 저는 국내보다 해외로 여행을 가고 싶습니다. 해외에서는 색다른 풍경을 볼 수 있고, 그곳의 문화도 알 수 있기 때문입니다. 재작년에 중국으로 여행을 갔을 때 현지 먹거리를 많이 먹었고, 중국어로 현지 사람들과 이야기도 나누었는데 아주 재미있었습니다. 그래서 휴가가 생기면 저는 해외에 가 보고 싶습니다.",
     "structure_segments": [
       {
         "label": "결론",
@@ -3534,7 +3534,7 @@
       },
       {
         "label": "예시·경험",
-        "content": "前年我去中国旅行的时候，吃了很多当地的小吃，还用汉语跟当地人聊了天，非常有意思。"
+        "content": "前年我去中国旅行的时候，吃了很多当地的小吃，还用汉语跟当地人聊了聊，非常有意思。"
       },
       {
         "label": "정리",
@@ -3824,9 +3824,9 @@
     "target_type": "question",
     "target_id": "P5-003",
     "part": 5,
-    "answer_zh": "我不太同意这种看法，我觉得关键是怎么用信用卡。首先，我承认用信用卡比较容易多花钱。因为付钱的时候看不到现金，没有花钱的感觉，所以有的人会买很多不需要的东西。其次，如果有计划地使用，信用卡其实又方便又安全。比如我每个月都先决定能花多少钱，还常常用手机查已经花了多少，所以从来没有乱花过钱。总之，造成不良消费习惯的不是信用卡，而是没有计划的消费态度。",
-    "answer_pinyin": "wǒ bú tài tóng yì zhè zhǒng kàn fǎ ， wǒ jué de guān jiàn shì zěn me yòng xìn yòng kǎ 。 shǒu xiān ， wǒ chéng rèn yòng xìn yòng kǎ bǐ jiào róng yì duō huā qián 。 yīn wèi fù qián de shí hou kàn bu dào xiàn jīn ， méi yǒu huā qián de gǎn jué ， suǒ yǐ yǒu de rén huì mǎi hěn duō bù xū yào de dōng xi 。 qí cì ， rú guǒ yǒu jì huà de shǐ yòng ， xìn yòng kǎ qí shí yòu fāng biàn yòu ān quán 。 bǐ rú wǒ měi gè yuè dōu xiān jué dìng néng huā duō shao qián ， hái cháng cháng yòng shǒu jī chá yǐ jīng huā le duō shao ， suǒ yǐ cóng lái méi yǒu luàn huā guo qián 。 zǒng zhī ， zào chéng bù liáng xiāo fèi xí guàn de bú shì xìn yòng kǎ ， ér shì méi yǒu jì huà de xiāo fèi tài dù 。",
-    "answer_ko": "저는 이런 견해에 그다지 동의하지 않으며, 중요한 것은 신용카드를 어떻게 쓰느냐라고 생각합니다. 우선 신용카드를 쓰면 돈을 더 쓰기 쉽다는 점은 인정합니다. 계산할 때 현금이 보이지 않아 돈을 쓴다는 느낌이 없기 때문에, 어떤 사람들은 필요 없는 물건을 많이 사게 됩니다. 다음으로 계획적으로 사용한다면 신용카드는 사실 편리하기도 하고 안전하기도 합니다. 예를 들어 저는 매달 쓸 수 있는 금액을 먼저 정해 두고, 이미 얼마를 썼는지 휴대전화로 자주 확인하기 때문에 지금까지 돈을 함부로 쓴 적이 없습니다. 결론적으로 나쁜 소비 습관을 만드는 것은 신용카드가 아니라 계획 없는 소비 태도입니다.",
+    "answer_zh": "我不太同意这种看法，我觉得关键是怎么用信用卡。首先，我承认用信用卡比较容易多花钱。因为付钱的时候看不到现金，没有花钱的感觉，所以有的人会买很多不需要的东西。其次，如果有计划地使用，信用卡其实又方便又安全。比如我每个月都先决定能花多少钱，还常常用手机查已经花了多少，所以从来没有乱花过钱。总之，造成不良消费习惯的不是信用卡，而是没有计划的消费方式。",
+    "answer_pinyin": "wǒ bú tài tóng yì zhè zhǒng kàn fǎ ， wǒ jué de guān jiàn shì zěn me yòng xìn yòng kǎ 。 shǒu xiān ， wǒ chéng rèn yòng xìn yòng kǎ bǐ jiào róng yì duō huā qián 。 yīn wèi fù qián de shí hou kàn bu dào xiàn jīn ， méi yǒu huā qián de gǎn jué ， suǒ yǐ yǒu de rén huì mǎi hěn duō bù xū yào de dōng xi 。 qí cì ， rú guǒ yǒu jì huà de shǐ yòng ， xìn yòng kǎ qí shí yòu fāng biàn yòu ān quán 。 bǐ rú wǒ měi gè yuè dōu xiān jué dìng néng huā duō shao qián ， hái cháng cháng yòng shǒu jī chá yǐ jīng huā le duō shao ， suǒ yǐ cóng lái méi yǒu luàn huā guo qián 。 zǒng zhī ， zào chéng bù liáng xiāo fèi xí guàn de bú shì xìn yòng kǎ ， ér shì méi yǒu jì huà de xiāo fèi fāng shì 。",
+    "answer_ko": "저는 이런 견해에 그다지 동의하지 않으며, 중요한 것은 신용카드를 어떻게 쓰느냐라고 생각합니다. 우선 신용카드를 쓰면 돈을 더 쓰기 쉽다는 점은 인정합니다. 계산할 때 현금이 보이지 않아 돈을 쓴다는 느낌이 없기 때문에, 어떤 사람들은 필요 없는 물건을 많이 사게 됩니다. 다음으로 계획적으로 사용한다면 신용카드는 사실 편리하기도 하고 안전하기도 합니다. 예를 들어 저는 매달 쓸 수 있는 금액을 먼저 정해 두고, 이미 얼마를 썼는지 휴대전화로 자주 확인하기 때문에 지금까지 돈을 함부로 쓴 적이 없습니다. 결론적으로 나쁜 소비 습관을 만드는 것은 신용카드가 아니라 계획 없는 소비 방식입니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -3842,7 +3842,7 @@
       },
       {
         "label": "결론",
-        "content": "总之，造成不良消费习惯的不是信用卡，而是没有计划的消费态度。"
+        "content": "总之，造成不良消费习惯的不是信用卡，而是没有计划的消费方式。"
       }
     ],
     "answer_status": "review_needed",
@@ -3888,9 +3888,9 @@
     "target_type": "question",
     "target_id": "P5-005",
     "part": 5,
-    "answer_zh": "我基本上赞成整容，不过有一个条件，就是不能太过分。首先，整容可以让人变得更有自信。我的一个朋友以前对自己的眼睛很不满意，不太敢跟别人说话，做了一次小手术以后，人变得活泼多了，工作也更顺利了。其次，手术毕竟有危险。如果整容的次数太多，不但会影响健康，而且看起来也不自然。所以我认为，为了自信做一些小的整容手术是可以理解的，但更重要的是喜欢自己本来的样子。",
-    "answer_pinyin": "wǒ jī běn shàng zàn chéng zhěng róng ， bú guò yǒu yí gè tiáo jiàn ， jiù shì bù néng tài guò fèn 。 shǒu xiān ， zhěng róng kě yǐ ràng rén biàn de gèng yǒu zì xìn 。 wǒ de yí gè péng you yǐ qián duì zì jǐ de yǎn jing hěn bù mǎn yì ， bú tài gǎn gēn bié rén shuō huà ， zuò le yí cì xiǎo shǒu shù yǐ hòu ， rén biàn de huó pō duō le ， gōng zuò yě gèng shùn lì le 。 qí cì ， shǒu shù bì jìng yǒu wēi xiǎn 。 rú guǒ zhěng róng de cì shù tài duō ， bú dàn huì yǐng xiǎng jiàn kāng ， ér qiě kàn qǐ lai yě bú zì rán 。 suǒ yǐ wǒ rèn wéi ， wèi le zì xìn zuò yì xiē xiǎo de zhěng róng shǒu shù shì kě yǐ lǐ jiě de ， dàn gèng zhòng yào de shì xǐ huan zì jǐ běn lái de yàng zi 。",
-    "answer_ko": "저는 기본적으로 성형에 찬성하지만 한 가지 조건이 있는데, 바로 너무 지나쳐서는 안 된다는 것입니다. 우선 성형은 사람을 더 자신감 있게 만들어 줄 수 있습니다. 제 친구 한 명은 예전에 자기 눈이 아주 마음에 들지 않아서 다른 사람과 이야기하는 것을 꺼렸는데, 작은 수술을 한 번 받은 뒤로 사람이 훨씬 활발해졌고 일도 더 순조로워졌습니다. 다음으로 수술에는 어쨌든 위험이 따릅니다. 성형 횟수가 너무 많으면 건강에 영향을 줄 뿐만 아니라 보기에도 자연스럽지 않습니다. 그래서 저는 자신감을 위해 작은 성형수술을 하는 것은 이해할 수 있지만, 더 중요한 것은 자신의 본래 모습을 좋아하는 것이라고 생각합니다.",
+    "answer_zh": "我基本上赞成整容，不过有一个条件，就是不能太过分。首先，整容可以让人变得更有自信。我的一个朋友以前对自己的眼睛很不满意，不太敢跟别人说话，做了一次小手术以后，人变得活泼多了，工作也更顺利了。其次，手术毕竟有风险。如果整容的次数太多，不但会影响健康，而且看起来也不自然。所以我认为，为了更有自信做一些小的整容手术是可以理解的，但更重要的是喜欢自己本来的样子。",
+    "answer_pinyin": "wǒ jī běn shàng zàn chéng zhěng róng ， bú guò yǒu yí gè tiáo jiàn ， jiù shì bù néng tài guò fèn 。 shǒu xiān ， zhěng róng kě yǐ ràng rén biàn de gèng yǒu zì xìn 。 wǒ de yí gè péng you yǐ qián duì zì jǐ de yǎn jing hěn bù mǎn yì ， bú tài gǎn gēn bié rén shuō huà ， zuò le yí cì xiǎo shǒu shù yǐ hòu ， rén biàn de huó pō duō le ， gōng zuò yě gèng shùn lì le 。 qí cì ， shǒu shù bì jìng yǒu fēng xiǎn 。 rú guǒ zhěng róng de cì shù tài duō ， bú dàn huì yǐng xiǎng jiàn kāng ， ér qiě kàn qǐ lai yě bú zì rán 。 suǒ yǐ wǒ rèn wéi ， wèi le gèng yǒu zì xìn zuò yì xiē xiǎo de zhěng róng shǒu shù shì kě yǐ lǐ jiě de ， dàn gèng zhòng yào de shì xǐ huan zì jǐ běn lái de yàng zi 。",
+    "answer_ko": "저는 기본적으로 성형에 찬성하지만 한 가지 조건이 있는데, 바로 너무 지나쳐서는 안 된다는 것입니다. 우선 성형은 사람을 더 자신감 있게 만들어 줄 수 있습니다. 제 친구 한 명은 예전에 자기 눈이 아주 마음에 들지 않아서 다른 사람과 이야기하는 것을 꺼렸는데, 작은 수술을 한 번 받은 뒤로 사람이 훨씬 활발해졌고 일도 더 순조로워졌습니다. 다음으로 수술에는 어쨌든 위험이 따릅니다. 성형 횟수가 너무 많으면 건강에 영향을 줄 뿐만 아니라 보기에도 자연스럽지 않습니다. 그래서 저는 더 자신감을 갖기 위해 작은 성형수술을 하는 것은 이해할 수 있지만, 더 중요한 것은 자신의 본래 모습을 좋아하는 것이라고 생각합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -3902,11 +3902,11 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，手术毕竟有危险。如果整容的次数太多，不但会影响健康，而且看起来也不自然。"
+        "content": "其次，手术毕竟有风险。如果整容的次数太多，不但会影响健康，而且看起来也不自然。"
       },
       {
         "label": "결론",
-        "content": "所以我认为，为了自信做一些小的整容手术是可以理解的，但更重要的是喜欢自己本来的样子。"
+        "content": "所以我认为，为了更有自信做一些小的整容手术是可以理解的，但更重要的是喜欢自己本来的样子。"
       }
     ],
     "answer_status": "review_needed",
@@ -3982,9 +3982,9 @@
     "target_type": "question",
     "target_id": "P5-008",
     "part": 5,
-    "answer_zh": "我觉得交通工具的发展让我们的生活变得更方便、更丰富了。首先，人们的生活范围变大了。以前从首尔到釜山要花四五个小时，现在坐高铁只要两个半小时，所以周末去别的城市玩也很轻松。其次，国家之间的交流也更多了。飞机越来越方便，机票也比以前便宜，所以出国旅游、留学的人多了很多。不过，汽车多了以后，堵车和空气污染也越来越严重了。总的来说，交通工具让生活更方便了，但也要注意保护环境。",
-    "answer_pinyin": "wǒ jué de jiāo tōng gōng jù de fā zhǎn ràng wǒ men de shēng huó biàn de gèng fāng biàn 、 gèng fēng fù le 。 shǒu xiān ， rén men de shēng huó fàn wéi biàn dà le 。 yǐ qián cóng shǒu ěr dào fǔ shān yào huā sì wǔ gè xiǎo shí ， xiàn zài zuò gāo tiě zhǐ yào liǎng gè bàn xiǎo shí ， suǒ yǐ zhōu mò qù bié de chéng shì wán yě hěn qīng sōng 。 qí cì ， guó jiā zhī jiān de jiāo liú yě gèng duō le 。 fēi jī yuè lái yuè fāng biàn ， jī piào yě bǐ yǐ qián pián yi ， suǒ yǐ chū guó lǚ yóu 、 liú xué de rén duō le hěn duō 。 bú guò ， qì chē duō le yǐ hòu ， dǔ chē hé kōng qì wū rǎn yě yuè lái yuè yán zhòng le 。 zǒng de lái shuō ， jiāo tōng gōng jù ràng shēng huó gèng fāng biàn le ， dàn yě yào zhù yì bǎo hù huán jìng 。",
-    "answer_ko": "저는 교통수단의 발전이 우리의 생활을 더 편리하고 더 풍부하게 만들었다고 생각합니다. 우선 사람들의 생활 범위가 넓어졌습니다. 예전에는 서울에서 부산까지 네다섯 시간이 걸렸지만 지금은 고속철도를 타면 두 시간 반이면 되기 때문에, 주말에 다른 도시로 놀러 가는 것도 아주 수월합니다. 다음으로 나라 사이의 교류도 더 많아졌습니다. 비행기가 점점 편리해지고 항공권도 예전보다 싸져서 해외로 여행이나 유학을 가는 사람이 많이 늘었습니다. 하지만 자동차가 많아진 뒤로 교통체증과 공기 오염도 점점 심각해졌습니다. 종합해 보면 교통수단은 생활을 더 편리하게 해 주었지만, 환경 보호에도 신경을 써야 합니다.",
+    "answer_zh": "我觉得交通工具的发展让我们的生活变得更方便、更丰富了。首先，人们的生活范围变大了。以前从首尔到釜山要花四五个小时，现在坐高铁只要两个半小时，所以周末去别的城市玩也很轻松。其次，国家之间的交流也更多了。坐飞机越来越方便，机票也比以前便宜，所以出国旅游、留学的人多了很多。不过，汽车多了以后，堵车和空气污染也越来越严重了。总的来说，交通工具让生活更方便了，但也要注意保护环境。",
+    "answer_pinyin": "wǒ jué de jiāo tōng gōng jù de fā zhǎn ràng wǒ men de shēng huó biàn de gèng fāng biàn 、 gèng fēng fù le 。 shǒu xiān ， rén men de shēng huó fàn wéi biàn dà le 。 yǐ qián cóng shǒu ěr dào fǔ shān yào huā sì wǔ gè xiǎo shí ， xiàn zài zuò gāo tiě zhǐ yào liǎng gè bàn xiǎo shí ， suǒ yǐ zhōu mò qù bié de chéng shì wán yě hěn qīng sōng 。 qí cì ， guó jiā zhī jiān de jiāo liú yě gèng duō le 。 zuò fēi jī yuè lái yuè fāng biàn ， jī piào yě bǐ yǐ qián pián yi ， suǒ yǐ chū guó lǚ yóu 、 liú xué de rén duō le hěn duō 。 bú guò ， qì chē duō le yǐ hòu ， dǔ chē hé kōng qì wū rǎn yě yuè lái yuè yán zhòng le 。 zǒng de lái shuō ， jiāo tōng gōng jù ràng shēng huó gèng fāng biàn le ， dàn yě yào zhù yì bǎo hù huán jìng 。",
+    "answer_ko": "저는 교통수단의 발전이 우리의 생활을 더 편리하고 더 풍부하게 만들었다고 생각합니다. 우선 사람들의 생활 범위가 넓어졌습니다. 예전에는 서울에서 부산까지 네다섯 시간이 걸렸지만 지금은 고속철도를 타면 두 시간 반이면 되기 때문에, 주말에 다른 도시로 놀러 가는 것도 아주 수월합니다. 다음으로 나라 사이의 교류도 더 많아졌습니다. 비행기를 타는 것이 점점 편리해지고 항공권도 예전보다 싸져서 해외로 여행이나 유학을 가는 사람이 많이 늘었습니다. 하지만 자동차가 많아진 뒤로 교통체증과 공기 오염도 점점 심각해졌습니다. 종합해 보면 교통수단은 생활을 더 편리하게 해 주었지만, 환경 보호에도 신경을 써야 합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -3996,7 +3996,7 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，国家之间的交流也更多了。飞机越来越方便，机票也比以前便宜，所以出国旅游、留学的人多了很多。"
+        "content": "其次，国家之间的交流也更多了。坐飞机越来越方便，机票也比以前便宜，所以出国旅游、留学的人多了很多。"
       },
       {
         "label": "반론",
@@ -4086,7 +4086,7 @@
     "part": 5,
     "answer_zh": "为了提高分数上补习班，我是赞成的，不过要先听听孩子的想法。首先，学校一个班的学生很多，老师很难照顾到每一个孩子，而在补习班可以得到更仔细的指导。比如我上中学的时候数学不太好，上了半年补习班以后，成绩提高了很多，也有了信心。其次，这件事一定要跟孩子商量。如果孩子不愿意，父母还一定要他去，那只会浪费时间和钱。因此我认为，只要孩子自己愿意，上补习班就是一个不错的方法。",
     "answer_pinyin": "wèi le tí gāo fēn shù shàng bǔ xí bān ， wǒ shì zàn chéng de ， bú guò yào xiān tīng ting hái zi de xiǎng fǎ 。 shǒu xiān ， xué xiào yí gè bān de xué sheng hěn duō ， lǎo shī hěn nán zhào gù dào měi yí gè hái zi ， ér zài bǔ xí bān kě yǐ dé dào gèng zǐ xì de zhǐ dǎo 。 bǐ rú wǒ shàng zhōng xué de shí hou shù xué bú tài hǎo ， shàng le bàn nián bǔ xí bān yǐ hòu ， chéng jì tí gāo le hěn duō ， yě yǒu le xìn xīn 。 qí cì ， zhè jiàn shì yí dìng yào gēn hái zi shāng liang 。 rú guǒ hái zi bú yuàn yì ， fù mǔ hái yí dìng yào tā qù ， nà zhǐ huì làng fèi shí jiān hé qián 。 yīn cǐ wǒ rèn wéi ， zhǐ yào hái zi zì jǐ yuàn yì ， shàng bǔ xí bān jiù shì yí gè bú cuò de fāng fǎ 。",
-    "answer_ko": "성적을 올리기 위해 학원에 다니는 것에 저는 찬성하지만, 먼저 아이의 생각을 들어 봐야 합니다. 우선 학교는 한 반에 학생이 많아서 선생님이 아이 한 명 한 명을 다 챙기기 어렵지만, 학원에서는 더 꼼꼼한 지도를 받을 수 있습니다. 예를 들어 저는 중학교 때 수학을 그다지 잘하지 못했는데, 학원을 반년 다닌 뒤 성적이 많이 올랐고 자신감도 생겼습니다. 다음으로 이 일은 반드시 아이와 상의해야 합니다. 아이가 원하지 않는데도 부모가 꼭 보내려고 한다면 시간과 돈만 낭비하게 될 뿐입니다. 따라서 저는 아이 스스로 원하기만 한다면 학원에 다니는 것은 괜찮은 방법이라고 생각합니다.",
+    "answer_ko": "성적을 올리기 위해 학원에 다니는 것에 저는 찬성하지만, 먼저 아이의 생각을 들어 봐야 합니다. 우선 학교는 한 반에 학생이 많아서 선생님이 아이 한 명 한 명을 다 챙기기 어렵지만, 학원에서는 더 꼼꼼한 지도를 받을 수 있습니다. 예를 들어 저는 중고등학교 때 수학을 그다지 잘하지 못했는데, 학원을 반년 다닌 뒤 성적이 많이 올랐고 자신감도 생겼습니다. 다음으로 이 일은 반드시 아이와 상의해야 합니다. 아이가 원하지 않는데도 부모가 꼭 보내려고 한다면 시간과 돈만 낭비하게 될 뿐입니다. 따라서 저는 아이 스스로 원하기만 한다면 학원에 다니는 것은 괜찮은 방법이라고 생각합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4152,8 +4152,8 @@
     "target_type": "question",
     "target_id": "P5-013",
     "part": 5,
-    "answer_zh": "妈妈和孩子出国、爸爸一个人留在国内，我不太赞成这种做法。首先，一家人长时间分开生活，感情容易变淡。孩子长大的过程中需要爸爸在身边，只靠打电话和视频聊天是不够的。其次，爸爸一个人太辛苦了。他要努力工作，把钱寄到国外，回到家却没有人说话，时间长了，身体和心情都会出问题。当然，父母是为了给孩子更好的教育环境，这一点我可以理解。不过在我看来，一家人生活在一起比学好外语更重要。",
-    "answer_pinyin": "mā ma hé hái zi chū guó 、 bà ba yí gè rén liú zài guó nèi ， wǒ bú tài zàn chéng zhè zhǒng zuò fǎ 。 shǒu xiān ， yì jiā rén cháng shí jiān fēn kāi shēng huó ， gǎn qíng róng yì biàn dàn 。 hái zi zhǎng dà de guò chéng zhōng xū yào bà ba zài shēn biān ， zhǐ kào dǎ diàn huà hé shì pín liáo tiān shì bú gòu de 。 qí cì ， bà ba yí gè rén tài xīn kǔ le 。 tā yào nǔ lì gōng zuò ， bǎ qián jì dào guó wài ， huí dào jiā què méi yǒu rén shuō huà ， shí jiān cháng le ， shēn tǐ hé xīn qíng dōu huì chū wèn tí 。 dāng rán ， fù mǔ shì wèi le gěi hái zi gèng hǎo de jiào yù huán jìng ， zhè yì diǎn wǒ kě yǐ lǐ jiě 。 bú guò zài wǒ kàn lái ， yì jiā rén shēng huó zài yì qǐ bǐ xué hǎo wài yǔ gèng zhòng yào 。",
+    "answer_zh": "妈妈和孩子出国、爸爸一个人留在国内，我不太赞成这种做法。首先，一家人长时间分开生活，感情容易变淡。孩子长大的过程中需要爸爸在身边，只靠打电话和视频聊天是不够的。其次，爸爸一个人太辛苦了。他要努力工作，把钱寄到国外，回到家却没有人可以说话，时间长了，身体和心理都会出问题。当然，父母是为了给孩子更好的教育环境，这一点我可以理解。不过在我看来，一家人生活在一起比学好外语更重要。",
+    "answer_pinyin": "mā ma hé hái zi chū guó 、 bà ba yí gè rén liú zài guó nèi ， wǒ bú tài zàn chéng zhè zhǒng zuò fǎ 。 shǒu xiān ， yì jiā rén cháng shí jiān fēn kāi shēng huó ， gǎn qíng róng yì biàn dàn 。 hái zi zhǎng dà de guò chéng zhōng xū yào bà ba zài shēn biān ， zhǐ kào dǎ diàn huà hé shì pín liáo tiān shì bú gòu de 。 qí cì ， bà ba yí gè rén tài xīn kǔ le 。 tā yào nǔ lì gōng zuò ， bǎ qián jì dào guó wài ， huí dào jiā què méi yǒu rén kě yǐ shuō huà ， shí jiān cháng le ， shēn tǐ hé xīn lǐ dōu huì chū wèn tí 。 dāng rán ， fù mǔ shì wèi le gěi hái zi gèng hǎo de jiào yù huán jìng ， zhè yì diǎn wǒ kě yǐ lǐ jiě 。 bú guò zài wǒ kàn lái ， yì jiā rén shēng huó zài yì qǐ bǐ xué hǎo wài yǔ gèng zhòng yào 。",
     "answer_ko": "엄마와 아이는 해외로 나가고 아빠 혼자 국내에 남는 이런 방식에 저는 그다지 찬성하지 않습니다. 우선 가족이 오랫동안 떨어져 살면 정이 옅어지기 쉽습니다. 아이가 자라는 과정에는 아빠가 곁에 있어야 하며, 전화와 영상 통화에만 의지하는 것으로는 부족합니다. 다음으로 아빠 혼자 너무 고생합니다. 열심히 일해서 돈을 해외로 보내야 하는데 집에 돌아오면 이야기할 사람이 없어서, 시간이 오래 지나면 몸과 마음에 모두 문제가 생깁니다. 물론 부모가 아이에게 더 좋은 교육 환경을 주기 위해서라는 점은 이해할 수 있습니다. 하지만 제가 보기에는 가족이 함께 사는 것이 외국어를 잘 배우는 것보다 더 중요합니다.",
     "structure_segments": [
       {
@@ -4166,7 +4166,7 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，爸爸一个人太辛苦了。他要努力工作，把钱寄到国外，回到家却没有人说话，时间长了，身体和心情都会出问题。"
+        "content": "其次，爸爸一个人太辛苦了。他要努力工作，把钱寄到国外，回到家却没有人可以说话，时间长了，身体和心理都会出问题。"
       },
       {
         "label": "반론",
@@ -4250,8 +4250,8 @@
     "target_type": "question",
     "target_id": "P5-016",
     "part": 5,
-    "answer_zh": "我认为幼儿园应该安装摄像头。首先，这样可以保护孩子的安全。孩子年纪太小，遇到问题也说不清楚，有了摄像头，出了事就能马上知道原因。其次，父母可以安心地工作。我的很多同事都是夫妻两个人上班，送孩子去幼儿园以后总是很担心，如果有摄像头，他们就放心多了。当然，有人认为这样会让老师有压力，但是我觉得发生误会的时候，摄像头也能保护老师。所以我认为，安装摄像头对孩子、父母和老师都有好处。",
-    "answer_pinyin": "wǒ rèn wéi yòu ér yuán yīng gāi ān zhuāng shè xiàng tóu 。 shǒu xiān ， zhè yàng kě yǐ bǎo hù hái zi de ān quán 。 hái zi nián jì tài xiǎo ， yù dào wèn tí yě shuō bu qīng chu ， yǒu le shè xiàng tóu ， chū le shì jiù néng mǎ shàng zhī dào yuán yīn 。 qí cì ， fù mǔ kě yǐ ān xīn de gōng zuò 。 wǒ de hěn duō tóng shì dōu shì fū qī liǎng gè rén shàng bān ， sòng hái zi qù yòu ér yuán yǐ hòu zǒng shì hěn dān xīn ， rú guǒ yǒu shè xiàng tóu ， tā men jiù fàng xīn duō le 。 dāng rán ， yǒu rén rèn wéi zhè yàng huì ràng lǎo shī yǒu yā lì ， dàn shì wǒ jué de fā shēng wù huì de shí hou ， shè xiàng tóu yě néng bǎo hù lǎo shī 。 suǒ yǐ wǒ rèn wéi ， ān zhuāng shè xiàng tóu duì hái zi 、 fù mǔ hé lǎo shī dōu yǒu hǎo chù 。",
+    "answer_zh": "我认为幼儿园应该安装摄像头。首先，这样可以保护孩子的安全。孩子年纪太小，遇到问题也说不清楚，有了摄像头，出了事就能马上知道原因。其次，父母可以安心地工作。我的很多同事夫妻两个人都上班，送孩子去幼儿园以后总是很担心，如果有摄像头，他们就放心多了。当然，有人认为这样会让老师有压力，但是我觉得发生误会的时候，摄像头也能保护老师。所以我认为，安装摄像头对孩子、父母和老师都有好处。",
+    "answer_pinyin": "wǒ rèn wéi yòu ér yuán yīng gāi ān zhuāng shè xiàng tóu 。 shǒu xiān ， zhè yàng kě yǐ bǎo hù hái zi de ān quán 。 hái zi nián jì tài xiǎo ， yù dào wèn tí yě shuō bu qīng chu ， yǒu le shè xiàng tóu ， chū le shì jiù néng mǎ shàng zhī dào yuán yīn 。 qí cì ， fù mǔ kě yǐ ān xīn de gōng zuò 。 wǒ de hěn duō tóng shì fū qī liǎng gè rén dōu shàng bān ， sòng hái zi qù yòu ér yuán yǐ hòu zǒng shì hěn dān xīn ， rú guǒ yǒu shè xiàng tóu ， tā men jiù fàng xīn duō le 。 dāng rán ， yǒu rén rèn wéi zhè yàng huì ràng lǎo shī yǒu yā lì ， dàn shì wǒ jué de fā shēng wù huì de shí hou ， shè xiàng tóu yě néng bǎo hù lǎo shī 。 suǒ yǐ wǒ rèn wéi ， ān zhuāng shè xiàng tóu duì hái zi 、 fù mǔ hé lǎo shī dōu yǒu hǎo chù 。",
     "answer_ko": "저는 유치원에 카메라를 설치해야 한다고 생각합니다. 우선 이렇게 하면 아이의 안전을 지킬 수 있습니다. 아이는 나이가 너무 어려서 문제가 생겨도 제대로 설명하지 못하는데, 카메라가 있으면 일이 생겼을 때 바로 원인을 알 수 있습니다. 다음으로 부모가 안심하고 일할 수 있습니다. 제 동료들 중에는 맞벌이 부부가 많은데 아이를 유치원에 보낸 뒤 늘 걱정하고 있어서, 카메라가 있다면 훨씬 마음을 놓을 수 있을 것입니다. 물론 이렇게 하면 선생님에게 부담을 준다고 생각하는 사람도 있지만, 저는 오해가 생겼을 때 카메라가 선생님도 보호해 줄 수 있다고 생각합니다. 그래서 저는 카메라 설치가 아이와 부모, 선생님 모두에게 도움이 된다고 생각합니다.",
     "structure_segments": [
       {
@@ -4264,7 +4264,7 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，父母可以安心地工作。我的很多同事都是夫妻两个人上班，送孩子去幼儿园以后总是很担心，如果有摄像头，他们就放心多了。"
+        "content": "其次，父母可以安心地工作。我的很多同事夫妻两个人都上班，送孩子去幼儿园以后总是很担心，如果有摄像头，他们就放心多了。"
       },
       {
         "label": "반론",
@@ -4348,13 +4348,13 @@
     "target_type": "question",
     "target_id": "P5-019",
     "part": 5,
-    "answer_zh": "我认为政府应该从法律和检查两个方面保护临时工的权利。首先，政府应该制定更清楚的法律，让临时工做同样的工作时，能拿到跟正式员工差不多的工资。比如，我们公司有些临时工跟我们做一样的事情，工资却少得多，这很不公平。其次，政府应该经常检查公司有没有按照合同给临时工发工资、上保险。如果发现了问题，就要让公司马上改正。总的来说，只有这两个方面都做好了，临时工才能放心地工作。",
-    "answer_pinyin": "wǒ rèn wéi zhèng fǔ yīng gāi cóng fǎ lǜ hé jiǎn chá liǎng gè fāng miàn bǎo hù lín shí gōng de quán lì 。 shǒu xiān ， zhèng fǔ yīng gāi zhì dìng gèng qīng chu de fǎ lǜ ， ràng lín shí gōng zuò tóng yàng de gōng zuò shí ， néng ná dào gēn zhèng shì yuán gōng chà bu duō de gōng zī 。 bǐ rú ， wǒ men gōng sī yǒu xiē lín shí gōng gēn wǒ men zuò yí yàng de shì qing ， gōng zī què shǎo de duō ， zhè hěn bù gōng píng 。 qí cì ， zhèng fǔ yīng gāi jīng cháng jiǎn chá gōng sī yǒu méi yǒu àn zhào hé tong gěi lín shí gōng fā gōng zī 、 shàng bǎo xiǎn 。 rú guǒ fā xiàn le wèn tí ， jiù yào ràng gōng sī mǎ shàng gǎi zhèng 。 zǒng de lái shuō ， zhǐ yǒu zhè liǎng gè fāng miàn dōu zuò hǎo le ， lín shí gōng cái néng fàng xīn de gōng zuò 。",
-    "answer_ko": "저는 정부가 법률과 점검이라는 두 가지 측면에서 비정규직의 권리를 보호해야 한다고 생각합니다. 먼저, 정부는 더 명확한 법률을 만들어서 비정규직이 같은 일을 할 때 정규직과 비슷한 임금을 받을 수 있게 해야 합니다. 예를 들어, 우리 회사의 일부 비정규직은 저희와 같은 일을 하는데도 임금이 훨씬 적은데, 이것은 매우 불공평합니다. 다음으로, 정부는 회사가 계약대로 비정규직에게 임금을 주고 보험에 가입시켜 주는지 자주 점검해야 합니다. 문제를 발견하면 회사가 바로 고치도록 해야 합니다. 종합하면, 이 두 가지 측면이 모두 잘 이루어져야만 비정규직이 안심하고 일할 수 있습니다.",
+    "answer_zh": "我认为政府应该从法律和监督两个方面保护临时工的权利。首先，政府应该制定更清楚的法律，让临时工做同样的工作时，能拿到跟正式员工差不多的工资。比如，我们公司有些临时工跟我们做一样的事情，工资却少得多，这很不公平。其次，政府应该经常检查公司有没有按照合同给临时工发工资、上保险。如果发现了问题，就要让公司马上改正。总的来说，只有这两个方面都做好了，临时工才能放心地工作。",
+    "answer_pinyin": "wǒ rèn wéi zhèng fǔ yīng gāi cóng fǎ lǜ hé jiān dū liǎng gè fāng miàn bǎo hù lín shí gōng de quán lì 。 shǒu xiān ， zhèng fǔ yīng gāi zhì dìng gèng qīng chu de fǎ lǜ ， ràng lín shí gōng zuò tóng yàng de gōng zuò shí ， néng ná dào gēn zhèng shì yuán gōng chà bu duō de gōng zī 。 bǐ rú ， wǒ men gōng sī yǒu xiē lín shí gōng gēn wǒ men zuò yí yàng de shì qing ， gōng zī què shǎo de duō ， zhè hěn bù gōng píng 。 qí cì ， zhèng fǔ yīng gāi jīng cháng jiǎn chá gōng sī yǒu méi yǒu àn zhào hé tong gěi lín shí gōng fā gōng zī 、 shàng bǎo xiǎn 。 rú guǒ fā xiàn le wèn tí ， jiù yào ràng gōng sī mǎ shàng gǎi zhèng 。 zǒng de lái shuō ， zhǐ yǒu zhè liǎng gè fāng miàn dōu zuò hǎo le ， lín shí gōng cái néng fàng xīn de gōng zuò 。",
+    "answer_ko": "저는 정부가 법률과 감독이라는 두 가지 측면에서 비정규직의 권리를 보호해야 한다고 생각합니다. 먼저, 정부는 더 명확한 법률을 만들어서 비정규직이 같은 일을 할 때 정규직과 비슷한 임금을 받을 수 있게 해야 합니다. 예를 들어, 우리 회사의 일부 비정규직은 저희와 같은 일을 하는데도 임금이 훨씬 적은데, 이것은 매우 불공평합니다. 다음으로, 정부는 회사가 계약대로 비정규직에게 임금을 주고 보험에 가입시켜 주는지 자주 점검해야 합니다. 문제를 발견하면 회사가 바로 고치도록 해야 합니다. 종합하면, 이 두 가지 측면이 모두 잘 이루어져야만 비정규직이 안심하고 일할 수 있습니다.",
     "structure_segments": [
       {
         "label": "입장",
-        "content": "我认为政府应该从法律和检查两个方面保护临时工的权利。"
+        "content": "我认为政府应该从法律和监督两个方面保护临时工的权利。"
       },
       {
         "label": "근거 1",
@@ -4414,7 +4414,7 @@
     "part": 5,
     "answer_zh": "我觉得年轻夫妻和父母分开住，好处和坏处都有。首先说好处，分开住的话，夫妻有自己的空间，生活比较自由。比如，家里买什么家具、晚饭吃什么，都可以两个人商量着决定。其次说坏处，分开住以后，房租和生活费都要自己付，经济压力比较大。另外，有了孩子以后，没有父母帮忙照顾，夫妻两个人会非常辛苦。总的来说，虽然分开住有一些困难，但是我认为这样对两代人的关系更好，所以好处比坏处多。",
     "answer_pinyin": "wǒ jué de nián qīng fū qī hé fù mǔ fēn kāi zhù ， hǎo chù hé huài chù dōu yǒu 。 shǒu xiān shuō hǎo chù ， fēn kāi zhù de huà ， fū qī yǒu zì jǐ de kōng jiān ， shēng huó bǐ jiào zì yóu 。 bǐ rú ， jiā lǐ mǎi shén me jiā jù 、 wǎn fàn chī shén me ， dōu kě yǐ liǎng gè rén shāng liang zhe jué dìng 。 qí cì shuō huài chù ， fēn kāi zhù yǐ hòu ， fáng zū hé shēng huó fèi dōu yào zì jǐ fù ， jīng jì yā lì bǐ jiào dà 。 lìng wài ， yǒu le hái zi yǐ hòu ， méi yǒu fù mǔ bāng máng zhào gù ， fū qī liǎng gè rén huì fēi cháng xīn kǔ 。 zǒng de lái shuō ， suī rán fēn kāi zhù yǒu yì xiē kùn nan ， dàn shì wǒ rèn wéi zhè yàng duì liǎng dài rén de guān xi gèng hǎo ， suǒ yǐ hǎo chù bǐ huài chù duō 。",
-    "answer_ko": "저는 젊은 부부가 부모님과 따로 사는 것에는 장점과 단점이 모두 있다고 생각합니다. 먼저 장점을 말씀드리면, 따로 살면 부부에게 자신들만의 공간이 생기고 생활이 비교적 자유롭습니다. 예를 들어, 집에 어떤 가구를 살지, 저녁에 무엇을 먹을지를 모두 두 사람이 상의해서 정할 수 있습니다. 다음으로 단점을 말씀드리면, 따로 살게 되면 집세와 생활비를 모두 스스로 내야 해서 경제적 부담이 비교적 큽니다. 그 밖에, 아이가 생긴 뒤에는 돌봐 주실 부모님이 안 계셔서 부부 두 사람이 매우 힘들어집니다. 종합하면, 따로 사는 데 어려움이 좀 있기는 하지만, 저는 이렇게 하는 것이 두 세대의 관계에 더 좋다고 생각하므로 장점이 단점보다 많다고 봅니다.",
+    "answer_ko": "저는 젊은 부부가 부모님과 따로 사는 것에는 장점과 단점이 모두 있다고 생각합니다. 먼저 장점을 말씀드리면, 따로 살면 부부에게 자신들만의 공간이 생기고 생활이 비교적 자유롭습니다. 예를 들어, 집에 어떤 가구를 살지, 저녁에 무엇을 먹을지를 모두 두 사람이 상의해서 정할 수 있습니다. 다음으로 단점을 말씀드리면, 따로 살게 되면 집세와 생활비를 모두 스스로 내야 해서 경제적 부담이 비교적 큽니다. 그 밖에, 아이가 생긴 뒤에는 부모님이 육아를 도와주실 수 없어서 부부 두 사람이 매우 힘들어집니다. 종합하면, 따로 사는 데 어려움이 좀 있기는 하지만, 저는 이렇게 하는 것이 두 세대의 관계에 더 좋다고 생각하므로 장점이 단점보다 많다고 봅니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4536,9 +4536,9 @@
     "target_type": "question",
     "target_id": "P5-025",
     "part": 5,
-    "answer_zh": "我认为找工作的时候，能力比学历更重要。首先，公司需要的是能把工作做好的人。学历只能说明一个人在学校学得怎么样，而工作中更需要解决问题和跟别人合作的能力。其次，学历高的人工作不一定做得好。比如，我们部门有一位同事，他毕业的大学不太有名，但是工作又快又认真，大家遇到问题都去问他。当然，学历可以帮我们得到面试的机会，不过进了公司以后，还是要看能力。所以我觉得能力更重要。",
-    "answer_pinyin": "wǒ rèn wéi zhǎo gōng zuò de shí hou ， néng lì bǐ xué lì gèng zhòng yào 。 shǒu xiān ， gōng sī xū yào de shì néng bǎ gōng zuò zuò hǎo de rén 。 xué lì zhǐ néng shuō míng yí gè rén zài xué xiào xué de zěn me yàng ， ér gōng zuò zhōng gèng xū yào jiě jué wèn tí hé gēn bié rén hé zuò de néng lì 。 qí cì ， xué lì gāo de rén gōng zuò bù yí dìng zuò de hǎo 。 bǐ rú ， wǒ men bù mén yǒu yí wèi tóng shì ， tā bì yè de dà xué bú tài yǒu míng ， dàn shì gōng zuò yòu kuài yòu rèn zhēn ， dà jiā yù dào wèn tí dōu qù wèn tā 。 dāng rán ， xué lì kě yǐ bāng wǒ men dé dào miàn shì de jī huì ， bú guò jìn le gōng sī yǐ hòu ， hái shi yào kàn néng lì 。 suǒ yǐ wǒ jué de néng lì gèng zhòng yào 。",
-    "answer_ko": "저는 일자리를 구할 때 능력이 학력보다 더 중요하다고 생각합니다. 먼저, 회사가 필요로 하는 것은 일을 잘 해낼 수 있는 사람입니다. 학력은 한 사람이 학교에서 공부를 어떻게 했는지만 보여 줄 뿐이고, 업무에서는 문제를 해결하고 다른 사람과 협력하는 능력이 더 필요합니다. 다음으로, 학력이 높은 사람이 꼭 일을 잘하는 것은 아닙니다. 예를 들어, 우리 부서에 한 동료가 있는데, 그가 졸업한 대학은 별로 유명하지 않지만 일을 빠르고 꼼꼼하게 해서 다들 문제가 생기면 그에게 물어보러 갑니다. 물론 학력은 우리가 면접 기회를 얻는 데 도움이 될 수 있지만, 회사에 들어간 뒤에는 역시 능력을 보게 됩니다. 그래서 저는 능력이 더 중요하다고 생각합니다.",
+    "answer_zh": "我认为找工作的时候，能力比学历更重要。首先，公司需要的是能把工作做好的人。学历只能说明一个人在学校学得怎么样，而工作中更需要解决问题和跟别人合作的能力。其次，学历高的人工作不一定做得好。比如，我们部门有一位同事，他的学历不太高，但是工作又快又认真，大家遇到问题都去问他。当然，学历可以帮我们得到面试的机会，不过进了公司以后，还是要看能力。所以我觉得能力更重要。",
+    "answer_pinyin": "wǒ rèn wéi zhǎo gōng zuò de shí hou ， néng lì bǐ xué lì gèng zhòng yào 。 shǒu xiān ， gōng sī xū yào de shì néng bǎ gōng zuò zuò hǎo de rén 。 xué lì zhǐ néng shuō míng yí gè rén zài xué xiào xué de zěn me yàng ， ér gōng zuò zhōng gèng xū yào jiě jué wèn tí hé gēn bié rén hé zuò de néng lì 。 qí cì ， xué lì gāo de rén gōng zuò bù yí dìng zuò de hǎo 。 bǐ rú ， wǒ men bù mén yǒu yí wèi tóng shì ， tā de xué lì bú tài gāo ， dàn shì gōng zuò yòu kuài yòu rèn zhēn ， dà jiā yù dào wèn tí dōu qù wèn tā 。 dāng rán ， xué lì kě yǐ bāng wǒ men dé dào miàn shì de jī huì ， bú guò jìn le gōng sī yǐ hòu ， hái shi yào kàn néng lì 。 suǒ yǐ wǒ jué de néng lì gèng zhòng yào 。",
+    "answer_ko": "저는 일자리를 구할 때 능력이 학력보다 더 중요하다고 생각합니다. 먼저, 회사가 필요로 하는 것은 일을 잘 해낼 수 있는 사람입니다. 학력은 한 사람이 학교에서 공부를 어떻게 했는지만 보여 줄 뿐이고, 업무에서는 문제를 해결하고 다른 사람과 협력하는 능력이 더 필요합니다. 다음으로, 학력이 높은 사람이 꼭 일을 잘하는 것은 아닙니다. 예를 들어, 우리 부서에 한 동료가 있는데, 그의 학력은 그다지 높지 않지만 일을 빠르고 꼼꼼하게 해서 다들 문제가 생기면 그에게 물어보러 갑니다. 물론 학력은 우리가 면접 기회를 얻는 데 도움이 될 수 있지만, 회사에 들어간 뒤에는 역시 능력을 보게 됩니다. 그래서 저는 능력이 더 중요하다고 생각합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4550,7 +4550,7 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，学历高的人工作不一定做得好。比如，我们部门有一位同事，他毕业的大学不太有名，但是工作又快又认真，大家遇到问题都去问他。"
+        "content": "其次，学历高的人工作不一定做得好。比如，我们部门有一位同事，他的学历不太高，但是工作又快又认真，大家遇到问题都去问他。"
       },
       {
         "label": "반론",
@@ -4570,9 +4570,9 @@
     "target_type": "question",
     "target_id": "P5-026",
     "part": 5,
-    "answer_zh": "我认为公司招聘新人的时候，最应该重视态度和合作能力。首先，对新人来说，态度比知识更重要。新人的知识和经验都不够，但是只要态度认真、愿意学习，很快就能进步。其次，公司的工作大部分要和别人一起完成，所以合作能力也很重要。比如，我们部门以前来过一个新人，他成绩很好，可是不愿意听别人的意见，经常跟同事发生矛盾。因此，我觉得公司招聘时不应该只看学历和成绩，更应该看态度和性格。",
-    "answer_pinyin": "wǒ rèn wéi gōng sī zhāo pìn xīn rén de shí hou ， zuì yīng gāi zhòng shì tài dù hé hé zuò néng lì 。 shǒu xiān ， duì xīn rén lái shuō ， tài dù bǐ zhī shi gèng zhòng yào 。 xīn rén de zhī shi hé jīng yàn dōu bú gòu ， dàn shì zhǐ yào tài dù rèn zhēn 、 yuàn yì xué xí ， hěn kuài jiù néng jìn bù 。 qí cì ， gōng sī de gōng zuò dà bù fen yào hé bié rén yì qǐ wán chéng ， suǒ yǐ hé zuò néng lì yě hěn zhòng yào 。 bǐ rú ， wǒ men bù mén yǐ qián lái guo yí gè xīn rén ， tā chéng jì hěn hǎo ， kě shì bú yuàn yì tīng bié rén de yì jiàn ， jīng cháng gēn tóng shì fā shēng máo dùn 。 yīn cǐ ， wǒ jué de gōng sī zhāo pìn shí bù yīng gāi zhǐ kàn xué lì hé chéng jì ， gèng yīng gāi kàn tài dù hé xìng gé 。",
-    "answer_ko": "저는 회사가 신입사원을 채용할 때 태도와 협력 능력을 가장 중시해야 한다고 생각합니다. 먼저, 신입사원에게는 태도가 지식보다 더 중요합니다. 신입사원은 지식과 경험이 모두 부족하지만, 태도가 성실하고 배우려는 마음만 있으면 금방 발전할 수 있습니다. 다음으로, 회사의 일은 대부분 다른 사람과 함께 완성해야 하므로 협력 능력도 매우 중요합니다. 예를 들어, 예전에 우리 부서에 신입사원이 한 명 온 적이 있는데, 그는 성적이 아주 좋았지만 다른 사람의 의견을 들으려 하지 않고 동료들과 자주 갈등을 일으켰습니다. 따라서 저는 회사가 채용할 때 학력과 성적만 볼 것이 아니라, 태도와 성격을 더 봐야 한다고 생각합니다.",
+    "answer_zh": "我认为公司招聘新人的时候，最应该重视态度和合作能力。首先，对新人来说，态度比知识更重要。新人的知识和经验都不够，但是只要态度认真、愿意学习，很快就能进步。其次，公司的工作大部分要和别人一起完成，所以合作能力也很重要。比如，我们部门以前来过一个新人，他成绩很好，可是不愿意听别人的意见，经常跟同事发生矛盾。因此，我觉得公司招聘时不应该只看学历和成绩，更应该看态度和合作能力。",
+    "answer_pinyin": "wǒ rèn wéi gōng sī zhāo pìn xīn rén de shí hou ， zuì yīng gāi zhòng shì tài dù hé hé zuò néng lì 。 shǒu xiān ， duì xīn rén lái shuō ， tài dù bǐ zhī shi gèng zhòng yào 。 xīn rén de zhī shi hé jīng yàn dōu bú gòu ， dàn shì zhǐ yào tài dù rèn zhēn 、 yuàn yì xué xí ， hěn kuài jiù néng jìn bù 。 qí cì ， gōng sī de gōng zuò dà bù fen yào hé bié rén yì qǐ wán chéng ， suǒ yǐ hé zuò néng lì yě hěn zhòng yào 。 bǐ rú ， wǒ men bù mén yǐ qián lái guo yí gè xīn rén ， tā chéng jì hěn hǎo ， kě shì bú yuàn yì tīng bié rén de yì jiàn ， jīng cháng gēn tóng shì fā shēng máo dùn 。 yīn cǐ ， wǒ jué de gōng sī zhāo pìn shí bù yīng gāi zhǐ kàn xué lì hé chéng jì ， gèng yīng gāi kàn tài dù hé hé zuò néng lì 。",
+    "answer_ko": "저는 회사가 신입사원을 채용할 때 태도와 협력 능력을 가장 중시해야 한다고 생각합니다. 먼저, 신입사원에게는 태도가 지식보다 더 중요합니다. 신입사원은 지식과 경험이 모두 부족하지만, 태도가 성실하고 배우려는 마음만 있으면 금방 발전할 수 있습니다. 다음으로, 회사의 일은 대부분 다른 사람과 함께 완성해야 하므로 협력 능력도 매우 중요합니다. 예를 들어, 예전에 우리 부서에 신입사원이 한 명 온 적이 있는데, 그는 성적이 아주 좋았지만 다른 사람의 의견을 들으려 하지 않고 동료들과 자주 갈등을 일으켰습니다. 따라서 저는 회사가 채용할 때 학력과 성적만 볼 것이 아니라, 태도와 협력 능력을 더 봐야 한다고 생각합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4588,7 +4588,7 @@
       },
       {
         "label": "결론",
-        "content": "因此，我觉得公司招聘时不应该只看学历和成绩，更应该看态度和性格。"
+        "content": "因此，我觉得公司招聘时不应该只看学历和成绩，更应该看态度和合作能力。"
       }
     ],
     "answer_status": "review_needed",
@@ -4632,7 +4632,7 @@
     "part": 5,
     "answer_zh": "我认为在工作中使用外语有很多好处。首先，会外语可以直接跟外国客户交流，工作效率更高。比如，我们公司跟中国公司有很多合作，我学了汉语以后，开会和发电子邮件的时候都不需要翻译了，合作起来也更顺利了。其次，使用外语对个人的发展也有帮助。会外语的人可以了解国外最新的信息，而且更容易得到去国外工作的机会。总之，在工作中使用外语不但能把工作做得更好，而且能让自己不断进步。",
     "answer_pinyin": "wǒ rèn wéi zài gōng zuò zhōng shǐ yòng wài yǔ yǒu hěn duō hǎo chù 。 shǒu xiān ， huì wài yǔ kě yǐ zhí jiē gēn wài guó kè hù jiāo liú ， gōng zuò xiào lǜ gèng gāo 。 bǐ rú ， wǒ men gōng sī gēn zhōng guó gōng sī yǒu hěn duō hé zuò ， wǒ xué le hàn yǔ yǐ hòu ， kāi huì hé fā diàn zǐ yóu jiàn de shí hou dōu bù xū yào fān yì le ， hé zuò qǐ lai yě gèng shùn lì le 。 qí cì ， shǐ yòng wài yǔ duì gè rén de fā zhǎn yě yǒu bāng zhù 。 huì wài yǔ de rén kě yǐ liǎo jiě guó wài zuì xīn de xìn xī ， ér qiě gèng róng yì dé dào qù guó wài gōng zuò de jī huì 。 zǒng zhī ， zài gōng zuò zhōng shǐ yòng wài yǔ bú dàn néng bǎ gōng zuò zuò de gèng hǎo ， ér qiě néng ràng zì jǐ bú duàn jìn bù 。",
-    "answer_ko": "저는 업무에서 외국어를 사용하면 좋은 점이 많다고 생각합니다. 먼저, 외국어를 할 줄 알면 외국 고객과 직접 소통할 수 있어서 업무 효율이 더 높습니다. 예를 들어, 우리 회사는 중국 회사들과 협력하는 일이 많은데, 제가 중국어를 배운 뒤로는 회의를 하거나 이메일을 보낼 때 통역이 필요 없게 되었고, 협력도 더 순조로워졌습니다. 다음으로, 외국어를 사용하는 것은 개인의 발전에도 도움이 됩니다. 외국어를 할 줄 아는 사람은 해외의 최신 정보를 알 수 있고, 해외에서 일할 기회도 더 쉽게 얻습니다. 결론적으로, 업무에서 외국어를 사용하면 일을 더 잘할 수 있을 뿐만 아니라 스스로도 계속 발전할 수 있습니다.",
+    "answer_ko": "저는 업무에서 외국어를 사용하면 좋은 점이 많다고 생각합니다. 먼저, 외국어를 할 줄 알면 외국 고객과 직접 소통할 수 있어서 업무 효율이 더 높습니다. 예를 들어, 우리 회사는 중국 회사들과 협력하는 일이 많은데, 제가 중국어를 배운 뒤로는 회의를 하거나 이메일을 보낼 때 통역이나 번역이 필요 없게 되었고, 협력도 더 순조로워졌습니다. 다음으로, 외국어를 사용하는 것은 개인의 발전에도 도움이 됩니다. 외국어를 할 줄 아는 사람은 해외의 최신 정보를 알 수 있고, 해외에서 일할 기회도 더 쉽게 얻습니다. 결론적으로, 업무에서 외국어를 사용하면 일을 더 잘할 수 있을 뿐만 아니라 스스로도 계속 발전할 수 있습니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4660,9 +4660,9 @@
     "target_type": "question",
     "target_id": "P5-029",
     "part": 5,
-    "answer_zh": "我觉得用手机看新闻是很好的变化，不过也有要注意的地方。首先，用手机看新闻又快又方便。以前要第二天看报纸才能知道的消息，现在几分钟就能在手机上看到。我每天上班的时候都在地铁上用手机看新闻。其次，手机上的新闻不一定都是真的。有些文章为了让更多的人看，把题目写得很特别，内容却不准确，很容易让人相信假消息。所以，看新闻的时候应该多比较几家媒体的报道，自己好好儿判断。",
-    "answer_pinyin": "wǒ jué de yòng shǒu jī kàn xīn wén shì hěn hǎo de biàn huà ， bú guò yě yǒu yào zhù yì de dì fang 。 shǒu xiān ， yòng shǒu jī kàn xīn wén yòu kuài yòu fāng biàn 。 yǐ qián yào dì èr tiān kàn bào zhǐ cái néng zhī dào de xiāo xi ， xiàn zài jǐ fēn zhōng jiù néng zài shǒu jī shang kàn dào 。 wǒ měi tiān shàng bān de shí hou dōu zài dì tiě shang yòng shǒu jī kàn xīn wén 。 qí cì ， shǒu jī shang de xīn wén bù yí dìng dōu shì zhēn de 。 yǒu xiē wén zhāng wèi le ràng gèng duō de rén kàn ， bǎ tí mù xiě de hěn tè bié ， nèi róng què bù zhǔn què ， hěn róng yì ràng rén xiāng xìn jiǎ xiāo xi 。 suǒ yǐ ， kàn xīn wén de shí hou yīng gāi duō bǐ jiào jǐ jiā méi tǐ de bào dào ， zì jǐ hǎo hāor pàn duàn 。",
-    "answer_ko": "저는 휴대전화로 뉴스를 보는 것이 아주 좋은 변화이지만, 주의해야 할 점도 있다고 생각합니다. 먼저, 휴대전화로 뉴스를 보면 빠르고 편리합니다. 예전에는 다음 날 신문을 봐야 알 수 있었던 소식을 지금은 몇 분이면 휴대전화에서 볼 수 있습니다. 저는 매일 출근할 때 지하철에서 휴대전화로 뉴스를 봅니다. 다음으로, 휴대전화의 뉴스가 모두 사실인 것은 아닙니다. 어떤 글은 더 많은 사람이 보게 하려고 제목을 아주 특별하게 쓰지만 내용은 정확하지 않아서, 사람들이 가짜 소식을 믿게 만들기 쉽습니다. 그래서 뉴스를 볼 때는 여러 언론사의 보도를 많이 비교해 보고 스스로 잘 판단해야 합니다.",
+    "answer_zh": "我觉得用手机看新闻是很好的变化，不过也有要注意的地方。首先，用手机看新闻又快又方便。以前要第二天看报纸才能知道的消息，现在几分钟就能在手机上看到。我每天上班的时候都在地铁上用手机看新闻。其次，手机上的新闻不一定都是真的。有些文章为了让更多的人看，把标题写得很夸张，内容却不准确，很容易让人相信假消息。所以，看新闻的时候应该多比较几家媒体的报道，自己好好儿判断。",
+    "answer_pinyin": "wǒ jué de yòng shǒu jī kàn xīn wén shì hěn hǎo de biàn huà ， bú guò yě yǒu yào zhù yì de dì fang 。 shǒu xiān ， yòng shǒu jī kàn xīn wén yòu kuài yòu fāng biàn 。 yǐ qián yào dì èr tiān kàn bào zhǐ cái néng zhī dào de xiāo xi ， xiàn zài jǐ fēn zhōng jiù néng zài shǒu jī shang kàn dào 。 wǒ měi tiān shàng bān de shí hou dōu zài dì tiě shang yòng shǒu jī kàn xīn wén 。 qí cì ， shǒu jī shang de xīn wén bù yí dìng dōu shì zhēn de 。 yǒu xiē wén zhāng wèi le ràng gèng duō de rén kàn ， bǎ biāo tí xiě de hěn kuā zhāng ， nèi róng què bù zhǔn què ， hěn róng yì ràng rén xiāng xìn jiǎ xiāo xi 。 suǒ yǐ ， kàn xīn wén de shí hou yīng gāi duō bǐ jiào jǐ jiā méi tǐ de bào dào ， zì jǐ hǎo hāor pàn duàn 。",
+    "answer_ko": "저는 휴대전화로 뉴스를 보는 것이 아주 좋은 변화이지만, 주의해야 할 점도 있다고 생각합니다. 먼저, 휴대전화로 뉴스를 보면 빠르고 편리합니다. 예전에는 다음 날 신문을 봐야 알 수 있었던 소식을 지금은 몇 분이면 휴대전화에서 볼 수 있습니다. 저는 매일 출근할 때 지하철에서 휴대전화로 뉴스를 봅니다. 다음으로, 휴대전화의 뉴스가 모두 사실인 것은 아닙니다. 어떤 글은 더 많은 사람이 보게 하려고 제목을 아주 과장되게 쓰지만 내용은 정확하지 않아서, 사람들이 가짜 소식을 믿게 만들기 쉽습니다. 그래서 뉴스를 볼 때는 여러 언론사의 보도를 많이 비교해 보고 스스로 잘 판단해야 합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4674,7 +4674,7 @@
       },
       {
         "label": "근거 2",
-        "content": "其次，手机上的新闻不一定都是真的。有些文章为了让更多的人看，把题目写得很特别，内容却不准确，很容易让人相信假消息。"
+        "content": "其次，手机上的新闻不一定都是真的。有些文章为了让更多的人看，把标题写得很夸张，内容却不准确，很容易让人相信假消息。"
       },
       {
         "label": "결론",
@@ -4786,7 +4786,7 @@
     "part": 5,
     "answer_zh": "我认为在环保方面，政府应该比个人承担更多的责任。首先，政府有个人没有的力量。政府可以制定法律，管理污染环境的工厂，也可以发展新能源，这些靠个人是做不到的。其次，政府的规定可以改变很多人的习惯。比如，韩国政府要求扔垃圾时必须分类，开始大家都觉得麻烦，可是现在都习惯了。当然，个人也应该从节约用电、少用塑料袋这样的小事做起。总的来说，只有政府先做好，个人的努力才会更有效果。",
     "answer_pinyin": "wǒ rèn wéi zài huán bǎo fāng miàn ， zhèng fǔ yīng gāi bǐ gè rén chéng dān gèng duō de zé rèn 。 shǒu xiān ， zhèng fǔ yǒu gè rén méi yǒu de lì liang 。 zhèng fǔ kě yǐ zhì dìng fǎ lǜ ， guǎn lǐ wū rǎn huán jìng de gōng chǎng ， yě kě yǐ fā zhǎn xīn néng yuán ， zhè xiē kào gè rén shì zuò bu dào de 。 qí cì ， zhèng fǔ de guī dìng kě yǐ gǎi biàn hěn duō rén de xí guàn 。 bǐ rú ， hán guó zhèng fǔ yāo qiú rēng lā jī shí bì xū fēn lèi ， kāi shǐ dà jiā dōu jué de má fan ， kě shì xiàn zài dōu xí guàn le 。 dāng rán ， gè rén yě yīng gāi cóng jié yuē yòng diàn 、 shǎo yòng sù liào dài zhè yàng de xiǎo shì zuò qǐ 。 zǒng de lái shuō ， zhǐ yǒu zhèng fǔ xiān zuò hǎo ， gè rén de nǔ lì cái huì gèng yǒu xiào guǒ 。",
-    "answer_ko": "저는 환경보호 면에서 정부가 개인보다 더 많은 책임을 져야 한다고 생각합니다. 먼저, 정부에는 개인에게 없는 힘이 있습니다. 정부는 법률을 만들어 환경을 오염시키는 공장을 관리할 수 있고, 새로운 에너지를 개발할 수도 있는데, 이런 것들은 개인의 힘으로는 할 수 없습니다. 다음으로, 정부의 규정은 많은 사람들의 습관을 바꿀 수 있습니다. 예를 들어, 한국 정부는 쓰레기를 버릴 때 반드시 분류하도록 요구하는데, 처음에는 다들 번거롭다고 느꼈지만 지금은 모두 익숙해졌습니다. 물론 개인도 전기를 아껴 쓰고 비닐봉지를 덜 쓰는 것 같은 작은 일부터 시작해야 합니다. 종합하면, 정부가 먼저 잘해야만 개인의 노력이 더 효과를 낼 수 있습니다.",
+    "answer_ko": "저는 환경보호 면에서 정부가 개인보다 더 많은 책임을 져야 한다고 생각합니다. 먼저, 정부에는 개인에게 없는 힘이 있습니다. 정부는 법률을 만들어 환경을 오염시키는 공장을 관리할 수 있고, 신에너지를 개발할 수도 있는데, 이런 것들은 개인의 힘으로는 할 수 없습니다. 다음으로, 정부의 규정은 많은 사람들의 습관을 바꿀 수 있습니다. 예를 들어, 한국 정부는 쓰레기를 버릴 때 반드시 분류하도록 요구하는데, 처음에는 다들 번거롭다고 느꼈지만 지금은 모두 익숙해졌습니다. 물론 개인도 전기를 아껴 쓰고 비닐봉지를 덜 쓰는 것 같은 작은 일부터 시작해야 합니다. 종합하면, 정부가 먼저 잘해야만 개인의 노력이 더 효과를 낼 수 있습니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4852,8 +4852,8 @@
     "target_type": "question",
     "target_id": "P5-035",
     "part": 5,
-    "answer_zh": "我觉得电子书会越来越受欢迎，但是不会完全取代纸质书。首先，电子书确实很方便。一个手机里可以放几百本书，价格也比较便宜，所以我出差的时候一般都看电子书。其次，纸质书有电子书没有的优点。看纸质书的时候眼睛不那么累，而且可以在书上写字、画线。比如，我学习汉语的时候一定买纸质书，因为一边看一边写，记得更清楚。总的来说，这两种书各有各的好处，所以我认为它们会一直同时存在。",
-    "answer_pinyin": "wǒ jué de diàn zǐ shū huì yuè lái yuè shòu huān yíng ， dàn shì bú huì wán quán qǔ dài zhǐ zhì shū 。 shǒu xiān ， diàn zǐ shū què shí hěn fāng biàn 。 yí gè shǒu jī lǐ kě yǐ fàng jǐ bǎi běn shū ， jià gé yě bǐ jiào pián yi ， suǒ yǐ wǒ chū chāi de shí hou yì bān dōu kàn diàn zǐ shū 。 qí cì ， zhǐ zhì shū yǒu diàn zǐ shū méi yǒu de yōu diǎn 。 kàn zhǐ zhì shū de shí hou yǎn jing bú nà me lèi ， ér qiě kě yǐ zài shū shang xiě zì 、 huà xiàn 。 bǐ rú ， wǒ xué xí hàn yǔ de shí hou yí dìng mǎi zhǐ zhì shū ， yīn wèi yì biān kàn yì biān xiě ， jì de gèng qīng chu 。 zǒng de lái shuō ， zhè liǎng zhǒng shū gè yǒu gè de hǎo chù ， suǒ yǐ wǒ rèn wéi tā men huì yì zhí tóng shí cún zài 。",
+    "answer_zh": "我觉得电子书会越来越受欢迎，但是不会完全取代纸质书。首先，电子书确实很方便。一部手机里可以放几百本书，价格也比较便宜，所以我出差的时候一般都看电子书。其次，纸质书有电子书没有的优点。看纸质书的时候眼睛不那么累，而且可以在书上写字、画线。比如，我学习汉语的时候一定买纸质书，因为一边看一边写，记得更清楚。总的来说，这两种书各有各的好处，所以我认为它们会一直同时存在。",
+    "answer_pinyin": "wǒ jué de diàn zǐ shū huì yuè lái yuè shòu huān yíng ， dàn shì bú huì wán quán qǔ dài zhǐ zhì shū 。 shǒu xiān ， diàn zǐ shū què shí hěn fāng biàn 。 yí bù shǒu jī lǐ kě yǐ fàng jǐ bǎi běn shū ， jià gé yě bǐ jiào pián yi ， suǒ yǐ wǒ chū chāi de shí hou yì bān dōu kàn diàn zǐ shū 。 qí cì ， zhǐ zhì shū yǒu diàn zǐ shū méi yǒu de yōu diǎn 。 kàn zhǐ zhì shū de shí hou yǎn jing bú nà me lèi ， ér qiě kě yǐ zài shū shang xiě zì 、 huà xiàn 。 bǐ rú ， wǒ xué xí hàn yǔ de shí hou yí dìng mǎi zhǐ zhì shū ， yīn wèi yì biān kàn yì biān xiě ， jì de gèng qīng chu 。 zǒng de lái shuō ， zhè liǎng zhǒng shū gè yǒu gè de hǎo chù ， suǒ yǐ wǒ rèn wéi tā men huì yì zhí tóng shí cún zài 。",
     "answer_ko": "저는 전자책이 점점 더 인기를 얻겠지만, 종이책을 완전히 대체하지는 못할 것이라고 생각합니다. 먼저, 전자책은 확실히 편리합니다. 휴대전화 한 대에 책 수백 권을 넣을 수 있고 가격도 비교적 싸서, 저는 출장 갈 때 보통 전자책을 봅니다. 다음으로, 종이책에는 전자책에 없는 장점이 있습니다. 종이책을 볼 때는 눈이 그렇게 피곤하지 않고, 책에 글씨를 쓰거나 줄을 그을 수도 있습니다. 예를 들어, 저는 중국어를 공부할 때 반드시 종이책을 사는데, 보면서 쓰면 더 분명하게 기억되기 때문입니다. 종합하면, 이 두 가지 책은 각각의 장점이 있으므로, 저는 두 가지가 계속 함께 존재할 것이라고 생각합니다.",
     "structure_segments": [
       {
@@ -4862,7 +4862,7 @@
       },
       {
         "label": "근거 1",
-        "content": "首先，电子书确实很方便。一个手机里可以放几百本书，价格也比较便宜，所以我出差的时候一般都看电子书。"
+        "content": "首先，电子书确实很方便。一部手机里可以放几百本书，价格也比较便宜，所以我出差的时候一般都看电子书。"
       },
       {
         "label": "근거 2",
@@ -4882,9 +4882,9 @@
     "target_type": "question",
     "target_id": "P5-036",
     "part": 5,
-    "answer_zh": "我觉得在家办公好处很多，不过坏处也不少。第一，在家办公最大的好处是不用上下班，可以节省很多时间。我以前每天在路上要花两个小时，现在用这些时间运动、做饭，生活质量提高了不少。第二，它的坏处是跟同事交流不太方便。有些事情见面说五分钟就能解决，用电话或者短信却要说很长时间。另外，在家很容易工作到很晚，休息不好。因此，我觉得每个星期几天去公司、几天在家工作，是最好的办法。",
-    "answer_pinyin": "wǒ jué de zài jiā bàn gōng hǎo chù hěn duō ， bú guò huài chù yě bù shǎo 。 dì yī ， zài jiā bàn gōng zuì dà de hǎo chù shì bú yòng shàng xià bān ， kě yǐ jié shěng hěn duō shí jiān 。 wǒ yǐ qián měi tiān zài lù shang yào huā liǎng gè xiǎo shí ， xiàn zài yòng zhè xiē shí jiān yùn dòng 、 zuò fàn ， shēng huó zhì liàng tí gāo le bù shǎo 。 dì èr ， tā de huài chù shì gēn tóng shì jiāo liú bú tài fāng biàn 。 yǒu xiē shì qing jiàn miàn shuō wǔ fēn zhōng jiù néng jiě jué ， yòng diàn huà huò zhě duǎn xìn què yào shuō hěn cháng shí jiān 。 lìng wài ， zài jiā hěn róng yì gōng zuò dào hěn wǎn ， xiū xi bu hǎo 。 yīn cǐ ， wǒ jué de měi gè xīng qī jǐ tiān qù gōng sī 、 jǐ tiān zài jiā gōng zuò ， shì zuì hǎo de bàn fǎ 。",
-    "answer_ko": "저는 재택근무에 장점이 많지만 단점도 적지 않다고 생각합니다. 첫째, 재택근무의 가장 큰 장점은 출퇴근을 하지 않아도 되어 많은 시간을 절약할 수 있다는 것입니다. 저는 예전에 매일 길에서 두 시간을 써야 했는데, 지금은 이 시간을 운동하고 요리하는 데 써서 생활의 질이 많이 높아졌습니다. 둘째, 단점은 동료들과 소통하기가 그다지 편하지 않다는 것입니다. 어떤 일은 만나서 오 분만 이야기하면 해결되는데, 전화나 문자로는 오랜 시간 이야기해야 합니다. 그 밖에, 집에서는 늦게까지 일하기 쉬워서 잘 쉬지 못합니다. 따라서 저는 매주 며칠은 회사에 가고 며칠은 집에서 일하는 것이 가장 좋은 방법이라고 생각합니다.",
+    "answer_zh": "我觉得在家办公好处很多，不过坏处也不少。第一，在家办公最大的好处是不用上下班，可以节省很多时间。我以前每天在路上要花两个小时，现在用这些时间运动、做饭，生活质量提高了不少。第二，它的坏处是跟同事交流不太方便。有些事情见面说五分钟就能解决，用电话或者短信却要花很长时间。另外，在家很容易工作到很晚，休息不好。因此，我觉得每个星期几天去公司、几天在家工作，是最好的办法。",
+    "answer_pinyin": "wǒ jué de zài jiā bàn gōng hǎo chù hěn duō ， bú guò huài chù yě bù shǎo 。 dì yī ， zài jiā bàn gōng zuì dà de hǎo chù shì bú yòng shàng xià bān ， kě yǐ jié shěng hěn duō shí jiān 。 wǒ yǐ qián měi tiān zài lù shang yào huā liǎng gè xiǎo shí ， xiàn zài yòng zhè xiē shí jiān yùn dòng 、 zuò fàn ， shēng huó zhì liàng tí gāo le bù shǎo 。 dì èr ， tā de huài chù shì gēn tóng shì jiāo liú bú tài fāng biàn 。 yǒu xiē shì qing jiàn miàn shuō wǔ fēn zhōng jiù néng jiě jué ， yòng diàn huà huò zhě duǎn xìn què yào huā hěn cháng shí jiān 。 lìng wài ， zài jiā hěn róng yì gōng zuò dào hěn wǎn ， xiū xi bu hǎo 。 yīn cǐ ， wǒ jué de měi gè xīng qī jǐ tiān qù gōng sī 、 jǐ tiān zài jiā gōng zuò ， shì zuì hǎo de bàn fǎ 。",
+    "answer_ko": "저는 재택근무에 장점이 많지만 단점도 적지 않다고 생각합니다. 첫째, 재택근무의 가장 큰 장점은 출퇴근을 하지 않아도 되어 많은 시간을 절약할 수 있다는 것입니다. 저는 예전에 매일 길에서 두 시간을 써야 했는데, 지금은 이 시간을 운동하고 요리하는 데 써서 생활의 질이 많이 높아졌습니다. 둘째, 단점은 동료들과 소통하기가 그다지 편하지 않다는 것입니다. 어떤 일은 만나서 오 분만 이야기하면 해결되는데, 전화나 문자로는 시간이 오래 걸립니다. 그 밖에, 집에서는 늦게까지 일하기 쉬워서 잘 쉬지 못합니다. 따라서 저는 매주 며칠은 회사에 가고 며칠은 집에서 일하는 것이 가장 좋은 방법이라고 생각합니다.",
     "structure_segments": [
       {
         "label": "입장",
@@ -4896,7 +4896,7 @@
       },
       {
         "label": "근거 2",
-        "content": "第二，它的坏处是跟同事交流不太方便。有些事情见面说五分钟就能解决，用电话或者短信却要说很长时间。另外，在家很容易工作到很晚，休息不好。"
+        "content": "第二，它的坏处是跟同事交流不太方便。有些事情见面说五分钟就能解决，用电话或者短信却要花很长时间。另外，在家很容易工作到很晚，休息不好。"
       },
       {
         "label": "결론",
@@ -4913,7 +4913,7 @@
     "target_id": "P6-001",
     "part": 6,
     "answer_zh": "喂，老师，您好，我是每周三晚上来上瑜伽课的学生。今天公司的事情特别多，我现在觉得非常累，身体也有点儿不舒服。所以今天晚上的课我恐怕去不了了，想跟您请个假。如果您方便的话，我想把这次课改到这个星期五晚上七点，可以吗？要是星期五不行，星期六上午我也有时间。真不好意思，给您添麻烦了，谢谢老师。",
-    "answer_pinyin": "wèi ， lǎo shī ， nín hǎo ， wǒ shì měi zhōu sān wǎn shang lái shàng yú jiā kè de xué sheng 。 jīn tiān gōng sī de shì qing tè bié duō ， wǒ xiàn zài jué de fēi cháng lèi ， shēn tǐ yě yǒu diǎnr bù shū fu 。 suǒ yǐ jīn tiān wǎn shang de kè wǒ kǒng pà qù bu liǎo le ， xiǎng gēn nín qǐng gè jià 。 rú guǒ nín fāng biàn de huà ， wǒ xiǎng bǎ zhè cì kè gǎi dào zhè ge xīng qī wǔ wǎn shang qī diǎn ， kě yǐ ma ？ yào shì xīng qī wǔ bù xíng ， xīng qī liù shàng wǔ wǒ yě yǒu shí jiān 。 zhēn bù hǎo yì si ， gěi nín tiān má fan le ， xiè xie lǎo shī 。",
+    "answer_pinyin": "wèi ， lǎo shī ， nín hǎo ， wǒ shì měi zhōu sān wǎn shang lái shàng yú jiā kè de xué sheng 。 jīn tiān gōng sī de shì qing tè bié duō ， wǒ xiàn zài jué de fēi cháng lèi ， shēn tǐ yě yǒu diǎnr bù shū fu 。 suǒ yǐ jīn tiān wǎn shang de kè wǒ kǒng pà qù bu liǎo le ， xiǎng gēn nín qǐng gè jià 。 rú guǒ nín fāng biàn de huà ， wǒ xiǎng bǎ zhè cì kè gǎi dào zhè ge xīng qī wǔ wǎn shang qī diǎn ， kě yǐ ma ？ yào shi xīng qī wǔ bù xíng ， xīng qī liù shàng wǔ wǒ yě yǒu shí jiān 。 zhēn bù hǎo yì si ， gěi nín tiān má fan le ， xiè xie lǎo shī 。",
     "answer_ko": "여보세요, 선생님, 안녕하세요. 저는 매주 수요일 저녁에 요가 수업을 들으러 오는 수강생입니다. 오늘 회사 일이 유난히 많아서 지금 몹시 피곤하고 몸도 조금 좋지 않습니다. 그래서 오늘 저녁 수업은 아무래도 가지 못할 것 같아 선생님께 결석을 말씀드리려고 합니다. 선생님께서 괜찮으시다면 이번 수업을 이번 주 금요일 저녁 7시로 옮기고 싶은데, 가능하겠습니까? 금요일이 안 된다면 토요일 오전에도 시간이 있습니다. 정말 죄송합니다. 번거롭게 해 드렸습니다. 감사합니다, 선생님.",
     "structure_segments": [
       {
@@ -5003,7 +5003,7 @@
     "target_id": "P6-004",
     "part": 6,
     "answer_zh": "小李，你先别着急。手机落在出租车上是很常见的事，一般都能找回来。你用我的手机给你的手机打个电话吧，如果司机师傅听到了，一定会接的。要是没人接，我们就看看你付车费的记录，上面应该有司机的电话号码。另外，也可以直接给出租车公司打电话，请他们帮忙找一找。别太担心，我们现在就试试吧。",
-    "answer_pinyin": "xiǎo lǐ ， nǐ xiān bié zháo jí 。 shǒu jī luò zài chū zū chē shang shì hěn cháng jiàn de shì ， yì bān dōu néng zhǎo huí lai 。 nǐ yòng wǒ de shǒu jī gěi nǐ de shǒu jī dǎ gè diàn huà ba ， rú guǒ sī jī shī fu tīng dào le ， yí dìng huì jiē de 。 yào shì méi rén jiē ， wǒ men jiù kàn kan nǐ fù chē fèi de jì lù ， shàng miàn yīng gāi yǒu sī jī de diàn huà hào mǎ 。 lìng wài ， yě kě yǐ zhí jiē gěi chū zū chē gōng sī dǎ diàn huà ， qǐng tā men bāng máng zhǎo yi zhǎo 。 bié tài dān xīn ， wǒ men xiàn zài jiù shì shi ba 。",
+    "answer_pinyin": "xiǎo lǐ ， nǐ xiān bié zháo jí 。 shǒu jī là zài chū zū chē shang shì hěn cháng jiàn de shì ， yì bān dōu néng zhǎo huí lai 。 nǐ yòng wǒ de shǒu jī gěi nǐ de shǒu jī dǎ gè diàn huà ba ， rú guǒ sī jī shī fu tīng dào le ， yí dìng huì jiē de 。 yào shi méi rén jiē ， wǒ men jiù kàn kan nǐ fù chē fèi de jì lù ， shàng miàn yīng gāi yǒu sī jī de diàn huà hào mǎ 。 lìng wài ， yě kě yǐ zhí jiē gěi chū zū chē gōng sī dǎ diàn huà ， qǐng tā men bāng máng zhǎo yi zhǎo 。 bié tài dān xīn ， wǒ men xiàn zài jiù shì shi ba 。",
     "answer_ko": "샤오리, 우선 조급해하지 마십시오. 휴대전화를 택시에 두고 내리는 것은 아주 흔한 일이고, 보통은 다 되찾을 수 있습니다. 제 휴대전화로 당신 휴대전화에 전화를 한번 걸어 보십시오. 기사님이 들으면 틀림없이 받을 것입니다. 만약 아무도 받지 않으면 택시비를 결제한 기록을 봅시다. 거기에 기사님의 전화번호가 있을 것입니다. 그 밖에 택시 회사에 직접 전화해서 찾아 달라고 부탁할 수도 있습니다. 너무 걱정하지 말고 지금 바로 해 봅시다.",
     "structure_segments": [
       {
@@ -5092,9 +5092,9 @@
     "target_type": "question",
     "target_id": "P6-007",
     "part": 6,
-    "answer_zh": "小陈，我有件事想跟你商量一下。最近你每天都十二点以后才回来，开门、洗澡的声音比较大，我常常被吵醒。我每天早上六点就得起床上班，晚上睡不好的话，第二天工作的时候特别累。所以你以后能不能尽量早一点儿回来？如果实在要晚回来，进门的时候请轻一点儿。我知道你也很忙，希望你能理解，谢谢你！",
-    "answer_pinyin": "xiǎo chén ， wǒ yǒu jiàn shì xiǎng gēn nǐ shāng liang yí xià 。 zuì jìn nǐ měi tiān dōu shí èr diǎn yǐ hòu cái huí lai ， kāi mén 、 xǐ zǎo de shēng yīn bǐ jiào dà ， wǒ cháng cháng bèi chǎo xǐng 。 wǒ měi tiān zǎo shang liù diǎn jiù děi qǐ chuáng shàng bān ， wǎn shang shuì bu hǎo de huà ， dì èr tiān gōng zuò de shí hou tè bié lèi 。 suǒ yǐ nǐ yǐ hòu néng bu néng jǐn liàng zǎo yì diǎnr huí lai ？ rú guǒ shí zài yào wǎn huí lai ， jìn mén de shí hou qǐng qīng yì diǎnr 。 wǒ zhī dào nǐ yě hěn máng ， xī wàng nǐ néng lǐ jiě ， xiè xie nǐ ！",
-    "answer_ko": "샤오천, 당신과 상의하고 싶은 일이 하나 있습니다. 요즘 당신이 매일 12시가 넘어서야 돌아오는데, 문을 여는 소리와 샤워하는 소리가 꽤 커서 저는 자주 그 소리에 잠이 깹니다. 저는 매일 아침 6시면 일어나 출근해야 해서, 밤에 잠을 잘 못 자면 다음 날 일할 때 몹시 피곤합니다. 그러니 앞으로는 되도록 조금 일찍 돌아와 줄 수 없겠습니까? 정말 늦게 돌아와야 한다면 들어올 때 조금만 조용히 해 주십시오. 당신도 바쁘다는 것을 알고 있습니다. 이해해 주기를 바랍니다. 고맙습니다!",
+    "answer_zh": "小陈，我有件事想跟你商量一下。最近你每天都十二点以后才回来，开门、洗澡的声音比较大，我常常被吵醒。我每天早上六点就得起床上班，晚上睡不好的话，第二天工作的时候特别累。所以你以后能不能尽量早一点儿回来？如果实在要晚回来，进门和洗澡的时候请轻一点儿。我知道你也很忙，希望你能理解，谢谢你！",
+    "answer_pinyin": "xiǎo chén ， wǒ yǒu jiàn shì xiǎng gēn nǐ shāng liang yí xià 。 zuì jìn nǐ měi tiān dōu shí èr diǎn yǐ hòu cái huí lai ， kāi mén 、 xǐ zǎo de shēng yīn bǐ jiào dà ， wǒ cháng cháng bèi chǎo xǐng 。 wǒ měi tiān zǎo shang liù diǎn jiù děi qǐ chuáng shàng bān ， wǎn shang shuì bu hǎo de huà ， dì èr tiān gōng zuò de shí hou tè bié lèi 。 suǒ yǐ nǐ yǐ hòu néng bu néng jǐn liàng zǎo yì diǎnr huí lai ？ rú guǒ shí zài yào wǎn huí lai ， jìn mén hé xǐ zǎo de shí hou qǐng qīng yì diǎnr 。 wǒ zhī dào nǐ yě hěn máng ， xī wàng nǐ néng lǐ jiě ， xiè xie nǐ ！",
+    "answer_ko": "샤오천, 당신과 상의하고 싶은 일이 하나 있습니다. 요즘 당신이 매일 12시가 넘어서야 돌아오는데, 문을 여는 소리와 샤워하는 소리가 꽤 커서 저는 자주 그 소리에 잠이 깹니다. 저는 매일 아침 6시면 일어나 출근해야 해서, 밤에 잠을 잘 못 자면 다음 날 일할 때 몹시 피곤합니다. 그러니 앞으로는 되도록 조금 일찍 돌아와 줄 수 없겠습니까? 정말 늦게 돌아와야 한다면 들어올 때와 샤워할 때 조금만 조용히 해 주십시오. 당신도 바쁘다는 것을 알고 있습니다. 이해해 주기를 바랍니다. 고맙습니다!",
     "structure_segments": [
       {
         "label": "상황 설명",
@@ -5106,7 +5106,7 @@
       },
       {
         "label": "대안",
-        "content": "如果实在要晚回来，进门的时候请轻一点儿。"
+        "content": "如果实在要晚回来，进门和洗澡的时候请轻一点儿。"
       },
       {
         "label": "마무리",
@@ -5213,7 +5213,7 @@
     "target_id": "P6-011",
     "part": 6,
     "answer_zh": "小赵，真的太谢谢你了！我早就想去那个游乐园玩儿了，可是门票比较贵，所以一直没去成。既然有两张票，我们就一起去吧，一个人去多没意思啊。你这个星期六有时间吗？听说周末人很多，所以我们早一点儿出发，早上九点在游乐园门口见，怎么样？那天的午饭我来请。要是星期六不方便，我们再约别的时间。",
-    "answer_pinyin": "xiǎo zhào ， zhēn de tài xiè xie nǐ le ！ wǒ zǎo jiù xiǎng qù nà ge yóu lè yuán wánr le ， kě shì mén piào bǐ jiào guì ， suǒ yǐ yì zhí méi qù chéng 。 jì rán yǒu liǎng zhāng piào ， wǒ men jiù yì qǐ qù ba ， yí gè rén qù duō méi yì si a 。 nǐ zhè ge xīng qī liù yǒu shí jiān ma ？ tīng shuō zhōu mò rén hěn duō ， suǒ yǐ wǒ men zǎo yì diǎnr chū fā ， zǎo shang jiǔ diǎn zài yóu lè yuán mén kǒu jiàn ， zěn me yàng ？ nà tiān de wǔ fàn wǒ lái qǐng 。 yào shì xīng qī liù bù fāng biàn ， wǒ men zài yuē bié de shí jiān 。",
+    "answer_pinyin": "xiǎo zhào ， zhēn de tài xiè xie nǐ le ！ wǒ zǎo jiù xiǎng qù nà ge yóu lè yuán wánr le ， kě shì mén piào bǐ jiào guì ， suǒ yǐ yì zhí méi qù chéng 。 jì rán yǒu liǎng zhāng piào ， wǒ men jiù yì qǐ qù ba ， yí gè rén qù duō méi yì si a 。 nǐ zhè ge xīng qī liù yǒu shí jiān ma ？ tīng shuō zhōu mò rén hěn duō ， suǒ yǐ wǒ men zǎo yì diǎnr chū fā ， zǎo shang jiǔ diǎn zài yóu lè yuán mén kǒu jiàn ， zěn me yàng ？ nà tiān de wǔ fàn wǒ lái qǐng 。 yào shi xīng qī liù bù fāng biàn ， wǒ men zài yuē bié de shí jiān 。",
     "answer_ko": "샤오자오, 정말 너무 고맙습니다! 저는 진작부터 그 놀이공원에 놀러 가고 싶었지만 입장권이 꽤 비싸서 계속 가지 못했습니다. 표가 두 장 있으니 우리 같이 갑시다. 혼자 가면 얼마나 재미없겠습니까. 이번 주 토요일에 시간이 있습니까? 주말에는 사람이 많다고 하니 조금 일찍 출발해서 아침 9시에 놀이공원 입구에서 만나면 어떻겠습니까? 그날 점심은 제가 사겠습니다. 만약 토요일이 곤란하면 다른 시간으로 다시 약속합시다.",
     "structure_segments": [
       {
@@ -5243,8 +5243,8 @@
     "target_id": "P6-012",
     "part": 6,
     "answer_zh": "您好，不好意思，我没想到行李会超重。请问一共超了多少公斤？如果只超了两三公斤，我可以把箱子里的几本书和几件衣服拿出来，放进随身带的包里，这样可以吗？要是这样还不行，请问超重的部分一公斤要付多少钱？我是第一次坐你们公司的飞机，不太了解规定，费用能不能少算一点儿？麻烦您帮我想想办法，谢谢。",
-    "answer_pinyin": "nín hǎo ， bù hǎo yì si ， wǒ méi xiǎng dào xíng li huì chāo zhòng 。 qǐng wèn yí gòng chāo le duō shao gōng jīn ？ rú guǒ zhǐ chāo le liǎng sān gōng jīn ， wǒ kě yǐ bǎ xiāng zi lǐ de jǐ běn shū hé jǐ jiàn yī fu ná chū lai ， fàng jìn suí shēn dài de bāo lǐ ， zhè yàng kě yǐ ma ？ yào shì zhè yàng hái bù xíng ， qǐng wèn chāo zhòng de bù fen yì gōng jīn yào fù duō shao qián ？ wǒ shì dì yī cì zuò nǐ men gōng sī de fēi jī ， bú tài liǎo jiě guī dìng ， fèi yòng néng bu néng shǎo suàn yì diǎnr ？ má fan nín bāng wǒ xiǎng xiang bàn fǎ ， xiè xie 。",
-    "answer_ko": "안녕하세요, 죄송합니다. 짐이 중량을 초과할 줄은 몰랐습니다. 모두 몇 킬로그램이 초과되었습니까? 만약 2, 3킬로그램만 초과되었다면 트렁크 안에 있는 책 몇 권과 옷 몇 벌을 꺼내서 들고 타는 가방에 넣을 수 있는데, 그렇게 해도 되겠습니까? 그래도 안 된다면 초과된 부분은 1킬로그램에 얼마를 내야 합니까? 저는 이 항공사 비행기를 처음 타서 규정을 잘 모릅니다. 비용을 조금만 줄여 주실 수 없겠습니까? 번거로우시겠지만 방법을 좀 찾아 주십시오. 감사합니다.",
+    "answer_pinyin": "nín hǎo ， bù hǎo yì si ， wǒ méi xiǎng dào xíng li huì chāo zhòng 。 qǐng wèn yí gòng chāo le duō shao gōng jīn ？ rú guǒ zhǐ chāo le liǎng sān gōng jīn ， wǒ kě yǐ bǎ xiāng zi lǐ de jǐ běn shū hé jǐ jiàn yī fu ná chū lai ， fàng jìn suí shēn dài de bāo lǐ ， zhè yàng kě yǐ ma ？ yào shi zhè yàng hái bù xíng ， qǐng wèn chāo zhòng de bù fen yì gōng jīn yào fù duō shao qián ？ wǒ shì dì yī cì zuò nǐ men gōng sī de fēi jī ， bú tài liǎo jiě guī dìng ， fèi yòng néng bu néng shǎo suàn yì diǎnr ？ má fan nín bāng wǒ xiǎng xiang bàn fǎ ， xiè xie 。",
+    "answer_ko": "안녕하세요, 죄송합니다. 짐이 중량을 초과할 줄은 몰랐습니다. 모두 몇 킬로그램이 초과되었습니까? 만약 2, 3킬로그램만 초과되었다면 여행 가방 안에 있는 책 몇 권과 옷 몇 벌을 꺼내서 들고 타는 가방에 넣을 수 있는데, 그렇게 해도 되겠습니까? 그래도 안 된다면 초과된 부분은 1킬로그램에 얼마를 내야 합니까? 저는 이 항공사 비행기를 처음 타서 규정을 잘 모릅니다. 비용을 조금만 줄여 주실 수 없겠습니까? 번거로우시겠지만 방법을 좀 찾아 주십시오. 감사합니다.",
     "structure_segments": [
       {
         "label": "상황 설명",
@@ -5272,8 +5272,8 @@
     "target_type": "question",
     "target_id": "P6-013",
     "part": 6,
-    "answer_zh": "您好，不好意思，打扰一下。我刚才点的是一杯热咖啡，可是您给我的是一杯冰红茶。这是我的收据，您看，上面写的是热咖啡。这杯我一口都没喝，麻烦您帮我换一杯，好吗？另外，我一会儿还要回公司开会，时间有点儿紧，能不能请您快一点儿做？没关系，忙的时候谁都可能弄错，谢谢您。",
-    "answer_pinyin": "nín hǎo ， bù hǎo yì si ， dǎ rǎo yí xià 。 wǒ gāng cái diǎn de shì yì bēi rè kā fēi ， kě shì nín gěi wǒ de shì yì bēi bīng hóng chá 。 zhè shì wǒ de shōu jù ， nín kàn ， shàng miàn xiě de shì rè kā fēi 。 zhè bēi wǒ yì kǒu dōu méi hē ， má fan nín bāng wǒ huàn yì bēi ， hǎo ma ？ lìng wài ， wǒ yí huìr hái yào huí gōng sī kāi huì ， shí jiān yǒu diǎnr jǐn ， néng bu néng qǐng nín kuài yì diǎnr zuò ？ méi guān xi ， máng de shí hou shéi dōu kě néng nòng cuò ， xiè xie nín 。",
+    "answer_zh": "您好，不好意思，打扰一下。我刚才点的是一杯热咖啡，可是您给我的是一杯冰红茶。这是我的小票，您看，上面写的是热咖啡。这杯我一口都没喝，麻烦您帮我换一杯，好吗？另外，我一会儿还要回公司开会，时间有点儿紧，能不能请您快一点儿做？没关系，忙的时候谁都可能弄错，谢谢您。",
+    "answer_pinyin": "nín hǎo ， bù hǎo yì si ， dǎ rǎo yí xià 。 wǒ gāng cái diǎn de shì yì bēi rè kā fēi ， kě shì nín gěi wǒ de shì yì bēi bīng hóng chá 。 zhè shì wǒ de xiǎo piào ， nín kàn ， shàng miàn xiě de shì rè kā fēi 。 zhè bēi wǒ yì kǒu dōu méi hē ， má fan nín bāng wǒ huàn yì bēi ， hǎo ma ？ lìng wài ， wǒ yí huìr hái yào huí gōng sī kāi huì ， shí jiān yǒu diǎnr jǐn ， néng bu néng qǐng nín kuài yì diǎnr zuò ？ méi guān xi ， máng de shí hou shéi dōu kě néng nòng cuò ， xiè xie nín 。",
     "answer_ko": "안녕하세요, 죄송하지만 잠시 실례하겠습니다. 제가 방금 주문한 것은 따뜻한 커피 한 잔인데, 저에게 주신 것은 아이스 홍차 한 잔입니다. 이것이 제 영수증인데, 보십시오, 여기에 따뜻한 커피라고 적혀 있습니다. 이 잔은 한 모금도 마시지 않았으니 번거로우시겠지만 한 잔 바꿔 주시겠습니까? 그리고 저는 조금 뒤에 회사로 돌아가 회의를 해야 해서 시간이 조금 빠듯한데, 조금 빨리 만들어 주실 수 없겠습니까? 괜찮습니다. 바쁠 때는 누구나 실수할 수 있습니다. 감사합니다.",
     "structure_segments": [
       {
@@ -5282,7 +5282,7 @@
       },
       {
         "label": "요청·제안",
-        "content": "这是我的收据，您看，上面写的是热咖啡。这杯我一口都没喝，麻烦您帮我换一杯，好吗？"
+        "content": "这是我的小票，您看，上面写的是热咖啡。这杯我一口都没喝，麻烦您帮我换一杯，好吗？"
       },
       {
         "label": "대안",
@@ -5302,9 +5302,9 @@
     "target_type": "question",
     "target_id": "P6-014",
     "part": 6,
-    "answer_zh": "您好，我是住在楼下的邻居，这么晚来打扰您，真不好意思。最近晚上十一点以后，您家里常常传来很大的音乐声和走路的声音。我每天早上要很早起床上班，所以晚上休息不好，白天特别累。能不能请您晚上十点以后把音乐的声音关小一点儿？走路的时候也请稍微注意一下，好吗？给您添麻烦了，谢谢您的理解！",
-    "answer_pinyin": "nín hǎo ， wǒ shì zhù zài lóu xià de lín jū ， zhè me wǎn lái dǎ rǎo nín ， zhēn bù hǎo yì si 。 zuì jìn wǎn shang shí yī diǎn yǐ hòu ， nín jiā lǐ cháng cháng chuán lái hěn dà de yīn yuè shēng hé zǒu lù de shēng yīn 。 wǒ měi tiān zǎo shang yào hěn zǎo qǐ chuáng shàng bān ， suǒ yǐ wǎn shang xiū xi bu hǎo ， bái tiān tè bié lèi 。 néng bu néng qǐng nín wǎn shang shí diǎn yǐ hòu bǎ yīn yuè de shēng yīn guān xiǎo yì diǎnr ？ zǒu lù de shí hou yě qǐng shāo wēi zhù yì yí xià ， hǎo ma ？ gěi nín tiān má fan le ， xiè xie nín de lǐ jiě ！",
-    "answer_ko": "안녕하세요, 저는 아래층에 사는 이웃입니다. 이렇게 늦은 시간에 찾아와 폐를 끼쳐 정말 죄송합니다. 요즘 밤 11시 이후에 댁에서 큰 음악 소리와 걷는 소리가 자주 들려옵니다. 저는 매일 아침 일찍 일어나 출근해야 하는데, 그래서 밤에 제대로 쉬지 못해 낮에 몹시 피곤합니다. 밤 10시 이후에는 음악 소리를 조금 줄여 주실 수 없겠습니까? 걸으실 때도 조금만 신경 써 주시겠습니까? 번거롭게 해 드렸습니다. 이해해 주셔서 감사합니다!",
+    "answer_zh": "您好，我是住在楼下的邻居，这么晚来打扰您，真不好意思。最近晚上十一点以后，您家里常常传来很大的音乐声和走路的声音。我每天早上要很早起床上班，晚上休息不好的话，白天特别累。能不能请您晚上十点以后把音乐的声音关小一点儿？走路的时候也请稍微注意一下，好吗？给您添麻烦了，谢谢您的理解！",
+    "answer_pinyin": "nín hǎo ， wǒ shì zhù zài lóu xià de lín jū ， zhè me wǎn lái dǎ rǎo nín ， zhēn bù hǎo yì si 。 zuì jìn wǎn shang shí yī diǎn yǐ hòu ， nín jiā lǐ cháng cháng chuán lái hěn dà de yīn yuè shēng hé zǒu lù de shēng yīn 。 wǒ měi tiān zǎo shang yào hěn zǎo qǐ chuáng shàng bān ， wǎn shang xiū xi bu hǎo de huà ， bái tiān tè bié lèi 。 néng bu néng qǐng nín wǎn shang shí diǎn yǐ hòu bǎ yīn yuè de shēng yīn guān xiǎo yì diǎnr ？ zǒu lù de shí hou yě qǐng shāo wēi zhù yì yí xià ， hǎo ma ？ gěi nín tiān má fan le ， xiè xie nín de lǐ jiě ！",
+    "answer_ko": "안녕하세요, 저는 아래층에 사는 이웃입니다. 이렇게 늦은 시간에 찾아와 폐를 끼쳐 정말 죄송합니다. 요즘 밤 11시 이후에 댁에서 큰 음악 소리와 걷는 소리가 자주 들려옵니다. 저는 매일 아침 일찍 일어나 출근해야 해서, 밤에 제대로 쉬지 못하면 낮에 몹시 피곤합니다. 밤 10시 이후에는 음악 소리를 조금 줄여 주실 수 없겠습니까? 걸으실 때도 조금만 신경 써 주시겠습니까? 번거롭게 해 드렸습니다. 이해해 주셔서 감사합니다!",
     "structure_segments": [
       {
         "label": "상황 설명",
@@ -5312,7 +5312,7 @@
       },
       {
         "label": "요청·제안",
-        "content": "我每天早上要很早起床上班，所以晚上休息不好，白天特别累。能不能请您晚上十点以后把音乐的声音关小一点儿？走路的时候也请稍微注意一下，好吗？"
+        "content": "我每天早上要很早起床上班，晚上休息不好的话，白天特别累。能不能请您晚上十点以后把音乐的声音关小一点儿？走路的时候也请稍微注意一下，好吗？"
       },
       {
         "label": "마무리",
@@ -5444,9 +5444,9 @@
     "target_type": "question",
     "target_id": "P6-019",
     "part": 6,
-    "answer_zh": "您好，我买了今天上午十点去北京的机票。可是来机场的路上堵车堵得很厉害，所以我没赶上飞机。请问今天还有没有去北京的航班？我明天上午在北京有一个很重要的会议，所以今天一定要到。如果下一班已经没有座位了，晚上的航班也可以。另外，改航班需要付多少钱？麻烦您帮我查一下，谢谢。",
-    "answer_pinyin": "nín hǎo ， wǒ mǎi le jīn tiān shàng wǔ shí diǎn qù běi jīng de jī piào 。 kě shì lái jī chǎng de lù shang dǔ chē dǔ de hěn lì hai ， suǒ yǐ wǒ méi gǎn shàng fēi jī 。 qǐng wèn jīn tiān hái yǒu méi yǒu qù běi jīng de háng bān ？ wǒ míng tiān shàng wǔ zài běi jīng yǒu yí gè hěn zhòng yào de huì yì ， suǒ yǐ jīn tiān yí dìng yào dào 。 rú guǒ xià yì bān yǐ jīng méi yǒu zuò wèi le ， wǎn shang de háng bān yě kě yǐ 。 lìng wài ， gǎi háng bān xū yào fù duō shao qián ？ má fan nín bāng wǒ chá yí xià ， xiè xie 。",
-    "answer_ko": "안녕하세요. 저는 오늘 오전 10시에 베이징으로 가는 항공권을 샀습니다. 그런데 공항으로 오는 길에 차가 몹시 심하게 막혀서 비행기를 놓쳤습니다. 오늘 베이징으로 가는 항공편이 아직 있습니까? 내일 오전에 베이징에서 아주 중요한 회의가 있어서 오늘 반드시 도착해야 합니다. 만약 다음 편에 이미 좌석이 없다면 저녁 항공편도 괜찮습니다. 그리고 항공편을 변경하려면 얼마를 내야 합니까? 번거로우시겠지만 조회해 주십시오. 감사합니다.",
+    "answer_zh": "您好，我买了今天上午十点去北京的机票。可是来机场的路上堵车堵得很厉害，所以我没赶上飞机。请问下一班去北京的航班是几点？我明天上午在北京有一个很重要的会议，所以今天一定要到。如果下一班已经没有座位了，晚上的航班也可以。另外，改航班需要付多少钱？麻烦您帮我查一下，谢谢。",
+    "answer_pinyin": "nín hǎo ， wǒ mǎi le jīn tiān shàng wǔ shí diǎn qù běi jīng de jī piào 。 kě shì lái jī chǎng de lù shang dǔ chē dǔ de hěn lì hai ， suǒ yǐ wǒ méi gǎn shàng fēi jī 。 qǐng wèn xià yì bān qù běi jīng de háng bān shì jǐ diǎn ？ wǒ míng tiān shàng wǔ zài běi jīng yǒu yí gè hěn zhòng yào de huì yì ， suǒ yǐ jīn tiān yí dìng yào dào 。 rú guǒ xià yì bān yǐ jīng méi yǒu zuò wèi le ， wǎn shang de háng bān yě kě yǐ 。 lìng wài ， gǎi háng bān xū yào fù duō shao qián ？ má fan nín bāng wǒ chá yí xià ， xiè xie 。",
+    "answer_ko": "안녕하세요. 저는 오늘 오전 10시에 출발하는 베이징행 항공권을 샀습니다. 그런데 공항으로 오는 길에 차가 몹시 심하게 막혀서 비행기를 놓쳤습니다. 베이징으로 가는 다음 항공편은 몇 시입니까? 내일 오전에 베이징에서 아주 중요한 회의가 있어서 오늘 반드시 도착해야 합니다. 만약 다음 편에 이미 좌석이 없다면 저녁 항공편도 괜찮습니다. 그리고 항공편을 변경하려면 얼마를 내야 합니까? 번거로우시겠지만 조회해 주십시오. 감사합니다.",
     "structure_segments": [
       {
         "label": "상황 설명",
@@ -5454,7 +5454,7 @@
       },
       {
         "label": "요청·제안",
-        "content": "请问今天还有没有去北京的航班？我明天上午在北京有一个很重要的会议，所以今天一定要到。"
+        "content": "请问下一班去北京的航班是几点？我明天上午在北京有一个很重要的会议，所以今天一定要到。"
       },
       {
         "label": "대안",
@@ -5504,9 +5504,9 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V02",
     "part": 7,
-    "answer_zh": "小丽学了三个月的车，终于通过了驾驶考试，拿到了驾照。她高兴极了，觉得自己以后去哪儿都方便了。没过几天，她就开着新买的蓝色汽车上路了。一开始路上的车不多，她开得很顺利，心情也特别好。没想到，开到一个路口的时候，她因为太紧张，没有注意到前面的车，一下子撞了上去。两辆车的前面都撞坏了，幸好没有人受伤。后来，她把车送到修理厂去修。修车师傅告诉她，修理费要五千块钱。她看着自己的钱包，难过得哭了。她心想，以后开车一定要更加小心。",
-    "answer_pinyin": "xiǎo lì xué le sān gè yuè de chē ， zhōng yú tōng guò le jià shǐ kǎo shì ， ná dào le jià zhào 。 tā gāo xìng jí le ， jué de zì jǐ yǐ hòu qù nǎr dōu fāng biàn le 。 méi guò jǐ tiān ， tā jiù kāi zhe xīn mǎi de lán sè qì chē shàng lù le 。 yì kāi shǐ lù shang de chē bù duō ， tā kāi de hěn shùn lì ， xīn qíng yě tè bié hǎo 。 méi xiǎng dào ， kāi dào yí gè lù kǒu de shí hou ， tā yīn wèi tài jǐn zhāng ， méi yǒu zhù yì dào qián miàn de chē ， yí xià zi zhuàng le shàng qù 。 liǎng liàng chē de qián miàn dōu zhuàng huài le ， xìng hǎo méi yǒu rén shòu shāng 。 hòu lái ， tā bǎ chē sòng dào xiū lǐ chǎng qù xiū 。 xiū chē shī fu gào su tā ， xiū lǐ fèi yào wǔ qiān kuài qián 。 tā kàn zhe zì jǐ de qián bāo ， nán guò de kū le 。 tā xīn xiǎng ， yǐ hòu kāi chē yí dìng yào gèng jiā xiǎo xīn 。",
-    "answer_ko": "샤오리는 석 달 동안 운전을 배워서 드디어 운전면허 시험에 합격하고 면허증을 받았습니다. 그녀는 너무 기뻤고 앞으로 어디를 가든 편하겠다고 생각했습니다. 며칠 지나지 않아 그녀는 새로 산 파란색 차를 몰고 도로에 나갔습니다. 처음에는 길에 차가 많지 않아 순조롭게 운전했고 기분도 아주 좋았습니다. 그런데 뜻밖에도 한 교차로에 이르렀을 때 너무 긴장한 나머지 앞의 차를 보지 못하고 그대로 부딪쳤습니다. 두 차 모두 앞부분이 망가졌지만 다행히 다친 사람은 없었습니다. 나중에 그녀는 차를 정비소에 맡겼습니다. 정비 기사는 수리비가 오천 위안이라고 알려 주었습니다. 그녀는 자기 지갑을 보며 속상해서 울었습니다. 그녀는 앞으로 운전할 때 꼭 더 조심해야겠다고 생각했습니다.",
+    "answer_zh": "小丽学了三个月的车，终于通过了驾驶考试，拿到了驾照。她高兴极了，觉得自己以后去哪儿都方便了。没过几天，她就开着新买的蓝色汽车上路了。一开始路上的车不多，她开得很顺利，心情也特别好。没想到，开到一个路口的时候，她因为太紧张，没有注意到对面开来的车，一下子撞了上去。两辆车的前面都撞坏了，幸好没有人受伤。后来，她把车送到修理厂去修。修车师傅告诉她，修理费要五千块钱。她看着自己的钱包，难过得哭了。她心想，以后开车一定要更加小心。",
+    "answer_pinyin": "xiǎo lì xué le sān gè yuè de chē ， zhōng yú tōng guò le jià shǐ kǎo shì ， ná dào le jià zhào 。 tā gāo xìng jí le ， jué de zì jǐ yǐ hòu qù nǎr dōu fāng biàn le 。 méi guò jǐ tiān ， tā jiù kāi zhe xīn mǎi de lán sè qì chē shàng lù le 。 yì kāi shǐ lù shang de chē bù duō ， tā kāi de hěn shùn lì ， xīn qíng yě tè bié hǎo 。 méi xiǎng dào ， kāi dào yí gè lù kǒu de shí hou ， tā yīn wèi tài jǐn zhāng ， méi yǒu zhù yì dào duì miàn kāi lái de chē ， yí xià zi zhuàng le shàng qu 。 liǎng liàng chē de qián miàn dōu zhuàng huài le ， xìng hǎo méi yǒu rén shòu shāng 。 hòu lái ， tā bǎ chē sòng dào xiū lǐ chǎng qù xiū 。 xiū chē shī fu gào su tā ， xiū lǐ fèi yào wǔ qiān kuài qián 。 tā kàn zhe zì jǐ de qián bāo ， nán guò de kū le 。 tā xīn xiǎng ， yǐ hòu kāi chē yí dìng yào gèng jiā xiǎo xīn 。",
+    "answer_ko": "샤오리는 석 달 동안 운전을 배워서 드디어 운전면허 시험에 합격하고 면허증을 받았습니다. 그녀는 너무 기뻤고 앞으로 어디를 가든 편하겠다고 생각했습니다. 며칠 지나지 않아 그녀는 새로 산 파란색 차를 몰고 도로에 나갔습니다. 처음에는 길에 차가 많지 않아 순조롭게 운전했고 기분도 아주 좋았습니다. 그런데 뜻밖에도 한 교차로에 이르렀을 때 너무 긴장한 나머지 맞은편에서 오는 차를 보지 못하고 그대로 부딪쳤습니다. 두 차 모두 앞부분이 망가졌지만 다행히 다친 사람은 없었습니다. 나중에 그녀는 차를 정비소에 맡겼습니다. 정비 기사는 수리비가 오천 위안이라고 알려 주었습니다. 그녀는 자기 지갑을 보며 속상해서 울었습니다. 그녀는 앞으로 운전할 때 꼭 더 조심해야겠다고 생각했습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
@@ -5518,7 +5518,7 @@
       },
       {
         "label": "그림 3",
-        "content": "没想到，开到一个路口的时候，她因为太紧张，没有注意到前面的车，一下子撞了上去。两辆车的前面都撞坏了，幸好没有人受伤。"
+        "content": "没想到，开到一个路口的时候，她因为太紧张，没有注意到对面开来的车，一下子撞了上去。两辆车的前面都撞坏了，幸好没有人受伤。"
       },
       {
         "label": "그림 4",
@@ -5566,7 +5566,7 @@
     "part": 7,
     "answer_zh": "星期六下午，妈妈给了小明一些钱，让他去水果店买三个苹果。小明很高兴地答应了。他来到水果店，挑了三个又红又大的苹果。付了钱以后，老板把苹果装在塑料袋里递给了他。回家的路上，小明一边走一边玩儿游戏机。他玩儿得太认真了，完全忘了手里还提着苹果。后来他走累了，就在公园的长椅上坐了一会儿，把苹果放在了旁边。没想到，离开的时候他只想着游戏，把苹果忘在了椅子上。到家以后他才发现苹果不见了，后悔极了。",
     "answer_pinyin": "xīng qī liù xià wǔ ， mā ma gěi le xiǎo míng yì xiē qián ， ràng tā qù shuǐ guǒ diàn mǎi sān gè píng guǒ 。 xiǎo míng hěn gāo xìng de dā ying le 。 tā lái dào shuǐ guǒ diàn ， tiāo le sān gè yòu hóng yòu dà de píng guǒ 。 fù le qián yǐ hòu ， lǎo bǎn bǎ píng guǒ zhuāng zài sù liào dài lǐ dì gěi le tā 。 huí jiā de lù shang ， xiǎo míng yì biān zǒu yì biān wánr yóu xì jī 。 tā wánr de tài rèn zhēn le ， wán quán wàng le shǒu lǐ hái tí zhe píng guǒ 。 hòu lái tā zǒu lèi le ， jiù zài gōng yuán de cháng yǐ shang zuò le yí huìr ， bǎ píng guǒ fàng zài le páng biān 。 méi xiǎng dào ， lí kāi de shí hou tā zhǐ xiǎng zhe yóu xì ， bǎ píng guǒ wàng zài le yǐ zi shang 。 dào jiā yǐ hòu tā cái fā xiàn píng guǒ bú jiàn le ， hòu huǐ jí le 。",
-    "answer_ko": "토요일 오후에 엄마는 샤오밍에게 돈을 주며 과일 가게에 가서 사과 세 개를 사 오라고 했습니다. 샤오밍은 기쁘게 그러겠다고 했습니다. 그는 과일 가게에 가서 빨갛고 큰 사과 세 개를 골랐습니다. 돈을 내자 주인이 사과를 비닐봉지에 담아 건네주었습니다. 집에 돌아오는 길에 샤오밍은 걸으면서 게임기를 했습니다. 너무 열중한 나머지 손에 사과를 들고 있다는 것도 완전히 잊었습니다. 나중에 그는 걷다가 힘들어서 공원 벤치에 잠시 앉았고 사과를 옆에 놓아두었습니다. 그런데 뜻밖에도 떠날 때 게임 생각만 하다가 사과를 벤치에 두고 왔습니다. 집에 도착한 뒤에야 사과가 없어진 것을 알고 몹시 후회했습니다.",
+    "answer_ko": "토요일 오후에 엄마는 샤오밍에게 돈을 주며 과일 가게에 가서 사과 세 개를 사 오라고 했습니다. 샤오밍은 기쁘게 그러겠다고 했습니다. 그는 과일 가게에 가서 빨갛고 큰 사과 세 개를 골랐습니다. 돈을 내자 주인이 사과를 비닐봉지에 담아 건네주었습니다. 집에 돌아오는 길에 샤오밍은 걸으면서 게임기로 게임을 했습니다. 너무 열중한 나머지 손에 사과를 들고 있다는 것도 완전히 잊었습니다. 나중에 그는 걷다가 힘들어서 공원 벤치에 잠시 앉았고 사과를 옆에 놓아두었습니다. 그런데 뜻밖에도 떠날 때 게임 생각만 하다가 사과를 벤치에 두고 왔습니다. 집에 도착한 뒤에야 사과가 없어진 것을 알고 몹시 후회했습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
@@ -5624,9 +5624,9 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V06",
     "part": 7,
-    "answer_zh": "星期天下午，天气特别好，小丽和她的好朋友一起去公园散步。两个人一边走一边聊天儿，非常开心。没想到，天突然阴了下来，不一会儿就下起了大雨。她们的头发和衣服都被淋湿了。这时候，朋友想起自己的包里有一把雨伞，就赶紧拿出来打开了。可是小丽没有带伞，只好继续淋着雨，看起来有点儿不高兴。朋友看到以后，马上走过来，把伞举到了两个人的头上。最后，她们一起打着一把伞，高高兴兴地回家了。小丽觉得有这样的朋友真好。",
-    "answer_pinyin": "xīng qī tiān xià wǔ ， tiān qì tè bié hǎo ， xiǎo lì hé tā de hǎo péng you yì qǐ qù gōng yuán sàn bù 。 liǎng gè rén yì biān zǒu yì biān liáo tiānr ， fēi cháng kāi xīn 。 méi xiǎng dào ， tiān tū rán yīn le xià lai ， bù yí huìr jiù xià qǐ le dà yǔ 。 tā men de tóu fa hé yī fu dōu bèi lín shī le 。 zhè shí hou ， péng you xiǎng qǐ zì jǐ de bāo lǐ yǒu yì bǎ yǔ sǎn ， jiù gǎn jǐn ná chū lai dǎ kāi le 。 kě shì xiǎo lì méi yǒu dài sǎn ， zhǐ hǎo jì xù lín zhe yǔ ， kàn qǐ lai yǒu diǎnr bù gāo xìng 。 péng you kàn dào yǐ hòu ， mǎ shàng zǒu guò lai ， bǎ sǎn jǔ dào le liǎng gè rén de tóu shang 。 zuì hòu ， tā men yì qǐ dǎ zhe yì bǎ sǎn ， gāo gāo xìng xìng de huí jiā le 。 xiǎo lì jué de yǒu zhè yàng de péng you zhēn hǎo 。",
-    "answer_ko": "일요일 오후에 날씨가 아주 좋아서 샤오리는 친한 친구와 함께 공원에 산책하러 갔습니다. 두 사람은 걸으면서 이야기를 나누며 아주 즐거웠습니다. 그런데 뜻밖에도 하늘이 갑자기 흐려지더니 얼마 지나지 않아 큰비가 내리기 시작했습니다. 그들의 머리와 옷이 모두 비에 젖었습니다. 이때 친구는 자기 가방에 우산이 하나 있다는 것이 생각나서 얼른 꺼내 펼쳤습니다. 하지만 샤오리는 우산을 가져오지 않아서 계속 비를 맞을 수밖에 없었고, 조금 기분이 안 좋아 보였습니다. 친구는 그것을 보고 바로 다가와 우산을 두 사람 머리 위로 들어 주었습니다. 마지막에 그들은 우산 하나를 함께 쓰고 즐겁게 집에 돌아갔습니다. 샤오리는 이런 친구가 있어서 정말 좋다고 생각했습니다.",
+    "answer_zh": "星期天下午，天气特别好，小丽和她的好朋友一起去公园散步。两个人一边走一边聊天儿，非常开心。没想到，天突然阴了下来，不一会儿就下起了大雨。她们的头发和衣服都被淋湿了。这时候，朋友想起自己带了一把雨伞，就赶紧拿出来打开了。可是小丽没有带伞，只好继续淋着雨，看起来有点儿不高兴。朋友看到以后，马上走过来，把伞举到了两个人的头上。最后，她们一起打着一把伞，高高兴兴地回家了。小丽觉得有这样的朋友真好。",
+    "answer_pinyin": "xīng qī tiān xià wǔ ， tiān qì tè bié hǎo ， xiǎo lì hé tā de hǎo péng you yì qǐ qù gōng yuán sàn bù 。 liǎng gè rén yì biān zǒu yì biān liáo tiānr ， fēi cháng kāi xīn 。 méi xiǎng dào ， tiān tū rán yīn le xià lai ， bù yí huìr jiù xià qǐ le dà yǔ 。 tā men de tóu fa hé yī fu dōu bèi lín shī le 。 zhè shí hou ， péng you xiǎng qǐ zì jǐ dài le yì bǎ yǔ sǎn ， jiù gǎn jǐn ná chū lai dǎ kāi le 。 kě shì xiǎo lì méi yǒu dài sǎn ， zhǐ hǎo jì xù lín zhe yǔ ， kàn qǐ lai yǒu diǎnr bù gāo xìng 。 péng you kàn dào yǐ hòu ， mǎ shàng zǒu guò lai ， bǎ sǎn jǔ dào le liǎng gè rén de tóu shang 。 zuì hòu ， tā men yì qǐ dǎ zhe yì bǎ sǎn ， gāo gāo xìng xìng de huí jiā le 。 xiǎo lì jué de yǒu zhè yàng de péng you zhēn hǎo 。",
+    "answer_ko": "일요일 오후에 날씨가 아주 좋아서 샤오리는 친한 친구와 함께 공원에 산책하러 갔습니다. 두 사람은 걸으면서 이야기를 나누며 아주 즐거웠습니다. 그런데 뜻밖에도 하늘이 갑자기 흐려지더니 얼마 지나지 않아 큰비가 내리기 시작했습니다. 그들의 머리와 옷이 모두 비에 젖었습니다. 이때 친구는 자기가 우산을 하나 가져왔다는 것이 생각나서 얼른 꺼내 펼쳤습니다. 하지만 샤오리는 우산을 가져오지 않아서 계속 비를 맞을 수밖에 없었고, 조금 기분이 안 좋아 보였습니다. 친구는 그것을 보고 바로 다가와 우산을 두 사람 머리 위로 들어 주었습니다. 마지막에 그들은 우산 하나를 함께 쓰고 즐겁게 집에 돌아갔습니다. 샤오리는 이런 친구가 있어서 정말 좋다고 생각했습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
@@ -5638,7 +5638,7 @@
       },
       {
         "label": "그림 3",
-        "content": "这时候，朋友想起自己的包里有一把雨伞，就赶紧拿出来打开了。可是小丽没有带伞，只好继续淋着雨，看起来有点儿不高兴。"
+        "content": "这时候，朋友想起自己带了一把雨伞，就赶紧拿出来打开了。可是小丽没有带伞，只好继续淋着雨，看起来有点儿不高兴。"
       },
       {
         "label": "그림 4",
@@ -5654,13 +5654,13 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V07",
     "part": 7,
-    "answer_zh": "今天是小丽的生日。她的两个好朋友想给她一个惊喜，所以提前来到了她家。他们一个人吹气球，一个人在蛋糕上点蜡烛，然后把灯关上了。晚上，小丽回到家。她打开门一看，屋子里黑黑的，一点儿声音也没有，她觉得有点儿奇怪。就在这时候，灯突然亮了，朋友们一起跳出来，大声喊生日快乐。小丽先是吓了一跳，然后感动得说不出话来。最后，大家戴上生日帽，围着桌子坐在一起。小丽闭上眼睛许了一个愿，朋友们为她鼓掌、唱生日歌。她觉得这是她过得最开心的一个生日。",
-    "answer_pinyin": "jīn tiān shì xiǎo lì de shēng rì 。 tā de liǎng gè hǎo péng you xiǎng gěi tā yí gè jīng xǐ ， suǒ yǐ tí qián lái dào le tā jiā 。 tā men yí gè rén chuī qì qiú ， yí gè rén zài dàn gāo shang diǎn là zhú ， rán hòu bǎ dēng guān shàng le 。 wǎn shang ， xiǎo lì huí dào jiā 。 tā dǎ kāi mén yí kàn ， wū zi lǐ hēi hēi de ， yì diǎnr shēng yīn yě méi yǒu ， tā jué de yǒu diǎnr qí guài 。 jiù zài zhè shí hou ， dēng tū rán liàng le ， péng you men yì qǐ tiào chū lai ， dà shēng hǎn shēng rì kuài lè 。 xiǎo lì xiān shì xià le yí tiào ， rán hòu gǎn dòng de shuō bu chū huà lái 。 zuì hòu ， dà jiā dài shàng shēng rì mào ， wéi zhe zhuō zi zuò zài yì qǐ 。 xiǎo lì bì shàng yǎn jing xǔ le yí gè yuàn ， péng you men wèi tā gǔ zhǎng 、 chàng shēng rì gē 。 tā jué de zhè shì tā guò de zuì kāi xīn de yí gè shēng rì 。",
-    "answer_ko": "오늘은 샤오리의 생일입니다. 그녀의 친한 친구 두 명은 그녀를 깜짝 놀라게 해 주고 싶어서 미리 그녀의 집에 왔습니다. 한 사람은 풍선을 불고 한 사람은 케이크에 촛불을 붙인 다음 불을 껐습니다. 저녁에 샤오리가 집에 돌아왔습니다. 문을 열어 보니 집 안이 캄캄하고 아무 소리도 나지 않아서 조금 이상하다고 생각했습니다. 바로 그때 불이 갑자기 켜지고 친구들이 함께 뛰어나와 큰 소리로 생일 축하한다고 외쳤습니다. 샤오리는 처음에는 깜짝 놀랐다가 감동해서 말이 나오지 않았습니다. 마지막에 모두 생일 모자를 쓰고 식탁에 둘러앉았습니다. 샤오리는 눈을 감고 소원을 빌었고, 친구들은 박수를 치며 생일 노래를 불러 주었습니다. 그녀는 이번이 지금까지 가장 즐거운 생일이라고 생각했습니다.",
+    "answer_zh": "今天是小丽的生日。她的两个好朋友想给她一个惊喜，所以提前来到了她家。他们一个人准备气球，一个人在蛋糕上点蜡烛，然后把灯关上了。晚上，小丽回到家。她打开门一看，屋子里黑黑的，一点儿声音也没有，她觉得有点儿奇怪。就在这时候，灯突然亮了，朋友们一起跳出来，大声喊生日快乐。小丽先是吓了一跳，然后感动得说不出话来。最后，大家戴上生日帽，围着桌子坐在一起。小丽闭上眼睛许了一个愿，朋友们为她鼓掌、唱生日歌。她觉得这是她过得最开心的一个生日。",
+    "answer_pinyin": "jīn tiān shì xiǎo lì de shēng rì 。 tā de liǎng gè hǎo péng you xiǎng gěi tā yí gè jīng xǐ ， suǒ yǐ tí qián lái dào le tā jiā 。 tā men yí gè rén zhǔn bèi qì qiú ， yí gè rén zài dàn gāo shang diǎn là zhú ， rán hòu bǎ dēng guān shàng le 。 wǎn shang ， xiǎo lì huí dào jiā 。 tā dǎ kāi mén yí kàn ， wū zi lǐ hēi hēi de ， yì diǎnr shēng yīn yě méi yǒu ， tā jué de yǒu diǎnr qí guài 。 jiù zài zhè shí hou ， dēng tū rán liàng le ， péng you men yì qǐ tiào chū lai ， dà shēng hǎn shēng rì kuài lè 。 xiǎo lì xiān shì xià le yí tiào ， rán hòu gǎn dòng de shuō bu chū huà lái 。 zuì hòu ， dà jiā dài shàng shēng rì mào ， wéi zhe zhuō zi zuò zài yì qǐ 。 xiǎo lì bì shàng yǎn jing xǔ le yí gè yuàn ， péng you men wèi tā gǔ zhǎng 、 chàng shēng rì gē 。 tā jué de zhè shì tā guò de zuì kāi xīn de yí gè shēng rì 。",
+    "answer_ko": "오늘은 샤오리의 생일입니다. 그녀의 친한 친구 두 명은 그녀를 깜짝 놀라게 해 주고 싶어서 미리 그녀의 집에 왔습니다. 한 사람은 풍선을 준비하고 한 사람은 케이크에 촛불을 붙인 다음 방의 불을 껐습니다. 저녁에 샤오리가 집에 돌아왔습니다. 문을 열어 보니 집 안이 캄캄하고 아무 소리도 나지 않아서 조금 이상하다고 생각했습니다. 바로 그때 불이 갑자기 켜지고 친구들이 함께 뛰어나와 큰 소리로 생일 축하한다고 외쳤습니다. 샤오리는 처음에는 깜짝 놀랐다가 감동해서 말이 나오지 않았습니다. 마지막에 모두 생일 모자를 쓰고 식탁에 둘러앉았습니다. 샤오리는 눈을 감고 소원을 빌었고, 친구들은 박수를 치며 생일 노래를 불러 주었습니다. 그녀는 이번이 지금까지 가장 즐거운 생일이라고 생각했습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
-        "content": "今天是小丽的生日。她的两个好朋友想给她一个惊喜，所以提前来到了她家。他们一个人吹气球，一个人在蛋糕上点蜡烛，然后把灯关上了。"
+        "content": "今天是小丽的生日。她的两个好朋友想给她一个惊喜，所以提前来到了她家。他们一个人准备气球，一个人在蛋糕上点蜡烛，然后把灯关上了。"
       },
       {
         "label": "그림 2",
@@ -5714,9 +5714,9 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V09",
     "part": 7,
-    "answer_zh": "有一天，小王在回家的路上走着走着，突然发现地上有一个咖啡色的钱包。他弯下腰把钱包捡了起来，看了看周围，可是附近一个人也没有。他想，丢钱包的人现在一定非常着急。于是，他马上把钱包送到了附近的派出所。警察称赞他做得很对，并且很快就通过钱包里的证件联系到了钱包的主人。过了一会儿，一位小姐急急忙忙地赶来了。小王把钱包交给了她，她检查了一下，里面的东西一样也没少。她非常感激，连声向小王表示感谢，小王心里也很高兴。",
-    "answer_pinyin": "yǒu yì tiān ， xiǎo wáng zài huí jiā de lù shang zǒu zhe zǒu zhe ， tū rán fā xiàn dì shang yǒu yí gè kā fēi sè de qián bāo 。 tā wān xià yāo bǎ qián bāo jiǎn le qǐ lai ， kàn le kàn zhōu wéi ， kě shì fù jìn yí gè rén yě méi yǒu 。 tā xiǎng ， diū qián bāo de rén xiàn zài yí dìng fēi cháng zháo jí 。 yú shì ， tā mǎ shàng bǎ qián bāo sòng dào le fù jìn de pài chū suǒ 。 jǐng chá chēng zàn tā zuò de hěn duì ， bìng qiě hěn kuài jiù tōng guò qián bāo lǐ de zhèng jiàn lián xì dào le qián bāo de zhǔ rén 。 guò le yí huìr ， yí wèi xiǎo jiě jí jí máng máng de gǎn lái le 。 xiǎo wáng bǎ qián bāo jiāo gěi le tā ， tā jiǎn chá le yí xià ， lǐ miàn de dōng xi yí yàng yě méi shǎo 。 tā fēi cháng gǎn jī ， lián shēng xiàng xiǎo wáng biǎo shì gǎn xiè ， xiǎo wáng xīn lǐ yě hěn gāo xìng 。",
-    "answer_ko": "어느 날 샤오왕은 집에 돌아가는 길을 걷다가 갑자기 땅에 갈색 지갑 하나가 떨어져 있는 것을 발견했습니다. 그는 허리를 숙여 지갑을 줍고 주위를 둘러보았지만 근처에는 아무도 없었습니다. 그는 지갑을 잃어버린 사람이 지금 틀림없이 몹시 애가 탈 것이라고 생각했습니다. 그래서 바로 지갑을 근처 파출소에 가져다주었습니다. 경찰은 그가 잘했다고 칭찬했고, 지갑 안의 신분증을 통해 금방 주인에게 연락했습니다. 잠시 후 한 아가씨가 급히 달려왔습니다. 샤오왕이 지갑을 건네주자 그녀가 확인해 보았는데 안에 든 물건이 하나도 없어지지 않았습니다. 그녀는 매우 고마워하며 샤오왕에게 거듭 감사 인사를 했고, 샤오왕도 마음이 기뻤습니다.",
+    "answer_zh": "有一天，小王在回家的路上走着走着，突然发现地上有一个咖啡色的钱包。他弯下腰把钱包捡了起来，看了看周围，可是附近一个人也没有。他想，丢钱包的人现在一定非常着急。于是，他马上把钱包送到了附近的派出所。警察称赞他做得很对，并且很快就通过钱包里的证件联系到了钱包的主人。过了一会儿，一位女士急急忙忙地赶来了。小王把钱包交给了她，她检查了一下，里面的东西一样也没少。她非常感激，连声向小王表示感谢，小王心里也很高兴。",
+    "answer_pinyin": "yǒu yì tiān ， xiǎo wáng zài huí jiā de lù shang zǒu zhe zǒu zhe ， tū rán fā xiàn dì shang yǒu yí gè kā fēi sè de qián bāo 。 tā wān xià yāo bǎ qián bāo jiǎn le qǐ lai ， kàn le kàn zhōu wéi ， kě shì fù jìn yí gè rén yě méi yǒu 。 tā xiǎng ， diū qián bāo de rén xiàn zài yí dìng fēi cháng zháo jí 。 yú shì ， tā mǎ shàng bǎ qián bāo sòng dào le fù jìn de pài chū suǒ 。 jǐng chá chēng zàn tā zuò de hěn duì ， bìng qiě hěn kuài jiù tōng guò qián bāo lǐ de zhèng jiàn lián xì dào le qián bāo de zhǔ rén 。 guò le yí huìr ， yí wèi nǚ shì jí jí máng máng de gǎn lái le 。 xiǎo wáng bǎ qián bāo jiāo gěi le tā ， tā jiǎn chá le yí xià ， lǐ miàn de dōng xi yí yàng yě méi shǎo 。 tā fēi cháng gǎn jī ， lián shēng xiàng xiǎo wáng biǎo shì gǎn xiè ， xiǎo wáng xīn lǐ yě hěn gāo xìng 。",
+    "answer_ko": "어느 날 샤오왕은 집에 돌아가는 길을 걷다가 갑자기 땅에 갈색 지갑 하나가 떨어져 있는 것을 발견했습니다. 그는 허리를 숙여 지갑을 줍고 주위를 둘러보았지만 근처에는 아무도 없었습니다. 그는 지갑을 잃어버린 사람이 지금 틀림없이 몹시 애가 탈 것이라고 생각했습니다. 그래서 바로 지갑을 근처 파출소에 가져다주었습니다. 경찰은 그가 잘했다고 칭찬했고, 지갑 안의 신분증을 통해 금방 주인에게 연락했습니다. 잠시 후 한 여성이 급히 달려왔습니다. 샤오왕이 지갑을 건네주자 그녀가 확인해 보았는데 안에 든 물건이 하나도 없어지지 않았습니다. 그녀는 매우 고마워하며 샤오왕에게 거듭 감사 인사를 했고, 샤오왕도 마음이 기뻤습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
@@ -5732,7 +5732,7 @@
       },
       {
         "label": "그림 4",
-        "content": "过了一会儿，一位小姐急急忙忙地赶来了。小王把钱包交给了她，她检查了一下，里面的东西一样也没少。她非常感激，连声向小王表示感谢，小王心里也很高兴。"
+        "content": "过了一会儿，一位女士急急忙忙地赶来了。小王把钱包交给了她，她检查了一下，里面的东西一样也没少。她非常感激，连声向小王表示感谢，小王心里也很高兴。"
       }
     ],
     "answer_status": "review_needed",
@@ -5744,8 +5744,8 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V10",
     "part": 7,
-    "answer_zh": "中午，小丽一个人去一家饭馆吃饭。她看了看菜单，点了一碗热面条，服务员认真地记了下来。等了一会儿，服务员把菜端上来了。可是小丽一看，盘子里放的不是面条，而是一块牛排，她觉得很奇怪。于是，她客气地告诉服务员，菜上错了，自己点的是面条。服务员这才发现自己弄错了，不好意思地向她道了歉。没过多久，服务员就给她换了一碗热腾腾的面条。小丽高兴地说了声谢谢，然后开始吃了起来。她觉得虽然等的时间长了一点儿，但是服务员的态度很好。",
-    "answer_pinyin": "zhōng wǔ ， xiǎo lì yí gè rén qù yì jiā fàn guǎn chī fàn 。 tā kàn le kàn cài dān ， diǎn le yì wǎn rè miàn tiáo ， fú wù yuán rèn zhēn de jì le xià lai 。 děng le yí huìr ， fú wù yuán bǎ cài duān shàng lai le 。 kě shì xiǎo lì yí kàn ， pán zi lǐ fàng de bú shì miàn tiáo ， ér shì yí kuài niú pái ， tā jué de hěn qí guài 。 yú shì ， tā kè qi de gào su fú wù yuán ， cài shàng cuò le ， zì jǐ diǎn de shì miàn tiáo 。 fú wù yuán zhè cái fā xiàn zì jǐ nòng cuò le ， bù hǎo yì si de xiàng tā dào le qiàn 。 méi guò duō jiǔ ， fú wù yuán jiù gěi tā huàn le yì wǎn rè téng téng de miàn tiáo 。 xiǎo lì gāo xìng de shuō le shēng xiè xie ， rán hòu kāi shǐ chī le qǐ lai 。 tā jué de suī rán děng de shí jiān cháng le yì diǎnr ， dàn shì fú wù yuán de tài dù hěn hǎo 。",
+    "answer_zh": "中午，小丽一个人去一家饭馆吃饭。她看了看菜单，点了一碗热面条，服务员认真地记了下来。等了一会儿，服务员把菜端上来了。可是小丽一看，盘子里放的不是面条，而是一块牛排，她觉得很奇怪。于是，她客气地告诉服务员，菜上错了，自己点的是面条。服务员这才发现自己弄错了，不好意思地向她道了歉。没过多久，服务员就给她换了一碗热腾腾的面条。小丽高兴地说了声谢谢，然后就吃了起来。她觉得虽然等的时间长了一点儿，但是服务员的态度很好。",
+    "answer_pinyin": "zhōng wǔ ， xiǎo lì yí gè rén qù yì jiā fàn guǎn chī fàn 。 tā kàn le kàn cài dān ， diǎn le yì wǎn rè miàn tiáo ， fú wù yuán rèn zhēn de jì le xià lai 。 děng le yí huìr ， fú wù yuán bǎ cài duān shàng lai le 。 kě shì xiǎo lì yí kàn ， pán zi lǐ fàng de bú shì miàn tiáo ， ér shì yí kuài niú pái ， tā jué de hěn qí guài 。 yú shì ， tā kè qi de gào su fú wù yuán ， cài shàng cuò le ， zì jǐ diǎn de shì miàn tiáo 。 fú wù yuán zhè cái fā xiàn zì jǐ nòng cuò le ， bù hǎo yì si de xiàng tā dào le qiàn 。 méi guò duō jiǔ ， fú wù yuán jiù gěi tā huàn le yì wǎn rè téng téng de miàn tiáo 。 xiǎo lì gāo xìng de shuō le shēng xiè xie ， rán hòu jiù chī le qǐ lai 。 tā jué de suī rán děng de shí jiān cháng le yì diǎnr ， dàn shì fú wù yuán de tài dù hěn hǎo 。",
     "answer_ko": "점심에 샤오리는 혼자 한 식당에 밥을 먹으러 갔습니다. 그녀는 메뉴를 보고 따뜻한 국수 한 그릇을 주문했고, 종업원은 꼼꼼하게 받아 적었습니다. 잠시 기다리자 종업원이 음식을 가져왔습니다. 그런데 샤오리가 보니 접시에 놓인 것은 국수가 아니라 스테이크여서 이상하다고 생각했습니다. 그래서 그녀는 종업원에게 음식이 잘못 나왔고 자신이 주문한 것은 국수라고 예의 바르게 말했습니다. 종업원은 그제야 자신이 실수했다는 것을 알고 미안해하며 사과했습니다. 얼마 지나지 않아 종업원이 김이 모락모락 나는 국수로 바꿔 주었습니다. 샤오리는 기쁘게 고맙다고 말하고 먹기 시작했습니다. 그녀는 기다린 시간이 조금 길었지만 종업원의 태도가 좋았다고 생각했습니다.",
     "structure_segments": [
       {
@@ -5762,7 +5762,7 @@
       },
       {
         "label": "그림 4",
-        "content": "没过多久，服务员就给她换了一碗热腾腾的面条。小丽高兴地说了声谢谢，然后开始吃了起来。她觉得虽然等的时间长了一点儿，但是服务员的态度很好。"
+        "content": "没过多久，服务员就给她换了一碗热腾腾的面条。小丽高兴地说了声谢谢，然后就吃了起来。她觉得虽然等的时间长了一点儿，但是服务员的态度很好。"
       }
     ],
     "answer_status": "review_needed",
@@ -5774,13 +5774,13 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V11",
     "part": 7,
-    "answer_zh": "放假了，小王一家三口打算去国外旅行。出发的前一天晚上，他们一起收拾行李，把衣服、帽子和照相机都放进了箱子里，可是护照被放在了旁边的地上。第二天，他们拉着行李箱高高兴兴地来到了机场，准备办理登机手续。没想到，爸爸找了半天也没找到护照，这才想起来护照忘在家里了。妈妈和女儿听了以后都非常着急，可是飞机马上就要起飞了，已经来不及回去拿了。最后，他们只好拉着行李回家了，三个人都很失望。爸爸对家人说了对不起，并且说以后出门以前一定要好好儿检查一下。",
-    "answer_pinyin": "fàng jià le ， xiǎo wáng yì jiā sān kǒu dǎ suàn qù guó wài lǚ xíng 。 chū fā de qián yì tiān wǎn shang ， tā men yì qǐ shōu shi xíng li ， bǎ yī fu 、 mào zi hé zhào xiàng jī dōu fàng jìn le xiāng zi lǐ ， kě shì hù zhào bèi fàng zài le páng biān de dì shang 。 dì èr tiān ， tā men lā zhe xíng li xiāng gāo gāo xìng xìng de lái dào le jī chǎng ， zhǔn bèi bàn lǐ dēng jī shǒu xù 。 méi xiǎng dào ， bà ba zhǎo le bàn tiān yě méi zhǎo dào hù zhào ， zhè cái xiǎng qǐ lai hù zhào wàng zài jiā lǐ le 。 mā ma hé nǚ ér tīng le yǐ hòu dōu fēi cháng zháo jí ， kě shì fēi jī mǎ shàng jiù yào qǐ fēi le ， yǐ jīng lái bu jí huí qu ná le 。 zuì hòu ， tā men zhǐ hǎo lā zhe xíng li huí jiā le ， sān gè rén dōu hěn shī wàng 。 bà ba duì jiā rén shuō le duì bu qǐ ， bìng qiě shuō yǐ hòu chū mén yǐ qián yí dìng yào hǎo hāor jiǎn chá yí xià 。",
-    "answer_ko": "방학이 되어 샤오왕네 세 식구는 해외로 여행을 가기로 했습니다. 출발 전날 저녁에 그들은 함께 짐을 싸면서 옷과 모자, 카메라를 모두 가방에 넣었습니다. 하지만 여권은 옆의 바닥에 놓여 있었습니다. 다음 날 그들은 여행 가방을 끌고 즐겁게 공항에 도착해 탑승 수속을 하려고 했습니다. 그런데 뜻밖에도 아빠가 한참을 찾아도 여권을 찾지 못했고, 그제야 여권을 집에 두고 왔다는 것이 생각났습니다. 엄마와 딸은 그 말을 듣고 매우 초조해했지만 비행기가 곧 출발할 예정이라 가지러 돌아갈 시간이 없었습니다. 결국 그들은 짐을 끌고 집으로 돌아갈 수밖에 없었고 세 사람 모두 실망했습니다. 아빠는 가족에게 미안하다고 말하고, 앞으로 집을 나서기 전에 꼭 잘 확인하겠다고 했습니다.",
+    "answer_zh": "放假了，小王一家三口打算去国外旅行。出发的前一天晚上，他们一起收拾行李，把衣服都放进了箱子里，可是护照还放在旁边的地上。第二天，他们拉着行李箱高高兴兴地来到了机场，准备办理登机手续。没想到，爸爸找了半天也没找到护照，这才想起来护照忘在家里了。妈妈和女儿听了以后都非常着急，可是飞机马上就要起飞了，已经来不及回去拿了。最后，他们只好拉着行李回家了，三个人都很失望。爸爸对家人说了声对不起，并且说以后出门以前一定要好好儿检查一下。",
+    "answer_pinyin": "fàng jià le ， xiǎo wáng yì jiā sān kǒu dǎ suàn qù guó wài lǚ xíng 。 chū fā de qián yì tiān wǎn shang ， tā men yì qǐ shōu shi xíng li ， bǎ yī fu dōu fàng jìn le xiāng zi lǐ ， kě shì hù zhào hái fàng zài páng biān de dì shang 。 dì èr tiān ， tā men lā zhe xíng li xiāng gāo gāo xìng xìng de lái dào le jī chǎng ， zhǔn bèi bàn lǐ dēng jī shǒu xù 。 méi xiǎng dào ， bà ba zhǎo le bàn tiān yě méi zhǎo dào hù zhào ， zhè cái xiǎng qǐ lai hù zhào wàng zài jiā lǐ le 。 mā ma hé nǚ ér tīng le yǐ hòu dōu fēi cháng zháo jí ， kě shì fēi jī mǎ shàng jiù yào qǐ fēi le ， yǐ jīng lái bu jí huí qu ná le 。 zuì hòu ， tā men zhǐ hǎo lā zhe xíng li huí jiā le ， sān gè rén dōu hěn shī wàng 。 bà ba duì jiā rén shuō le shēng duì bu qǐ ， bìng qiě shuō yǐ hòu chū mén yǐ qián yí dìng yào hǎo hāor jiǎn chá yí xià 。",
+    "answer_ko": "방학이 되어 샤오왕네 세 식구는 해외로 여행을 가기로 했습니다. 출발 전날 저녁에 그들은 함께 짐을 싸면서 옷을 모두 가방에 넣었습니다. 하지만 여권은 아직 옆의 바닥에 놓여 있었습니다. 다음 날 그들은 여행 가방을 끌고 즐겁게 공항에 도착해 탑승 수속을 하려고 했습니다. 그런데 뜻밖에도 아빠가 한참을 찾아도 여권을 찾지 못했고, 그제야 여권을 집에 두고 왔다는 것이 생각났습니다. 엄마와 딸은 그 말을 듣고 매우 초조해했지만 비행기가 곧 출발할 예정이라 가지러 돌아갈 시간이 없었습니다. 결국 그들은 짐을 끌고 집으로 돌아갈 수밖에 없었고 세 사람 모두 실망했습니다. 아빠는 가족에게 미안하다고 말하고, 앞으로 집을 나서기 전에 꼭 잘 확인하겠다고 했습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
-        "content": "放假了，小王一家三口打算去国外旅行。出发的前一天晚上，他们一起收拾行李，把衣服、帽子和照相机都放进了箱子里，可是护照被放在了旁边的地上。"
+        "content": "放假了，小王一家三口打算去国外旅行。出发的前一天晚上，他们一起收拾行李，把衣服都放进了箱子里，可是护照还放在旁边的地上。"
       },
       {
         "label": "그림 2",
@@ -5792,7 +5792,7 @@
       },
       {
         "label": "그림 4",
-        "content": "最后，他们只好拉着行李回家了，三个人都很失望。爸爸对家人说了对不起，并且说以后出门以前一定要好好儿检查一下。"
+        "content": "最后，他们只好拉着行李回家了，三个人都很失望。爸爸对家人说了声对不起，并且说以后出门以前一定要好好儿检查一下。"
       }
     ],
     "answer_status": "review_needed",
@@ -5804,9 +5804,9 @@
     "target_type": "visual_set",
     "target_id": "vs-P7-V12",
     "part": 7,
-    "answer_zh": "有一天，小丽在放学回家的路上，发现路边躺着一只小狗。它的腿受伤了，一动也不动，看起来非常可怜。小丽很担心，就马上抱着它去了附近的宠物医院。医生仔细地给小狗做了检查，说问题不大，休息几天就会好。从医院出来以后，小丽在公园里看到了一张找狗的广告，上面的照片跟这只小狗长得一模一样。于是她马上按照上面的号码给主人打了电话。不久，小狗的主人赶来了，他是一个小男孩儿。小狗一看见他，就高兴地摇起了尾巴。小男孩儿非常感谢小丽，小丽看到他们重新在一起，心里也觉得特别温暖。",
-    "answer_pinyin": "yǒu yì tiān ， xiǎo lì zài fàng xué huí jiā de lù shang ， fā xiàn lù biān tǎng zhe yì zhī xiǎo gǒu 。 tā de tuǐ shòu shāng le ， yí dòng yě bú dòng ， kàn qǐ lai fēi cháng kě lián 。 xiǎo lì hěn dān xīn ， jiù mǎ shàng bào zhe tā qù le fù jìn de chǒng wù yī yuàn 。 yī shēng zǐ xì de gěi xiǎo gǒu zuò le jiǎn chá ， shuō wèn tí bú dà ， xiū xi jǐ tiān jiù huì hǎo 。 cóng yī yuàn chū lai yǐ hòu ， xiǎo lì zài gōng yuán lǐ kàn dào le yì zhāng zhǎo gǒu de guǎng gào ， shàng miàn de zhào piàn gēn zhè zhī xiǎo gǒu zhǎng de yì mú yí yàng 。 yú shì tā mǎ shàng àn zhào shàng miàn de hào mǎ gěi zhǔ rén dǎ le diàn huà 。 bù jiǔ ， xiǎo gǒu de zhǔ rén gǎn lái le ， tā shì yí gè xiǎo nán háir 。 xiǎo gǒu yí kàn jiàn tā ， jiù gāo xìng de yáo qǐ le wěi ba 。 xiǎo nán háir fēi cháng gǎn xiè xiǎo lì ， xiǎo lì kàn dào tā men chóng xīn zài yì qǐ ， xīn lǐ yě jué de tè bié wēn nuǎn 。",
-    "answer_ko": "어느 날 샤오리는 학교를 마치고 집에 가는 길에 길가에 강아지 한 마리가 누워 있는 것을 발견했습니다. 강아지는 다리를 다쳐서 꼼짝도 하지 않았고 아주 불쌍해 보였습니다. 샤오리는 걱정이 되어 바로 강아지를 안고 근처 동물병원에 갔습니다. 의사는 강아지를 꼼꼼히 검사하고 큰 문제는 아니며 며칠 쉬면 나을 것이라고 했습니다. 병원에서 나온 뒤 샤오리는 공원에서 강아지를 찾는 광고 한 장을 보았는데, 거기 있는 사진이 이 강아지와 똑같이 생겼습니다. 그래서 바로 거기 적힌 번호로 주인에게 전화를 걸었습니다. 얼마 뒤 강아지의 주인이 달려왔는데 어린 남자아이였습니다. 강아지는 그를 보자마자 기뻐서 꼬리를 흔들었습니다. 남자아이는 샤오리에게 매우 고마워했고, 샤오리는 그들이 다시 함께 있는 것을 보고 마음이 아주 따뜻해졌습니다.",
+    "answer_zh": "有一天，小丽在放学回家的路上，发现路边躺着一只小狗。它的腿受伤了，一动也不动，看起来非常可怜。小丽很担心，就马上抱着它去了附近的宠物医院。医生仔细地给小狗做了检查，说问题不大，休息几天就会好。从医院出来以后，小丽在公园里看到了一张找狗的广告，照片上的狗跟这只小狗长得一模一样。于是她马上按照上面的号码给主人打了电话。不久，小狗的主人赶来了，他是一个小男孩儿。小狗一看见他，就高兴地摇起了尾巴。小男孩儿非常感谢小丽，小丽看到他们重新在一起，心里也觉得特别温暖。",
+    "answer_pinyin": "yǒu yì tiān ， xiǎo lì zài fàng xué huí jiā de lù shang ， fā xiàn lù biān tǎng zhe yì zhī xiǎo gǒu 。 tā de tuǐ shòu shāng le ， yí dòng yě bú dòng ， kàn qǐ lai fēi cháng kě lián 。 xiǎo lì hěn dān xīn ， jiù mǎ shàng bào zhe tā qù le fù jìn de chǒng wù yī yuàn 。 yī shēng zǐ xì de gěi xiǎo gǒu zuò le jiǎn chá ， shuō wèn tí bú dà ， xiū xi jǐ tiān jiù huì hǎo 。 cóng yī yuàn chū lai yǐ hòu ， xiǎo lì zài gōng yuán lǐ kàn dào le yì zhāng zhǎo gǒu de guǎng gào ， zhào piàn shang de gǒu gēn zhè zhī xiǎo gǒu zhǎng de yì mú yí yàng 。 yú shì tā mǎ shàng àn zhào shàng miàn de hào mǎ gěi zhǔ rén dǎ le diàn huà 。 bù jiǔ ， xiǎo gǒu de zhǔ rén gǎn lái le ， tā shì yí gè xiǎo nán háir 。 xiǎo gǒu yí kàn jiàn tā ， jiù gāo xìng de yáo qǐ le wěi ba 。 xiǎo nán háir fēi cháng gǎn xiè xiǎo lì ， xiǎo lì kàn dào tā men chóng xīn zài yì qǐ ， xīn lǐ yě jué de tè bié wēn nuǎn 。",
+    "answer_ko": "어느 날 샤오리는 학교를 마치고 집에 가는 길에 길가에 강아지 한 마리가 누워 있는 것을 발견했습니다. 강아지는 다리를 다쳐서 꼼짝도 하지 않았고 아주 불쌍해 보였습니다. 샤오리는 걱정이 되어 바로 강아지를 안고 근처 동물병원에 갔습니다. 의사는 강아지를 꼼꼼히 검사하고 큰 문제는 아니며 며칠 쉬면 나을 것이라고 했습니다. 병원에서 나온 뒤 샤오리는 공원에서 강아지를 찾는 광고 한 장을 보았는데, 사진 속 개가 이 강아지와 똑같이 생겼습니다. 그래서 바로 거기 적힌 번호로 주인에게 전화를 걸었습니다. 얼마 뒤 강아지의 주인이 달려왔는데 어린 남자아이였습니다. 강아지는 그를 보자마자 기뻐서 꼬리를 흔들었습니다. 남자아이는 샤오리에게 매우 고마워했고, 샤오리는 그들이 다시 함께 있는 것을 보고 마음이 아주 따뜻해졌습니다.",
     "structure_segments": [
       {
         "label": "그림 1",
@@ -5818,7 +5818,7 @@
       },
       {
         "label": "그림 3",
-        "content": "从医院出来以后，小丽在公园里看到了一张找狗的广告，上面的照片跟这只小狗长得一模一样。于是她马上按照上面的号码给主人打了电话。"
+        "content": "从医院出来以后，小丽在公园里看到了一张找狗的广告，照片上的狗跟这只小狗长得一模一样。于是她马上按照上面的号码给主人打了电话。"
       },
       {
         "label": "그림 4",

@@ -114,20 +114,20 @@ TSC 1~7강 분석 자료의 대표 근거를 working 데이터로 구조화하�
 |---|---|---:|
 | 런타임 | `react` | 19.2.8 |
 | 런타임 | `react-dom` | 19.2.8 |
-| 런타임 | `react-router-dom` | 7.18.1 |
+| 런타임 | `react-router-dom` | 7.18.7 |
 | 런타임 | `idb` | 8.0.3 |
-| 런타임 | `zod` | 4.4.3 |
+| 런타임 | `zod` | 4.6.7 |
 | 빌드·타입 | `typescript` | 6.0.3 |
-| 빌드·타입 | `vite` | 8.1.5 |
+| 빌드·타입 | `vite` | 8.4.4 |
 | 빌드·타입 | `@vitejs/plugin-react` | 6.0.4 |
-| 테스트 | `vitest` | 4.1.10 |
+| 테스트 | `vitest` | 4.1.12 |
 | 테스트 | `@testing-library/react` | 16.3.2 |
 | 테스트 | `@testing-library/jest-dom` | 7.0.0 |
 | 테스트 | `@testing-library/user-event` | 14.6.1 |
 | 테스트 | `jsdom` | 29.1.1 |
 | 테스트 | `fake-indexeddb` | 6.2.5 |
-| 정적 검사 | `eslint` | 10.8.0 |
-| 정적 검사 | `typescript-eslint` | 8.65.0 |
+| 정적 검사 | `eslint` | 10.17.0 |
+| 정적 검사 | `typescript-eslint` | 8.76.0 |
 | 정적 검사 | `@eslint/js` | 10.0.1 |
 | 정적 검사 | `eslint-plugin-react-hooks` | 7.1.1 |
 | 정적 검사 | `eslint-plugin-react-refresh` | 0.5.3 |
@@ -136,7 +136,7 @@ TSC 1~7강 분석 자료의 대표 근거를 working 데이터로 구조화하�
 | 타입 | `@types/node` | 24.13.3 |
 | 보조 | `globals` | 17.7.0 |
 
-React Router DOM 7.18.1에는 npm audit가 RSC 모드 관련 high 경고를 보고한다. 현재 앱은 서버·RSC·action을 사용하지 않는 브라우저 Declarative SPA라 해당 실행 경로를 사용하지 않지만, 패치 릴리스가 제공되면 우선 재검토한다. 경고를 숨기기 위해 강제 downgrade하지 않는다.
+React Router DOM 7.18.1에서 npm audit가 보고하던 high 경고는 패치 릴리스 7.18.7로 올려 해소했다(2026-12-16). 같은 날 `npm audit fix`로 나머지 간접 의존성도 같은 주요 버전 안에서 올려 npm audit 0건이 되었다. 경고를 숨기기 위해 강제 downgrade하지 않는다는 원칙은 그대로다.
 
 ## D-013: 브라우저 교정 endpoint 경계 (2026-08-13)
 
