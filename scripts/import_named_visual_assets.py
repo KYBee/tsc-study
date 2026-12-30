@@ -50,6 +50,61 @@ GENERATED_REPLACEMENT_ASSETS = (
     "part7-8-2_run_out_of_home_in_hurry.png",
 )
 
+TRIM_NOTE = "그림 밖 번호·여백·테두리 제거"
+EDITED_ASSETS = {
+    "part2-2_weather_rainy_8c_vs_sunny.png": "오늘·어제 표시 추가",
+    "part2-12_cafe_menu_balloons_umbrella_rain.png": "간판에 적힌 정답 문장 제거",
+    "part7-1-1_buy_new_pink_dress.png": TRIM_NOTE,
+    "part7-1-2_show_new_dress_to_friend.png": TRIM_NOTE,
+    "part7-1-3_spill_drink_on_dress.png": TRIM_NOTE,
+    "part7-1-4_wash_stained_dress.png": TRIM_NOTE,
+    "part7-2-1_pass_driving_test_get_license.png": TRIM_NOTE,
+    "part7-2-2_drive_car_after_getting_license.png": TRIM_NOTE,
+    "part7-3-2_watermelon_is_missing.png": TRIM_NOTE,
+    "part7-3-3_mother_scolds_boy.png": TRIM_NOTE,
+    "part7-3-4_dog_ate_the_watermelon.png": TRIM_NOTE,
+    "part7-4-1_mother_gives_money_for_apples.png": TRIM_NOTE,
+    "part7-4-2_buy_three_apples_at_market.png": (
+        "봉지 속 사과를 3개로 수정; " + TRIM_NOTE
+    ),
+    "part7-4-4_leave_apples_on_bench.png": TRIM_NOTE,
+    "part7-5-1_take_a_taxi.png": (
+        "승객을 뒷좌석으로 옮기고 기사 추가; " + TRIM_NOTE
+    ),
+    "part7-5-2_realize_phone_left_in_taxi.png": TRIM_NOTE,
+    "part7-5-3_call_taxi_driver_about_phone.png": TRIM_NOTE,
+    "part7-5-4_get_phone_back_and_say_thanks.png": TRIM_NOTE,
+    "part7-6-1_two_friends_walk_together.png": TRIM_NOTE,
+    "part7-6-2_suddenly_it_starts_raining.png": TRIM_NOTE,
+    "part7-6-3_one_friend_has_umbrella.png": TRIM_NOTE,
+    "part7-6-4_share_umbrella_and_go_home.png": TRIM_NOTE,
+    "part7-7-2_birthday_girl_enters_dark_room.png": TRIM_NOTE,
+    "part7-7-3_friends_shout_surprise.png": TRIM_NOTE,
+    "part7-8-1_oversleep_in_the_morning.png": TRIM_NOTE,
+    "part7-8-3_miss_the_bus.png": TRIM_NOTE,
+    "part7-8-4_arrive_late_at_school.png": (
+        "학교 시계를 8시 20분으로 수정; " + TRIM_NOTE
+    ),
+    "part7-9-1_find_wallet_on_street.png": TRIM_NOTE,
+    "part7-9-2_pick_up_wallet.png": TRIM_NOTE,
+    "part7-9-3_take_wallet_to_police_station.png": TRIM_NOTE,
+    "part7-9-4_owner_gets_wallet_back.png": TRIM_NOTE,
+    "part7-10-1_order_noodles_at_restaurant.png": TRIM_NOTE,
+    "part7-10-2_wrong_food_is_served.png": TRIM_NOTE,
+    "part7-10-3_tell_staff_order_is_wrong.png": TRIM_NOTE,
+    "part7-10-4_receive_correct_bowl_of_noodles.png": TRIM_NOTE,
+    "part7-11-1_family_prepares_for_trip.png": TRIM_NOTE,
+    "part7-11-2_family_arrives_at_airport.png": TRIM_NOTE,
+    "part7-11-3_discover_passport_left_at_home.png": TRIM_NOTE,
+    "part7-11-4_return_home_sadly.png": TRIM_NOTE,
+    "part7-12-1_find_injured_dog.png": (
+        "병원에 가기 전 장면의 붕대를 상처로 수정; " + TRIM_NOTE
+    ),
+    "part7-12-2_take_dog_to_vet.png": TRIM_NOTE,
+    "part7-12-3_make_lost_dog_poster_and_call_owner.png": TRIM_NOTE,
+    "part7-12-4_reunite_dog_with_owner.png": TRIM_NOTE,
+}
+
 
 class ImportError(RuntimeError):
     """Raised when the named asset archive violates its import contract."""
@@ -175,6 +230,7 @@ def read_archive(archive: Path) -> tuple[dict[str, bytes], list[dict[str, Any]]]
                     if filename in GENERATED_REPLACEMENT_ASSETS
                     else "named_bundle_asset"
                 ),
+                "edit_note": EDITED_ASSETS.get(filename, ""),
             }
         )
     expected = {
@@ -203,6 +259,8 @@ working 앱 자산이다. 현재 audited archive의 이미지 60장은 재인코
 - 파일명과 `image_name_list.csv`가 제공하는 명시적 세트·순서를 사용한다.
 - `generated_replacement_assets`와 각 asset의 `asset_provenance_kind`로
   생성 교체본과 기존 묶음 자산을 구분한다.
+- `edited_assets`와 각 asset의 `edit_note`는 프로젝트가 부분 수정한 그림과
+  수정 내용을 기록한다. 수정 전 그림은 Git 이력에서 확인한다.
 - 압축 원본은 추출 검증 후 저장소에서 제거했다. working 사본의 텍스트
   메타데이터만 UTF-8/LF로 결정적으로 정규화했으며 PNG 바이트는 변경하지
   않았다.
@@ -252,6 +310,7 @@ def build_files(archive: Path) -> dict[str, bytes]:
             },
             "counts": {"total": 60, "part2": 12, "part7": 48},
             "generated_replacement_assets": list(GENERATED_REPLACEMENT_ASSETS),
+            "edited_assets": list(EDITED_ASSETS),
             "assets": assets,
             "generated_files": generated_hashes,
             "validation": {
@@ -287,6 +346,8 @@ def validate_output(output_dir: Path) -> dict[str, int]:
         raise ImportError("asset manifest must contain exactly 60 assets")
     if manifest.get("generated_replacement_assets") != list(GENERATED_REPLACEMENT_ASSETS):
         raise ImportError("asset manifest replacement provenance is invalid")
+    if manifest.get("edited_assets") != list(EDITED_ASSETS):
+        raise ImportError("asset manifest edit provenance is invalid")
     if not isinstance(generated_files, dict):
         raise ImportError("asset manifest generated_files is invalid")
 
@@ -323,6 +384,8 @@ def validate_output(output_dir: Path) -> dict[str, int]:
         )
         if item.get("asset_provenance_kind") != expected_provenance:
             raise ImportError(f"asset provenance differs from contract: {filename}")
+        if item.get("edit_note") != EDITED_ASSETS.get(filename, ""):
+            raise ImportError(f"asset edit note differs from contract: {filename}")
         if item.get("file_size") != len(value):
             raise ImportError(f"asset size differs from manifest: {filename}")
         if item.get("sha256") != sha256_bytes(value):

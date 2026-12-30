@@ -9,6 +9,8 @@ working 앱 자산이다. 현재 audited archive의 이미지 60장은 재인코
 - 파일명과 `image_name_list.csv`가 제공하는 명시적 세트·순서를 사용한다.
 - `generated_replacement_assets`와 각 asset의 `asset_provenance_kind`로
   생성 교체본과 기존 묶음 자산을 구분한다.
+- `edited_assets`와 각 asset의 `edit_note`는 프로젝트가 부분 수정한 그림과
+  수정 내용을 기록한다. 수정 전 그림은 Git 이력에서 확인한다.
 - 압축 원본은 추출 검증 후 저장소에서 제거했다. working 사본의 텍스트
   메타데이터만 UTF-8/LF로 결정적으로 정규화했으며 PNG 바이트는 변경하지
   않았다.

@@ -5,13 +5,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-1-1_buy_new_pink_dress.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-1-1_buy_new_pink_dress.png",
     "media_type": "image/png",
-    "file_size": 361480,
-    "sha256": "2cf6ca5c8677431d4f5f6599e53f47df00cf7e0b3ebed04dcf8e628585ba71bb",
-    "width": 538,
-    "height": 444,
+    "file_size": 340021,
+    "sha256": "7d9c2e121b8851502cbf48a7809285da550c040a62d824e55829f7bd15022091",
+    "width": 528,
+    "height": 413,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 새 분홍 원피스를 산다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 새 분홍 원피스를 산다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V01-02",
@@ -19,13 +19,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-1-2_show_new_dress_to_friend.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-1-2_show_new_dress_to_friend.png",
     "media_type": "image/png",
-    "file_size": 338554,
-    "sha256": "1420bd636c4be6830a2d3d4c250f47c8fb76b26a58a33ed1f2865425848f542f",
-    "width": 538,
-    "height": 444,
+    "file_size": 318626,
+    "sha256": "94f8955614f74bbd0dada7ea386a06839982e47f5817031d04ff0f325145c4d1",
+    "width": 530,
+    "height": 413,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 친구에게 새 원피스를 보여준다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 친구에게 새 원피스를 보여준다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V01-03",
@@ -33,13 +33,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-1-3_spill_drink_on_dress.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-1-3_spill_drink_on_dress.png",
     "media_type": "image/png",
-    "file_size": 333430,
-    "sha256": "3cca6a3e5854a67749e81e07e40b923470755382ea03e84f5aa15e5205a7170e",
-    "width": 538,
-    "height": 444,
+    "file_size": 308186,
+    "sha256": "a6ca531eef72320a2b03924458b43e2c527cf43efdec3269de460c5ad5309aad",
+    "width": 527,
+    "height": 405,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 원피스에 음료를 쏟는다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 원피스에 음료를 쏟는다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V01-04",
@@ -47,13 +47,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-1-4_wash_stained_dress.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-1-4_wash_stained_dress.png",
     "media_type": "image/png",
-    "file_size": 351442,
-    "sha256": "9a50ae8520305e065c857365c572a734c8ab0eaf3182942a21d936b2751ed2d2",
-    "width": 538,
-    "height": 444,
+    "file_size": 327108,
+    "sha256": "c37b2b943dfdb1ed3d37bb4b2b3fe67f60d567e6a6af48557d8e6d9c574c50ac",
+    "width": 530,
+    "height": 405,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 더러워진 원피스를 세탁한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 더러워진 원피스를 세탁한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V02-01",
@@ -61,13 +61,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-2-1_pass_driving_test_get_license.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-2-1_pass_driving_test_get_license.png",
     "media_type": "image/png",
-    "file_size": 312725,
-    "sha256": "342f8648df8ec902288654017032ea1880c92b297fd88066bf9086fe682cdc78",
-    "width": 538,
-    "height": 444,
+    "file_size": 291394,
+    "sha256": "cb189a3f250e8b6a76644c4d973881519c71509caa470ee07631fc700d6ad043",
+    "width": 528,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 운전면허 시험에 합격한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 운전면허 시험에 합격한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V02-02",
@@ -75,13 +75,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-2-2_drive_car_after_getting_license.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-2-2_drive_car_after_getting_license.png",
     "media_type": "image/png",
-    "file_size": 348747,
-    "sha256": "43daed2082db07c6ca9927d005115445e2a2fd40897cc597f23d1852abffa868",
-    "width": 538,
-    "height": 444,
+    "file_size": 325606,
+    "sha256": "b289344ed8392f1077554367c72d61a78727fa52ed97d4626ef47494ec063354",
+    "width": 530,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 면허를 따고 자동차를 운전한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 면허를 따고 자동차를 운전한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V02-03",
@@ -131,13 +131,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-3-2_watermelon_is_missing.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-3-2_watermelon_is_missing.png",
     "media_type": "image/png",
-    "file_size": 363514,
-    "sha256": "56cdfaff01de01ed84a34c1fb3d91fa517c4f3ef57329b2b5a93017086185243",
-    "width": 538,
-    "height": 444,
+    "file_size": 334735,
+    "sha256": "101b04d470437f31595b5f32725b3a8d89afafc48a79f5b03e7bbd0673df21b8",
+    "width": 529,
+    "height": 396,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 집에 있던 수박이 사라진다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 집에 있던 수박이 사라진다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V03-03",
@@ -145,13 +145,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-3-3_mother_scolds_boy.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-3-3_mother_scolds_boy.png",
     "media_type": "image/png",
-    "file_size": 360104,
-    "sha256": "82f9b128d11de47fe1b3a82daa62aabc4005dd2b973f53cfcec5c6222502017a",
-    "width": 538,
-    "height": 444,
+    "file_size": 325228,
+    "sha256": "88a241b9e7083fe512bd91e3b64ed09f147dbab95929c948df9fb2773c6ff8f8",
+    "width": 526,
+    "height": 380,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 엄마가 아이를 의심하고 혼낸다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 엄마가 아이를 의심하고 혼낸다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V03-04",
@@ -159,13 +159,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-3-4_dog_ate_the_watermelon.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-3-4_dog_ate_the_watermelon.png",
     "media_type": "image/png",
-    "file_size": 370811,
-    "sha256": "1b88e8e61c8b77c0394c42b919f2d4b85603d7102ae838968a7ea7dd9d2bc9c4",
-    "width": 538,
-    "height": 444,
+    "file_size": 338105,
+    "sha256": "1ef480fa7d87838c3a274cd433f3f2cb9cc275bcc4a8dae1448b260ca4454a0d",
+    "width": 530,
+    "height": 380,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 사실 강아지가 수박을 먹었다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 사실 강아지가 수박을 먹었다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V04-01",
@@ -173,13 +173,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-4-1_mother_gives_money_for_apples.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-4-1_mother_gives_money_for_apples.png",
     "media_type": "image/png",
-    "file_size": 350389,
-    "sha256": "218f335d6969114bd73e9969bb909fb60a98a12b840aede2c1d455003a47bcdb",
-    "width": 538,
-    "height": 444,
+    "file_size": 325301,
+    "sha256": "63304aea869954cecc59d707322e24a56408246b4ca1bfb04b0c61300977cd49",
+    "width": 528,
+    "height": 405,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 사과를 사오라고 돈을 준다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 사과를 사오라고 돈을 준다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V04-02",
@@ -187,13 +187,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-4-2_buy_three_apples_at_market.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-4-2_buy_three_apples_at_market.png",
     "media_type": "image/png",
-    "file_size": 373857,
-    "sha256": "4b5c8a17ab795c52c166c08e4b178f304d253b07b455f9a3fae0564c9c02ec5d",
-    "width": 538,
-    "height": 444,
+    "file_size": 349551,
+    "sha256": "9799204746924afdb2e7c7aaf80ae5762cb47eb3c37d6a530a8a0b5f5e4e963b",
+    "width": 530,
+    "height": 405,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 시장/가게에서 사과를 산다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 시장/가게에서 사과를 산다; asset provenance: named_bundle_asset; 부분 수정: 봉지 속 사과를 3개로 수정; 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V04-03",
@@ -215,13 +215,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-4-4_leave_apples_on_bench.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-4-4_leave_apples_on_bench.png",
     "media_type": "image/png",
-    "file_size": 395573,
-    "sha256": "7a189030472c84458e1fb387b8b17165d66a2636ca1caae6fb9aa92bc1cecfdb",
-    "width": 538,
-    "height": 444,
+    "file_size": 365447,
+    "sha256": "95998cb1ab37660d17d7f2793450b500f776a1ea87749519dbcb7d978cfe4e94",
+    "width": 530,
+    "height": 396,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 벤치에 사과를 두고 떠난다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 벤치에 사과를 두고 떠난다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V05-01",
@@ -229,13 +229,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-5-1_take_a_taxi.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-5-1_take_a_taxi.png",
     "media_type": "image/png",
-    "file_size": 357263,
-    "sha256": "cb6d150d9ad5ee2b53c175d5c74c344d9ee38721c01f63b11d391cf689907b7e",
-    "width": 538,
-    "height": 444,
+    "file_size": 330748,
+    "sha256": "fbb4799a551b8126854d5a4a89f0ea46881358208302b69a03be87e5068931de",
+    "width": 528,
+    "height": 395,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 택시를 탄다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 택시를 탄다; asset provenance: named_bundle_asset; 부분 수정: 승객을 뒷좌석으로 옮기고 기사 추가; 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V05-02",
@@ -243,13 +243,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-5-2_realize_phone_left_in_taxi.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-5-2_realize_phone_left_in_taxi.png",
     "media_type": "image/png",
-    "file_size": 381789,
-    "sha256": "39097d22a04177bdbd1d4060ab73d73634d61fa7285854ea755bf361b69a2f7e",
-    "width": 538,
-    "height": 444,
+    "file_size": 351591,
+    "sha256": "c9b9bab20f5ab0e73e63b87e3d1c1b3c40a033c762c7963cd1fe0235139877f7",
+    "width": 530,
+    "height": 395,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 택시에 휴대전화를 두고 내린 걸 알게 된다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 택시에 휴대전화를 두고 내린 걸 알게 된다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V05-03",
@@ -257,13 +257,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-5-3_call_taxi_driver_about_phone.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-5-3_call_taxi_driver_about_phone.png",
     "media_type": "image/png",
-    "file_size": 372757,
-    "sha256": "90633402eef2043db24e796b82ac902f25cf3aec556738619333419f8f27caab",
-    "width": 538,
-    "height": 444,
+    "file_size": 359688,
+    "sha256": "731c8fd3ccdf892ee0cf6593245fd1826902bd72c2827e1cb220c29cf8da1d7d",
+    "width": 528,
+    "height": 435,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 택시기사에게 휴대전화 분실 연락을 한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 택시기사에게 휴대전화 분실 연락을 한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V05-04",
@@ -271,13 +271,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-5-4_get_phone_back_and_say_thanks.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-5-4_get_phone_back_and_say_thanks.png",
     "media_type": "image/png",
-    "file_size": 368450,
-    "sha256": "e3e14f8594126e53937c693a253d02169a2a4ec28609e3ed7ab74ef82214ced4",
-    "width": 538,
-    "height": 444,
+    "file_size": 356649,
+    "sha256": "da37e4c830dd162f63b24e5659d18b06d010e636ef7bda32b954b689a24e492e",
+    "width": 529,
+    "height": 436,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 휴대전화를 돌려받고 감사한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 휴대전화를 돌려받고 감사한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V06-01",
@@ -285,13 +285,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-6-1_two_friends_walk_together.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-6-1_two_friends_walk_together.png",
     "media_type": "image/png",
-    "file_size": 379430,
-    "sha256": "860a43ffe539f948bc810fb908d3f32530620872100dfb5ba540b1c4ea6ebfb7",
-    "width": 538,
-    "height": 444,
+    "file_size": 348750,
+    "sha256": "f853a5f01808796402c278d1f4fad476e5c3f5cd431d5234c2ebc2ce05dfd131",
+    "width": 528,
+    "height": 392,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 두 친구가 함께 걷는다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 두 친구가 함께 걷는다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V06-02",
@@ -299,13 +299,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-6-2_suddenly_it_starts_raining.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-6-2_suddenly_it_starts_raining.png",
     "media_type": "image/png",
-    "file_size": 382192,
-    "sha256": "05c380b30de3ffe736406fed94086cb2a9692b9ca2209222436fe5e18b890bb4",
-    "width": 538,
-    "height": 444,
+    "file_size": 350507,
+    "sha256": "1f95e076ce15bfd837b0109acde2139f5adefb290fe06a91f8d44fde1f0f91d8",
+    "width": 529,
+    "height": 391,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 갑자기 비가 온다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 갑자기 비가 온다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V06-03",
@@ -313,13 +313,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-6-3_one_friend_has_umbrella.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-6-3_one_friend_has_umbrella.png",
     "media_type": "image/png",
-    "file_size": 387578,
-    "sha256": "63d37f2376bb55b49b192b909afe12e65d81b8d60282259b1051f91efbb7b75a",
-    "width": 538,
-    "height": 444,
+    "file_size": 354974,
+    "sha256": "fd0a7a4594bb9c5f60721aeae2a23603699020834c1bf008e2b54f01f728310a",
+    "width": 528,
+    "height": 387,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 한 친구만 우산을 가지고 있다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 한 친구만 우산을 가지고 있다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V06-04",
@@ -327,13 +327,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-6-4_share_umbrella_and_go_home.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-6-4_share_umbrella_and_go_home.png",
     "media_type": "image/png",
-    "file_size": 375703,
-    "sha256": "8fcfb0dde2fa86a4ac09d87b8925366303773dea9415463395207a68695b091f",
-    "width": 538,
-    "height": 444,
+    "file_size": 344018,
+    "sha256": "0e0b730e6dd7140074f608469abbea60e6adc6749bacccdbbe24f7d2a9131911",
+    "width": 529,
+    "height": 387,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 우산을 함께 쓰고 돌아간다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 우산을 함께 쓰고 돌아간다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V07-01",
@@ -355,13 +355,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-7-2_birthday_girl_enters_dark_room.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-7-2_birthday_girl_enters_dark_room.png",
     "media_type": "image/png",
-    "file_size": 272696,
-    "sha256": "17f188891d415dc796d58b277792ccb371ad9d62272c05936ca44c0614952f6f",
-    "width": 538,
-    "height": 444,
+    "file_size": 250466,
+    "sha256": "b7c8219ec5896c9ed51f866f0599a7b564743b244752ceaf7af9804c3944cc00",
+    "width": 526,
+    "height": 403,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 주인공이 어두운 방에 들어온다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 주인공이 어두운 방에 들어온다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V07-03",
@@ -369,13 +369,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-7-3_friends_shout_surprise.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-7-3_friends_shout_surprise.png",
     "media_type": "image/png",
-    "file_size": 365655,
-    "sha256": "cd74f2b86be9c8eb980116b507c606e8cf0a892f640f49d167556d3dd1eb95c3",
-    "width": 538,
-    "height": 444,
+    "file_size": 335494,
+    "sha256": "c159ffcf92eca9c2e32670e5fb8c07ffb14c8e1f7d137775d15c21006ed177ed",
+    "width": 527,
+    "height": 398,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 친구들이 서프라이즈를 외친다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 친구들이 서프라이즈를 외친다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V07-04",
@@ -397,13 +397,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-8-1_oversleep_in_the_morning.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-8-1_oversleep_in_the_morning.png",
     "media_type": "image/png",
-    "file_size": 358777,
-    "sha256": "8dc6b66dbf2757d918225bc9a406a9c79107fd0ff8e3fe8e31e79ca7e7a541f2",
-    "width": 538,
-    "height": 444,
+    "file_size": 325899,
+    "sha256": "72f3d5951798b7c833ec5dde6f3913ce491aa1589f9d5b97d62fa0350674b121",
+    "width": 527,
+    "height": 391,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 아침에 늦잠을 잔다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 아침에 늦잠을 잔다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V08-02",
@@ -425,13 +425,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-8-3_miss_the_bus.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-8-3_miss_the_bus.png",
     "media_type": "image/png",
-    "file_size": 372180,
-    "sha256": "6b311ccfe25ee9e72f3a574e2332e82afb3b05f04c7336b378806a3d26e22fd0",
-    "width": 538,
-    "height": 444,
+    "file_size": 345608,
+    "sha256": "4089cd9a912eb2bbcd34c7ee21aa8e521dd64c7b3544b3624541bd966349a645",
+    "width": 527,
+    "height": 406,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 버스를 놓친다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 버스를 놓친다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V08-04",
@@ -439,13 +439,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-8-4_arrive_late_at_school.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-8-4_arrive_late_at_school.png",
     "media_type": "image/png",
-    "file_size": 363532,
-    "sha256": "dfeed782482733fb251d90a1b9b6d2556b89bcef50da1b84dff7d47668dd1b08",
-    "width": 538,
-    "height": 444,
+    "file_size": 339277,
+    "sha256": "79ff822fa33e669f1e6b735da331a268b63a2aa3fc4790cb4a90deb51d56ddc4",
+    "width": 529,
+    "height": 406,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 학교에 지각한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 학교에 지각한다; asset provenance: named_bundle_asset; 부분 수정: 학교 시계를 8시 20분으로 수정; 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V09-01",
@@ -453,13 +453,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-9-1_find_wallet_on_street.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-9-1_find_wallet_on_street.png",
     "media_type": "image/png",
-    "file_size": 377507,
-    "sha256": "3247f3af32e856c1636aae09483e018be7d287fa1bdcfa0a83ed7cd1aa94cef3",
-    "width": 538,
-    "height": 444,
+    "file_size": 336140,
+    "sha256": "e659b30f85f349675490c7f8bd668a249132615b1d855b007c86c2d795b1a474",
+    "width": 527,
+    "height": 376,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 길에서 지갑을 발견한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 길에서 지갑을 발견한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V09-02",
@@ -467,13 +467,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-9-2_pick_up_wallet.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-9-2_pick_up_wallet.png",
     "media_type": "image/png",
-    "file_size": 383848,
-    "sha256": "3f007d577ec0b058daeb8f0bf1cee6d0e48c84f6665ddd3c94a226ef9f0b6b53",
-    "width": 538,
-    "height": 444,
+    "file_size": 343106,
+    "sha256": "62c9607509552200fe053943e6ac7591ac18305e017b7690e80079d13f954a97",
+    "width": 529,
+    "height": 376,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 지갑을 줍는다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 지갑을 줍는다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V09-03",
@@ -481,13 +481,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-9-3_take_wallet_to_police_station.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-9-3_take_wallet_to_police_station.png",
     "media_type": "image/png",
-    "file_size": 337005,
-    "sha256": "084b62339c0b10a07f2ba457b85609b85f081125de872b9eb35681f3fdb5904d",
-    "width": 538,
-    "height": 444,
+    "file_size": 306098,
+    "sha256": "db9b9c4cae730117d314cd6ddfbc1c8d4c2193e57bcca607582895d4cfc5667f",
+    "width": 527,
+    "height": 386,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 지갑을 경찰서에 맡긴다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 지갑을 경찰서에 맡긴다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V09-04",
@@ -495,13 +495,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-9-4_owner_gets_wallet_back.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-9-4_owner_gets_wallet_back.png",
     "media_type": "image/png",
-    "file_size": 325718,
-    "sha256": "d72a10d7318f2042a43f2f042d064583e3a3fb4c0b4c7c5006e7c0264e85a7da",
-    "width": 538,
-    "height": 444,
+    "file_size": 294704,
+    "sha256": "605221c0ce080119a1791d3b1f2ec25eca31291f2c406633effe00b469149e7a",
+    "width": 529,
+    "height": 386,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 주인이 지갑을 되찾고 감사한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 주인이 지갑을 되찾고 감사한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V10-01",
@@ -509,13 +509,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-10-1_order_noodles_at_restaurant.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-10-1_order_noodles_at_restaurant.png",
     "media_type": "image/png",
-    "file_size": 368417,
-    "sha256": "2fb2b1dd1c77480ea7227958b6702aa948f520f51730c3aac9a8e6de10c6d668",
-    "width": 538,
-    "height": 444,
+    "file_size": 344625,
+    "sha256": "f9454bc6cf9bd2fa51f5b03a92d847d6ffc47895da322149e7addb56a0f23561",
+    "width": 527,
+    "height": 407,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 식당에서 국수를 주문한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 식당에서 국수를 주문한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V10-02",
@@ -523,13 +523,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-10-2_wrong_food_is_served.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-10-2_wrong_food_is_served.png",
     "media_type": "image/png",
-    "file_size": 364249,
-    "sha256": "8ed6a1b885bb463a29beaacb63edea64e63648b68bef6f35e9eed7808ac6e849",
-    "width": 538,
-    "height": 444,
+    "file_size": 340349,
+    "sha256": "aefa8eb4926e63a867a6321150cde9209ef0d1fc1d1bb57e5fc5ab8bf2db8578",
+    "width": 528,
+    "height": 407,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 주문과 다른 음식이 나온다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 주문과 다른 음식이 나온다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V10-03",
@@ -537,13 +537,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-10-3_tell_staff_order_is_wrong.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-10-3_tell_staff_order_is_wrong.png",
     "media_type": "image/png",
-    "file_size": 370548,
-    "sha256": "76253f80c3b103c90f736e0e12ff3b093fab03b360c9fa810783dc1f6c0562ef",
-    "width": 538,
-    "height": 444,
+    "file_size": 346488,
+    "sha256": "5597a85344b0272d40760b84a1b0c1553021bff0576abbe91d37c61ab8d8f1fd",
+    "width": 527,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 직원에게 잘못 나왔다고 말한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 직원에게 잘못 나왔다고 말한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V10-04",
@@ -551,13 +551,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-10-4_receive_correct_bowl_of_noodles.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-10-4_receive_correct_bowl_of_noodles.png",
     "media_type": "image/png",
-    "file_size": 378338,
-    "sha256": "44efa922790a9afc1e96f40616437ca94747fa60fae4f3dd5fe1033fffbc702c",
-    "width": 538,
-    "height": 444,
+    "file_size": 353213,
+    "sha256": "72d915d60457b2ef3d4aae8a5868e0fd2806c3eacc0f90c2b8e535dee1e9f8b8",
+    "width": 528,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 제대로 된 국수를 다시 받는다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 제대로 된 국수를 다시 받는다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V11-01",
@@ -565,13 +565,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-11-1_family_prepares_for_trip.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-11-1_family_prepares_for_trip.png",
     "media_type": "image/png",
-    "file_size": 397844,
-    "sha256": "32e30445ddd413f830569c42e40571528941e819e064779b27629e0331304a08",
-    "width": 538,
-    "height": 444,
+    "file_size": 374327,
+    "sha256": "f6c2f1952634d28d8867370d70743fff777f69b12656a961e003dd78349a07cf",
+    "width": 527,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 가족이 여행 준비를 한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 가족이 여행 준비를 한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V11-02",
@@ -579,13 +579,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-11-2_family_arrives_at_airport.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-11-2_family_arrives_at_airport.png",
     "media_type": "image/png",
-    "file_size": 382054,
-    "sha256": "81e933168379a49820ece23eea14bf7ed2b261918ad13bc74bcab539466d7f6d",
-    "width": 538,
-    "height": 444,
+    "file_size": 357519,
+    "sha256": "b771cffe05e47c2dc8f5d06ff382e1ab41b0d6801c3c1b88e6504441c620146a",
+    "width": 529,
+    "height": 408,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 가족이 공항에 도착한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 가족이 공항에 도착한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V11-03",
@@ -593,13 +593,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-11-3_discover_passport_left_at_home.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-11-3_discover_passport_left_at_home.png",
     "media_type": "image/png",
-    "file_size": 373896,
-    "sha256": "81ac55d14d5df704237b68d1606dd88b49cead7fa8c8c39203aee09bfbf26514",
-    "width": 538,
-    "height": 444,
+    "file_size": 354986,
+    "sha256": "34f7d887c42aa3abcc1f2ccfb5ac15d89b471ce369641be4e70e456979815416",
+    "width": 525,
+    "height": 411,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 여권을 집에 두고 온 것을 발견한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 여권을 집에 두고 온 것을 발견한다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V11-04",
@@ -607,13 +607,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-11-4_return_home_sadly.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-11-4_return_home_sadly.png",
     "media_type": "image/png",
-    "file_size": 394235,
-    "sha256": "ecd3c333c201a022713f77ba1a193df642d6892c17673a38e962613ca3e70c19",
-    "width": 538,
-    "height": 444,
+    "file_size": 373268,
+    "sha256": "6f675049c629104c0364b3a9101da70fa68e8e2069f516c54d8199442fb48e40",
+    "width": 524,
+    "height": 411,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 결국 다시 집으로 돌아간다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 결국 다시 집으로 돌아간다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V12-01",
@@ -621,13 +621,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-12-1_find_injured_dog.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-12-1_find_injured_dog.png",
     "media_type": "image/png",
-    "file_size": 402659,
-    "sha256": "d7ac22cbea0604728695934b22d951780b970d7fe574068ecc2995382f19c7b6",
-    "width": 538,
-    "height": 444,
+    "file_size": 369162,
+    "sha256": "058332c493ee76f41de8bdcc9f8e1cd9d1f4bd4b8a93f68f693ee4ebfb56db1c",
+    "width": 525,
+    "height": 382,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 길에서 다친 강아지를 발견한다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 길에서 다친 강아지를 발견한다; asset provenance: named_bundle_asset; 부분 수정: 병원에 가기 전 장면의 붕대를 상처로 수정; 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V12-02",
@@ -635,13 +635,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-12-2_take_dog_to_vet.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-12-2_take_dog_to_vet.png",
     "media_type": "image/png",
-    "file_size": 357105,
-    "sha256": "5ebc8e2bc45e2eacf0412e5700d06091326517c99eabfc40ed1c8696198f8177",
-    "width": 538,
-    "height": 444,
+    "file_size": 329605,
+    "sha256": "2aeb0c958a3a2717e4954044d1407458bbcd4c49735644293b002213a7b855a6",
+    "width": 524,
+    "height": 382,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 강아지를 동물병원에 데려간다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 강아지를 동물병원에 데려간다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V12-03",
@@ -649,13 +649,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-12-3_make_lost_dog_poster_and_call_owner.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-12-3_make_lost_dog_poster_and_call_owner.png",
     "media_type": "image/png",
-    "file_size": 353975,
-    "sha256": "7ff8eef148ae30549c610bc1fba0357b417f7d5e837cf808ae1530f6aa384c8f",
-    "width": 538,
-    "height": 444,
+    "file_size": 323345,
+    "sha256": "b0e1f77a998dddbe07cff6652bd6d89d87e9b4ee90bbc1adacd9773fdfada1b5",
+    "width": 525,
+    "height": 371,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 전단지와 전화로 주인을 찾는다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 전단지와 전화로 주인을 찾는다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P7-V12-04",
@@ -663,12 +663,12 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part7-12-4_reunite_dog_with_owner.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part7-12-4_reunite_dog_with_owner.png",
     "media_type": "image/png",
-    "file_size": 380478,
-    "sha256": "035a2042161d9b032ead8f91e4f90e0a47d0f0905c2d176529038b9a7cfecccf",
-    "width": 538,
-    "height": 444,
+    "file_size": 348015,
+    "sha256": "f54af02f9e9eb18ff0fb01b0f31491abaa9be8ee8d3e017c8f092270d3a2c2d2",
+    "width": 524,
+    "height": 371,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 강아지가 주인과 다시 만난다; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 강아지가 주인과 다시 만난다; asset provenance: named_bundle_asset; 부분 수정: 그림 밖 번호·여백·테두리 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   }
 ]

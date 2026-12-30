@@ -91,7 +91,8 @@ def visual_entities(part: int) -> tuple[list[dict[str, Any]], list[dict[str, Any
                 "notes": (
                     f"동봉 CSV 설명: {item['korean_description']}; "
                     f"asset provenance: {item['asset_provenance_kind']}; "
-                    "파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; "
+                    + (f"부분 수정: {item['edit_note']}; " if item["edit_note"] else "")
+                    + "파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; "
                     "원출처·공개 권리 미검수"
                 ),
             }

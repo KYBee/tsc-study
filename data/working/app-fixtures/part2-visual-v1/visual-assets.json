@@ -19,13 +19,13 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part2-2_weather_rainy_8c_vs_sunny.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part2-2_weather_rainy_8c_vs_sunny.png",
     "media_type": "image/png",
-    "file_size": 2352773,
-    "sha256": "721ccf6f5f14cb4c8e63beda951e3eb9d6650014d8616011de0c8df7364e6425",
+    "file_size": 2266199,
+    "sha256": "0e4b17f277320ec1628c1d1ec3bb94a01386acb8b2df345130e818ebf236fa3e",
     "width": 1448,
     "height": 1086,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 비 오는 8도 날씨와 맑은 날씨 비교; asset provenance: generated_replacement; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 비 오는 8도 날씨와 맑은 날씨 비교; asset provenance: generated_replacement; 부분 수정: 오늘·어제 표시 추가; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   },
   {
     "visual_asset_id": "va-P2-V03-01",
@@ -159,12 +159,12 @@
     "source_locator": "data/working/app-assets/tsc-individual-images-v1/part2-12_cafe_menu_balloons_umbrella_rain.png",
     "repository_path": "data/working/app-assets/tsc-individual-images-v1/part2-12_cafe_menu_balloons_umbrella_rain.png",
     "media_type": "image/png",
-    "file_size": 2344464,
-    "sha256": "9491193340c944e5344fd57ced0da5f57d56cd03cdb77953becc9c531b17c3c6",
+    "file_size": 2267829,
+    "sha256": "abb2773f94c835b2ceebaf44b5d2c59e6d272a0a7e1caf7d68e8d40345ccf68d",
     "width": 1448,
     "height": 1086,
     "rights_status": "review_needed",
     "asset_status": "raw",
-    "notes": "동봉 CSV 설명: 커피 4위안과 케이크 8위안, 사과 두 개, 젖은 우산; asset provenance: named_bundle_asset; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
+    "notes": "동봉 CSV 설명: 커피 4위안과 케이크 8위안, 사과 두 개, 젖은 우산; asset provenance: named_bundle_asset; 부분 수정: 간판에 적힌 정답 문장 제거; 파일명에 명시된 세트·장면 순서 사용; audited archive PNG 바이트 보존; 원출처·공개 권리 미검수"
   }
 ]

@@ -114,6 +114,10 @@ class NamedVisualAssetImportTests(unittest.TestCase):
                 "part7-8-2_run_out_of_home_in_hurry.png",
             ],
         )
+        edited = {item["filename"]: item["edit_note"] for item in assets if item["edit_note"]}
+        self.assertEqual(set(manifest["edited_assets"]), set(edited))
+        self.assertEqual(len(edited), 43)
+        self.assertIn("3개", edited["part7-4-2_buy_three_apples_at_market.png"])
         replacement_names = set(manifest["generated_replacement_assets"])
         for item in assets:
             expected_origin = (
