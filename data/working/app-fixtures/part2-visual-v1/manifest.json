@@ -13,17 +13,17 @@
     },
     "named_visual_asset_manifest": {
       "path": "data/working/app-assets/tsc-individual-images-v1/manifest.json",
-      "sha256": "4958ead1d73bc0f8ea68dfbc12456be404156d5156e6d369ae4cacf0e5e5a477"
+      "sha256": "394733f35158abf911fb52b8efd42d406dd1663196e754d348740aa9a0cbee37"
     }
   },
   "script_sha256": "0ab2f3e31f039884b571bc5f97316f6cb317bdf0dbe22be967dc5de85788e927",
   "generated_files": {
     "visual-sets.json": "ce4fe8aea03f005a4a4e70d661bdd79fdc262a407c7aafa1005dccc35048594b",
-    "visual-assets.json": "3240a020986bcdb9c9b28ddfbdce3348e55efec86e50891d254d8a104d055ccf",
+    "visual-assets.json": "09b75f8a47db8d04d151f5b10cbd85054ba04c88b928c9b6c3602a539cd23e42",
     "visual-set-assets.json": "d23a531dc2278bc5eddf22b8719e6dd0a1bce1a71e7199d7cbf4ca2c8e1c644e",
     "visual-questions.json": "0034b6143948c466b84340556379a99701a29d43ea31f7e5317579768c6ea908",
     "model-answers.json": "99c6c59cb4a5eb897865282de79535c38d09bbba6ed11b691cca27f7d85b9c9d",
-    "sources.json": "c8defa17da4ebdda14a5cb943766cf00dfe080b9f53346561a54ebaaea5ba8af",
+    "sources.json": "02228139474548fcd391fc71870facbbf48e0b78e6b124784f15d1f77a6449b6",
     "source-references.json": "d202e3557cc2147607d76f239011adc948c33fceed8cf75fe8f5cef4a020a0d5",
     "part-guides.json": "4d4a1b658c0bc19ca083dec5d6e0626f0fb2d34dd42d92db9bcc7e04436a2dda",
     "learning-expressions.json": "2926540515b82a905cd7d8b177d5bb16d2610047ff2a38a6b59c7ea92cfb6906",

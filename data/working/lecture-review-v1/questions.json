@@ -1,0 +1,296 @@
+[
+  {
+    "question_id": "P3-101",
+    "part": 3,
+    "question_type": "강의 기출",
+    "question_zh": "我吃什么都可以，你点菜吧。",
+    "question_pinyin": "wǒ chī shén me dōu kě yǐ ， nǐ diǎn cài ba 。",
+    "question_ko": "저는 아무거나 괜찮으니 당신이 주문하세요.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "식당"
+    ]
+  },
+  {
+    "question_id": "P3-102",
+    "part": 3,
+    "question_type": "강의 기출",
+    "question_zh": "这两双鞋中，哪个更好看？",
+    "question_pinyin": "zhè liǎng shuāng xié zhōng ， nǎ ge gèng hǎo kàn ？",
+    "question_ko": "이 두 켤레 신발 중에서 어느 것이 더 예쁩니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "쇼핑"
+    ]
+  },
+  {
+    "question_id": "P3-103",
+    "part": 3,
+    "question_type": "강의 기출",
+    "question_zh": "你喜欢看什么电视节目？",
+    "question_pinyin": "nǐ xǐ huan kàn shén me diàn shì jié mù ？",
+    "question_ko": "어떤 TV 프로그램을 즐겨 봅니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "취향"
+    ]
+  },
+  {
+    "question_id": "P3-104",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "我最近工作压力很大。",
+    "question_pinyin": "wǒ zuì jìn gōng zuò yā lì hěn dà 。",
+    "question_ko": "저 요즘 업무 스트레스가 심해요.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "직장 대화"
+    ]
+  },
+  {
+    "question_id": "P3-105",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "谢谢你来参加我的婚礼。",
+    "question_pinyin": "xiè xie nǐ lái cān jiā wǒ de hūn lǐ 。",
+    "question_ko": "제 결혼식에 와 주셔서 감사합니다.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "축하"
+    ]
+  },
+  {
+    "question_id": "P3-106",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "你应该好好收拾一下你的房间。",
+    "question_pinyin": "nǐ yīng gāi hǎo hǎo shōu shi yí xià nǐ de fáng jiān 。",
+    "question_ko": "너는 네 방을 좀 제대로 정리해야겠다.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "집안일"
+    ]
+  },
+  {
+    "question_id": "P3-107",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "我们需要的办公用品，你都买好了吗？",
+    "question_pinyin": "wǒ men xū yào de bàn gōng yòng pǐn ， nǐ dōu mǎi hǎo le ma ？",
+    "question_ko": "우리가 필요한 사무용품을 다 사 두었습니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "업무"
+    ]
+  },
+  {
+    "question_id": "P3-108",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "你能带我参观一下你们公司吗？",
+    "question_pinyin": "nǐ néng dài wǒ cān guān yí xià nǐ men gōng sī ma ？",
+    "question_ko": "당신 회사를 좀 구경시켜 줄 수 있습니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "회사"
+    ]
+  },
+  {
+    "question_id": "P3-109",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "我有事情和你商量。",
+    "question_pinyin": "wǒ yǒu shì qing hé nǐ shāng liang 。",
+    "question_ko": "당신과 상의할 일이 있습니다.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "용건"
+    ]
+  },
+  {
+    "question_id": "P3-110",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "下个月我要去国外出差。",
+    "question_pinyin": "xià gè yuè wǒ yào qù guó wài chū chāi 。",
+    "question_ko": "다음 달에 저는 해외로 출장을 갑니다.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "소식"
+    ]
+  },
+  {
+    "question_id": "P3-111",
+    "part": 3,
+    "question_type": "강의 교재",
+    "question_zh": "谢谢你的盛情款待。",
+    "question_pinyin": "xiè xie nǐ de shèng qíng kuǎn dài 。",
+    "question_ko": "정성스러운 대접에 감사드립니다.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "감사"
+    ]
+  },
+  {
+    "question_id": "P4-101",
+    "part": 4,
+    "question_type": "강의 기출",
+    "question_zh": "你平时使用外语的机会多吗？",
+    "question_pinyin": "nǐ píng shí shǐ yòng wài yǔ de jī huì duō ma ？",
+    "question_ko": "평소에 외국어를 쓸 기회가 많습니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "언어"
+    ]
+  },
+  {
+    "question_id": "P4-102",
+    "part": 4,
+    "question_type": "강의 기출",
+    "question_zh": "你每个月怎么管理工资？",
+    "question_pinyin": "nǐ měi gè yuè zěn me guǎn lǐ gōng zī ？",
+    "question_ko": "매달 월급을 어떻게 관리합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "소비"
+    ]
+  },
+  {
+    "question_id": "P4-103",
+    "part": 4,
+    "question_type": "강의 교재",
+    "question_zh": "你们部门有新同事来，你希望他是一个什么样的人？",
+    "question_pinyin": "nǐ men bù mén yǒu xīn tóng shì lái ， nǐ xī wàng tā shì yí gè shén me yàng de rén ？",
+    "question_ko": "당신 부서에 새 동료가 온다면, 어떤 사람이기를 바랍니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "직장"
+    ]
+  },
+  {
+    "question_id": "P4-104",
+    "part": 4,
+    "question_type": "강의 교재",
+    "question_zh": "你怎么处理不穿的衣服？",
+    "question_pinyin": "nǐ zěn me chǔ lǐ bù chuān de yī fu ？",
+    "question_ko": "안 입는 옷은 어떻게 처리합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "생활습관"
+    ]
+  },
+  {
+    "question_id": "P4-105",
+    "part": 4,
+    "question_type": "강의 교재",
+    "question_zh": "你们公司同事之间的竞争激烈吗？",
+    "question_pinyin": "nǐ men gōng sī tóng shì zhī jiān de jìng zhēng jī liè ma ？",
+    "question_ko": "당신 회사는 동료 간의 경쟁이 치열합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "회사"
+    ]
+  },
+  {
+    "question_id": "P5-101",
+    "part": 5,
+    "question_type": "강의 기출",
+    "question_zh": "兄弟姐妹多的好处和坏处是什么？",
+    "question_pinyin": "xiōng dì jiě mèi duō de hǎo chù hé huài chù shì shén me ？",
+    "question_ko": "형제자매가 많은 것의 장점과 단점은 무엇입니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "가족"
+    ]
+  },
+  {
+    "question_id": "P5-102",
+    "part": 5,
+    "question_type": "강의 기출",
+    "question_zh": "买东西的时候，价格和款式哪个更重要？",
+    "question_pinyin": "mǎi dōng xi de shí hou ， jià gé hé kuǎn shì nǎ ge gèng zhòng yào ？",
+    "question_ko": "물건을 살 때 가격과 디자인 중 어느 것이 더 중요합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "소비"
+    ]
+  },
+  {
+    "question_id": "P5-103",
+    "part": 5,
+    "question_type": "강의 기출",
+    "question_zh": "很多大学生都想去大企业工作，你觉得原因是什么？",
+    "question_pinyin": "hěn duō dà xué shēng dōu xiǎng qù dà qǐ yè gōng zuò ， nǐ jué de yuán yīn shì shén me ？",
+    "question_ko": "많은 대학생이 대기업에서 일하고 싶어 합니다. 그 이유가 무엇이라고 생각합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "고용"
+    ]
+  },
+  {
+    "question_id": "P5-104",
+    "part": 5,
+    "question_type": "강의 기출",
+    "question_zh": "现在很多人都通过上网查找资料，但是这些资料的信赖度都不高，请谈谈你的想法。",
+    "question_pinyin": "xiàn zài hěn duō rén dōu tōng guò shàng wǎng chá zhǎo zī liào ， dàn shì zhè xiē zī liào de xìn lài dù dōu bù gāo ， qǐng tán tán nǐ de xiǎng fǎ 。",
+    "question_ko": "요즘 많은 사람이 인터넷으로 자료를 찾지만 그 자료의 신뢰도는 높지 않습니다. 당신의 생각을 말해 보세요.",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "인터넷"
+    ]
+  },
+  {
+    "question_id": "P5-105",
+    "part": 5,
+    "question_type": "강의 기출",
+    "question_zh": "最近犯罪的人越来越多，很多青少年被欺骗，对此有什么看法？",
+    "question_pinyin": "zuì jìn fàn zuì de rén yuè lái yuè duō ， hěn duō qīng shào nián bèi qī piàn ， duì cǐ yǒu shén me kàn fǎ ？",
+    "question_ko": "요즘 범죄를 저지르는 사람이 점점 많아지고 많은 청소년이 속임을 당하고 있습니다. 이에 대해 어떻게 생각합니까?",
+    "question_status": "raw",
+    "normalization_notes": "",
+    "tags": [
+      "강의 보강",
+      "사회 문제"
+    ]
+  }
+]

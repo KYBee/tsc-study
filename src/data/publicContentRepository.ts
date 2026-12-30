@@ -27,6 +27,7 @@ import {
   loadPart7VisualFixture,
   loadTextPartsFixture,
 } from './fixtureLoader'
+import { loadLectureReview } from './lectureReview'
 
 const PART_CATALOG: ReadonlyArray<Omit<PartCatalogItem, 'available_question_count'>> = [
   { part: 1, name: '자기소개', availability: 'available' },
@@ -332,6 +333,19 @@ class FixturePublicContentRepository implements PublicContentRepository {
   }
 }
 
+// The app's default content is the checked workbook fixture plus the separately
+// stored lecture questions. Explicitly passed fixtures are never extended.
+function loadDefaultTextContent(): TextPartsFixture {
+  const fixture = loadTextPartsFixture()
+  const lecture = loadLectureReview()
+  return {
+    ...fixture,
+    questions: [...fixture.questions, ...lecture.questions],
+    sources: [...fixture.sources, ...lecture.sources],
+    sourceReferences: [...fixture.sourceReferences, ...lecture.sourceReferences],
+  }
+}
+
 export function createPublicContentRepository(
   fixture?:
     | Part4Fixture
@@ -341,7 +355,7 @@ export function createPublicContentRepository(
   storyFixture?: Part7VisualFixture,
 ): PublicContentRepository {
   return new FixturePublicContentRepository(
-    fixture ?? loadTextPartsFixture(),
+    fixture ?? loadDefaultTextContent(),
     visualFixture ?? (fixture === undefined ? loadPart2VisualFixture() : undefined),
     storyFixture ?? (fixture === undefined ? loadPart7VisualFixture() : undefined),
   )

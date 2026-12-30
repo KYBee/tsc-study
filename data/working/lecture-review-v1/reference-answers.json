@@ -1,0 +1,588 @@
+[
+  {
+    "reference_answer_id": "ra-P3-101",
+    "target_type": "question",
+    "target_id": "P3-101",
+    "part": 3,
+    "answer_zh": "好的，那我来点吧。听说这家的炸酱面很有名，我们一人来一碗，再点一个青菜。你有没有不能吃的东西？",
+    "answer_pinyin": "hǎo de ， nà wǒ lái diǎn ba 。 tīng shuō zhè jiā de zhá jiàng miàn hěn yǒu míng ， wǒ men yì rén lái yì wǎn ， zài diǎn yí gè qīng cài 。 nǐ yǒu méi yǒu bù néng chī de dōng xi ？",
+    "answer_ko": "좋아요, 그럼 제가 주문할게요. 이 집 자장면이 유명하다고 하니 한 그릇씩 시키고, 채소 요리도 하나 더 시켜요. 혹시 못 먹는 음식이 있어요?",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "好的，那我来点吧。"
+      },
+      {
+        "label": "설명",
+        "content": "听说这家的炸酱面很有名，我们一人来一碗，再点一个青菜。"
+      },
+      {
+        "label": "후속",
+        "content": "你有没有不能吃的东西？"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-102",
+    "target_type": "question",
+    "target_id": "P3-102",
+    "part": 3,
+    "answer_zh": "我觉得黄色的那双更好看。这是今年的流行色，而且很适合你平时穿的衣服。你先穿上试试，看看舒不舒服。",
+    "answer_pinyin": "wǒ jué de huáng sè de nà shuāng gèng hǎo kàn 。 zhè shì jīn nián de liú xíng sè ， ér qiě hěn shì hé nǐ píng shí chuān de yī fu 。 nǐ xiān chuān shàng shì shì ， kàn kan shū bu shū fu 。",
+    "answer_ko": "저는 노란색이 더 예쁜 것 같아요. 올해 유행하는 색이고 당신이 평소 입는 옷에도 잘 어울려요. 먼저 신어 보고 편한지 확인해 보세요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "我觉得黄色的那双更好看。"
+      },
+      {
+        "label": "설명",
+        "content": "这是今年的流行色，而且很适合你平时穿的衣服。"
+      },
+      {
+        "label": "후속",
+        "content": "你先穿上试试，看看舒不舒服。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-103",
+    "target_type": "question",
+    "target_id": "P3-103",
+    "part": 3,
+    "answer_zh": "我最喜欢看做菜的节目。一有时间就看，看完以后还会在家里试着做一做，很有意思。你呢？你平时喜欢看什么节目？",
+    "answer_pinyin": "wǒ zuì xǐ huan kàn zuò cài de jié mù 。 yì yǒu shí jiān jiù kàn ， kàn wán yǐ hòu hái huì zài jiā lǐ shì zhe zuò yi zuò ， hěn yǒu yì si 。 nǐ ne ？ nǐ píng shí xǐ huan kàn shén me jié mù ？",
+    "answer_ko": "저는 요리 프로그램을 가장 좋아해요. 시간만 나면 보고, 보고 나서 집에서 한번 만들어 보기도 하는데 아주 재미있어요. 당신은요? 평소에 어떤 프로그램을 즐겨 봐요?",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "我最喜欢看做菜的节目。"
+      },
+      {
+        "label": "설명",
+        "content": "一有时间就看，看完以后还会在家里试着做一做，很有意思。"
+      },
+      {
+        "label": "후속",
+        "content": "你呢？你平时喜欢看什么节目？"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-104",
+    "target_type": "question",
+    "target_id": "P3-104",
+    "part": 3,
+    "answer_zh": "是吗？你辛苦了。压力太大的话，对身体不好，今天就早点儿下班休息吧。周末我们一起去爬山，放松一下，怎么样？",
+    "answer_pinyin": "shì ma ？ nǐ xīn kǔ le 。 yā lì tài dà de huà ， duì shēn tǐ bù hǎo ， jīn tiān jiù zǎo diǎnr xià bān xiū xi ba 。 zhōu mò wǒ men yì qǐ qù pá shān ， fàng sōng yí xià ， zěn me yàng ？",
+    "answer_ko": "그래요? 고생이 많네요. 스트레스가 너무 심하면 몸에 안 좋으니 오늘은 좀 일찍 퇴근해서 쉬세요. 주말에 같이 등산 가서 기분 전환하는 게 어때요?",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "是吗？你辛苦了。"
+      },
+      {
+        "label": "설명",
+        "content": "压力太大的话，对身体不好，今天就早点儿下班休息吧。"
+      },
+      {
+        "label": "후속",
+        "content": "周末我们一起去爬山，放松一下，怎么样？"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-105",
+    "target_type": "question",
+    "target_id": "P3-105",
+    "part": 3,
+    "answer_zh": "别客气，恭喜你们！今天的婚礼非常漂亮，我也特别感动。这是我送给你们的礼物，祝你们永远幸福。",
+    "answer_pinyin": "bié kè qi ， gōng xǐ nǐ men ！ jīn tiān de hūn lǐ fēi cháng piào liang ， wǒ yě tè bié gǎn dòng 。 zhè shì wǒ sòng gěi nǐ men de lǐ wù ， zhù nǐ men yǒng yuǎn xìng fú 。",
+    "answer_ko": "별말씀을요, 두 분 축하해요! 오늘 결혼식이 정말 아름다워서 저도 무척 감동했어요. 이건 제가 두 분께 드리는 선물이에요. 영원히 행복하길 바라요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "别客气，恭喜你们！"
+      },
+      {
+        "label": "설명",
+        "content": "今天的婚礼非常漂亮，我也特别感动。"
+      },
+      {
+        "label": "후속",
+        "content": "这是我送给你们的礼物，祝你们永远幸福。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-106",
+    "target_type": "question",
+    "target_id": "P3-106",
+    "part": 3,
+    "answer_zh": "知道了，妈妈，对不起。最近准备考试太忙了，所以没有时间收拾。我写完作业马上就打扫，您别担心。",
+    "answer_pinyin": "zhī dào le ， mā ma ， duì bu qǐ 。 zuì jìn zhǔn bèi kǎo shì tài máng le ， suǒ yǐ méi yǒu shí jiān shōu shi 。 wǒ xiě wán zuò yè mǎ shàng jiù dǎ sǎo ， nín bié dān xīn 。",
+    "answer_ko": "알겠어요, 엄마. 죄송해요. 요즘 시험 준비로 너무 바빠서 정리할 시간이 없었어요. 숙제 다 하고 바로 청소할 테니 걱정하지 마세요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "知道了，妈妈，对不起。"
+      },
+      {
+        "label": "설명",
+        "content": "最近准备考试太忙了，所以没有时间收拾。"
+      },
+      {
+        "label": "후속",
+        "content": "我写完作业马上就打扫，您别担心。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-107",
+    "target_type": "question",
+    "target_id": "P3-107",
+    "part": 3,
+    "answer_zh": "不好意思，我还没买。我一直在准备明天的报告，忙得忘了这件事。报告写完以后我马上去买，除了纸和笔，还需要什么？",
+    "answer_pinyin": "bù hǎo yì si ， wǒ hái méi mǎi 。 wǒ yì zhí zài zhǔn bèi míng tiān de bào gào ， máng de wàng le zhè jiàn shì 。 bào gào xiě wán yǐ hòu wǒ mǎ shàng qù mǎi ， chú le zhǐ hé bǐ ， hái xū yào shén me ？",
+    "answer_ko": "죄송해요, 아직 못 샀어요. 내일 보고를 계속 준비하느라 바빠서 이 일을 잊었어요. 보고서를 다 쓰면 바로 사러 갈게요. 종이와 펜 말고 또 뭐가 필요해요?",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "不好意思，我还没买。"
+      },
+      {
+        "label": "설명",
+        "content": "我一直在准备明天的报告，忙得忘了这件事。"
+      },
+      {
+        "label": "후속",
+        "content": "报告写完以后我马上去买，除了纸和笔，还需要什么？"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-108",
+    "target_type": "question",
+    "target_id": "P3-108",
+    "part": 3,
+    "answer_zh": "当然可以，欢迎你来！不过外边的人进公司要先登记，我得提前帮你申请。你下周三下午有时间吗？",
+    "answer_pinyin": "dāng rán kě yǐ ， huān yíng nǐ lái ！ bú guò wài biān de rén jìn gōng sī yào xiān dēng jì ， wǒ děi tí qián bāng nǐ shēn qǐng 。 nǐ xià zhōu sān xià wǔ yǒu shí jiān ma ？",
+    "answer_ko": "당연히 되죠, 환영해요! 다만 외부인이 회사에 들어오려면 먼저 등록해야 해서 제가 미리 신청해 드려야 해요. 다음 주 수요일 오후에 시간 있어요?",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "当然可以，欢迎你来！"
+      },
+      {
+        "label": "설명",
+        "content": "不过外边的人进公司要先登记，我得提前帮你申请。"
+      },
+      {
+        "label": "후속",
+        "content": "你下周三下午有时间吗？"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-109",
+    "target_type": "question",
+    "target_id": "P3-109",
+    "part": 3,
+    "answer_zh": "好的，什么事情？我现在正好有时间，我们去会议室慢慢说吧。你别着急，有什么需要帮忙的，我一定帮你。",
+    "answer_pinyin": "hǎo de ， shén me shì qing ？ wǒ xiàn zài zhèng hǎo yǒu shí jiān ， wǒ men qù huì yì shì màn màn shuō ba 。 nǐ bié zháo jí ， yǒu shén me xū yào bāng máng de ， wǒ yí dìng bāng nǐ 。",
+    "answer_ko": "좋아요, 무슨 일이에요? 지금 마침 시간이 있으니 회의실에 가서 천천히 이야기해요. 조급해하지 말고, 도움이 필요한 게 있으면 꼭 도와줄게요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "好的，什么事情？"
+      },
+      {
+        "label": "설명",
+        "content": "我现在正好有时间，我们去会议室慢慢说吧。"
+      },
+      {
+        "label": "후속",
+        "content": "你别着急，有什么需要帮忙的，我一定帮你。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-110",
+    "target_type": "question",
+    "target_id": "P3-110",
+    "part": 3,
+    "answer_zh": "真的吗？真羡慕你！我也很想去国外出差，可是一直没有机会。你去哪个国家？要去多长时间？路上一定要小心。",
+    "answer_pinyin": "zhēn de ma ？ zhēn xiàn mù nǐ ！ wǒ yě hěn xiǎng qù guó wài chū chāi ， kě shì yì zhí méi yǒu jī huì 。 nǐ qù nǎ ge guó jiā ？ yào qù duō cháng shí jiān ？ lù shàng yí dìng yào xiǎo xīn 。",
+    "answer_ko": "정말요? 정말 부러워요! 저도 해외 출장을 가고 싶은데 계속 기회가 없었어요. 어느 나라로 가요? 얼마나 오래 가요? 가는 길 꼭 조심하세요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "真的吗？真羡慕你！"
+      },
+      {
+        "label": "설명",
+        "content": "我也很想去国外出差，可是一直没有机会。"
+      },
+      {
+        "label": "후속",
+        "content": "你去哪个国家？要去多长时间？路上一定要小心。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P3-111",
+    "target_type": "question",
+    "target_id": "P3-111",
+    "part": 3,
+    "answer_zh": "您太客气了，这是我应该做的。您能来我家做客，我们全家人都特别高兴。以后有时间的话，欢迎您常来玩儿。",
+    "answer_pinyin": "nín tài kè qi le ， zhè shì wǒ yīng gāi zuò de 。 nín néng lái wǒ jiā zuò kè ， wǒ men quán jiā rén dōu tè bié gāo xìng 。 yǐ hòu yǒu shí jiān de huà ， huān yíng nín cháng lái wánr 。",
+    "answer_ko": "별말씀을요, 당연히 해야 할 일인걸요. 저희 집에 와 주셔서 온 가족이 정말 기뻤어요. 앞으로 시간 되시면 자주 놀러 오세요.",
+    "structure_segments": [
+      {
+        "label": "반응",
+        "content": "您太客气了，这是我应该做的。"
+      },
+      {
+        "label": "설명",
+        "content": "您能来我家做客，我们全家人都特别高兴。"
+      },
+      {
+        "label": "후속",
+        "content": "以后有时间的话，欢迎您常来玩儿。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P4-101",
+    "target_type": "question",
+    "target_id": "P4-101",
+    "part": 4,
+    "answer_zh": "我平时使用外语的机会很多。我们公司有不少外国职员，我常常跟他们一起开会、写邮件。上个月我还去中国出差了，整个星期都用汉语跟客户沟通。对我来说，工作就是练习外语最好的机会。",
+    "answer_pinyin": "wǒ píng shí shǐ yòng wài yǔ de jī huì hěn duō 。 wǒ men gōng sī yǒu bù shǎo wài guó zhí yuán ， wǒ cháng cháng gēn tā men yì qǐ kāi huì 、 xiě yóu jiàn 。 shàng gè yuè wǒ hái qù zhōng guó chū chāi le ， zhěng gè xīng qī dōu yòng hàn yǔ gēn kè hù gōu tōng 。 duì wǒ lái shuō ， gōng zuò jiù shì liàn xí wài yǔ zuì hǎo de jī huì 。",
+    "answer_ko": "저는 평소에 외국어를 쓸 기회가 많습니다. 우리 회사에는 외국인 직원이 적지 않아서 자주 그들과 함께 회의하고 이메일을 씁니다. 지난달에는 중국 출장도 가서 일주일 내내 중국어로 고객과 소통했습니다. 저에게는 일이 곧 외국어를 연습하는 가장 좋은 기회입니다.",
+    "structure_segments": [
+      {
+        "label": "결론",
+        "content": "我平时使用外语的机会很多。"
+      },
+      {
+        "label": "이유",
+        "content": "我们公司有不少外国职员，我常常跟他们一起开会、写邮件。"
+      },
+      {
+        "label": "예시·경험",
+        "content": "上个月我还去中国出差了，整个星期都用汉语跟客户沟通。"
+      },
+      {
+        "label": "정리",
+        "content": "对我来说，工作就是练习外语最好的机会。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P4-102",
+    "target_type": "question",
+    "target_id": "P4-102",
+    "part": 4,
+    "answer_zh": "我每个月把工资分成三个部分。一部分是生活费，一部分存在银行，剩下的用来投资。为了不乱花钱，我每天晚上都用手机记账，这样钱花在哪儿就很清楚。这个习惯让我去年存了不少钱。",
+    "answer_pinyin": "wǒ měi gè yuè bǎ gōng zī fēn chéng sān gè bù fen 。 yí bù fen shì shēng huó fèi ， yí bù fen cún zài yín háng ， shèng xià de yòng lái tóu zī 。 wèi le bú luàn huā qián ， wǒ měi tiān wǎn shang dōu yòng shǒu jī jì zhàng ， zhè yàng qián huā zài nǎr jiù hěn qīng chu 。 zhè ge xí guàn ràng wǒ qù nián cún le bù shǎo qián 。",
+    "answer_ko": "저는 매달 월급을 세 부분으로 나눕니다. 일부는 생활비로 쓰고, 일부는 은행에 저축하고, 남은 것은 투자에 씁니다. 돈을 함부로 쓰지 않으려고 매일 저녁 휴대폰으로 가계부를 쓰는데, 그러면 돈을 어디에 썼는지 분명해집니다. 이 습관 덕분에 작년에 돈을 적지 않게 모았습니다.",
+    "structure_segments": [
+      {
+        "label": "결론",
+        "content": "我每个月把工资分成三个部分。"
+      },
+      {
+        "label": "이유",
+        "content": "一部分是生活费，一部分存在银行，剩下的用来投资。"
+      },
+      {
+        "label": "예시·경험",
+        "content": "为了不乱花钱，我每天晚上都用手机记账，这样钱花在哪儿就很清楚。"
+      },
+      {
+        "label": "정리",
+        "content": "这个习惯让我去年存了不少钱。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P4-103",
+    "target_type": "question",
+    "target_id": "P4-103",
+    "part": 4,
+    "answer_zh": "我希望新同事是一个有责任心、沟通能力好的人。在我们部门，很多工作都要几个人一起完成。以前有个同事遇到问题也不说，结果大家都加班了。能力可以慢慢提高，但是愿意沟通的态度更重要。",
+    "answer_pinyin": "wǒ xī wàng xīn tóng shì shì yí gè yǒu zé rèn xīn 、 gōu tōng néng lì hǎo de rén 。 zài wǒ men bù mén ， hěn duō gōng zuò dōu yào jǐ gè rén yì qǐ wán chéng 。 yǐ qián yǒu gè tóng shì yù dào wèn tí yě bù shuō ， jié guǒ dà jiā dōu jiā bān le 。 néng lì kě yǐ màn màn tí gāo ， dàn shì yuàn yì gōu tōng de tài dù gèng zhòng yào 。",
+    "answer_ko": "저는 새 동료가 책임감이 있고 소통 능력이 좋은 사람이면 좋겠습니다. 우리 부서에서는 많은 일을 여러 명이 함께 끝내야 합니다. 예전에 한 동료는 문제가 생겨도 말하지 않아서 결국 모두가 야근했습니다. 능력은 천천히 키울 수 있지만, 기꺼이 소통하려는 태도가 더 중요합니다.",
+    "structure_segments": [
+      {
+        "label": "결론",
+        "content": "我希望新同事是一个有责任心、沟通能力好的人。"
+      },
+      {
+        "label": "이유",
+        "content": "在我们部门，很多工作都要几个人一起完成。"
+      },
+      {
+        "label": "예시·경험",
+        "content": "以前有个同事遇到问题也不说，结果大家都加班了。"
+      },
+      {
+        "label": "정리",
+        "content": "能力可以慢慢提高，但是愿意沟通的态度更重要。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P4-104",
+    "target_type": "question",
+    "target_id": "P4-104",
+    "part": 4,
+    "answer_zh": "不穿的衣服，我一般送给别人或者捐出去。有的衣服还很新，扔了太可惜。上个月我整理了房间，把小了的衣服送给了弟弟，别的都捐了。这样不但家里更干净，而且还能帮助别人。",
+    "answer_pinyin": "bù chuān de yī fu ， wǒ yì bān sòng gěi bié rén huò zhě juān chū qu 。 yǒu de yī fu hái hěn xīn ， rēng le tài kě xī 。 shàng gè yuè wǒ zhěng lǐ le fáng jiān ， bǎ xiǎo le de yī fu sòng gěi le dì di ， bié de dōu juān le 。 zhè yàng bú dàn jiā lǐ gèng gān jìng ， ér qiě hái néng bāng zhù bié rén 。",
+    "answer_ko": "안 입는 옷은 보통 다른 사람에게 주거나 기부합니다. 어떤 옷은 아직 새것이라 버리기에는 너무 아깝습니다. 지난달에 방을 정리하면서 작아진 옷은 남동생에게 주고 나머지는 모두 기부했습니다. 이렇게 하면 집이 더 깨끗해질 뿐 아니라 다른 사람도 도울 수 있습니다.",
+    "structure_segments": [
+      {
+        "label": "결론",
+        "content": "不穿的衣服，我一般送给别人或者捐出去。"
+      },
+      {
+        "label": "이유",
+        "content": "有的衣服还很新，扔了太可惜。"
+      },
+      {
+        "label": "예시·경험",
+        "content": "上个月我整理了房间，把小了的衣服送给了弟弟，别的都捐了。"
+      },
+      {
+        "label": "정리",
+        "content": "这样不但家里更干净，而且还能帮助别人。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P4-105",
+    "target_type": "question",
+    "target_id": "P4-105",
+    "part": 4,
+    "answer_zh": "我们公司同事之间有竞争，但是不太激烈。大家的工作内容不一样，互相帮助的时候更多。上次我的报告来不及写完，两个同事主动留下来帮我。我觉得有一点儿竞争是好事，关系好才能走得更远。",
+    "answer_pinyin": "wǒ men gōng sī tóng shì zhī jiān yǒu jìng zhēng ， dàn shì bú tài jī liè 。 dà jiā de gōng zuò nèi róng bù yí yàng ， hù xiāng bāng zhù de shí hou gèng duō 。 shàng cì wǒ de bào gào lái bu jí xiě wán ， liǎng gè tóng shì zhǔ dòng liú xià lai bāng wǒ 。 wǒ jué de yǒu yì diǎnr jìng zhēng shì hǎo shì ， guān xi hǎo cái néng zǒu de gèng yuǎn 。",
+    "answer_ko": "우리 회사 동료 사이에는 경쟁이 있지만 그다지 치열하지는 않습니다. 각자 업무 내용이 달라서 서로 도울 때가 더 많습니다. 지난번에 제가 보고서를 제때 끝내지 못할 뻔했을 때 동료 두 명이 스스로 남아서 도와주었습니다. 약간의 경쟁은 좋은 일이지만, 사이가 좋아야 더 멀리 갈 수 있다고 생각합니다.",
+    "structure_segments": [
+      {
+        "label": "결론",
+        "content": "我们公司同事之间有竞争，但是不太激烈。"
+      },
+      {
+        "label": "이유",
+        "content": "大家的工作内容不一样，互相帮助的时候更多。"
+      },
+      {
+        "label": "예시·경험",
+        "content": "上次我的报告来不及写完，两个同事主动留下来帮我。"
+      },
+      {
+        "label": "정리",
+        "content": "我觉得有一点儿竞争是好事，关系好才能走得更远。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P5-101",
+    "target_type": "question",
+    "target_id": "P5-101",
+    "part": 5,
+    "answer_zh": "我觉得兄弟姐妹多有利有弊，根据每个家庭的情况不一样。好处是可以互相帮助、互相照顾。比如，去年我妈妈住院的时候，我和姐姐、弟弟每天换着去医院，谁都没有太累。过节的时候大家聚在一起，也特别热闹。坏处是父母的经济压力比较大。孩子越多，生活费和教育费就越多，父母能陪每个孩子的时间也会变少。不过对我来说，还是好处更多，因为遇到困难的时候，家人是最大的力量。",
+    "answer_pinyin": "wǒ jué de xiōng dì jiě mèi duō yǒu lì yǒu bì ， gēn jù měi gè jiā tíng de qíng kuàng bù yí yàng 。 hǎo chù shì kě yǐ hù xiāng bāng zhù 、 hù xiāng zhào gù 。 bǐ rú ， qù nián wǒ mā ma zhù yuàn de shí hou ， wǒ hé jiě jie 、 dì di měi tiān huàn zhe qù yī yuàn ， shéi dōu méi yǒu tài lèi 。 guò jié de shí hou dà jiā jù zài yì qǐ ， yě tè bié rè nào 。 huài chù shì fù mǔ de jīng jì yā lì bǐ jiào dà 。 hái zi yuè duō ， shēng huó fèi hé jiào yù fèi jiù yuè duō ， fù mǔ néng péi měi gè hái zi de shí jiān yě huì biàn shǎo 。 bú guò duì wǒ lái shuō ， hái shi hǎo chù gèng duō ， yīn wèi yù dào kùn nán de shí hou ， jiā rén shì zuì dà de lì liàng 。",
+    "answer_ko": "저는 형제자매가 많은 것은 장단점이 있고, 집집마다 상황에 따라 다르다고 생각합니다. 장점은 서로 돕고 보살필 수 있다는 것입니다. 예를 들어 작년에 어머니가 입원하셨을 때 저와 누나, 남동생이 매일 번갈아 병원에 가서 누구도 크게 지치지 않았습니다. 명절에 다 같이 모이면 아주 떠들썩하기도 합니다. 단점은 부모의 경제적 부담이 비교적 크다는 것입니다. 아이가 많을수록 생활비와 교육비가 늘고, 부모가 아이 한 명 한 명과 함께할 시간도 줄어듭니다. 그래도 저에게는 장점이 더 많습니다. 어려움을 만났을 때 가족이 가장 큰 힘이기 때문입니다.",
+    "structure_segments": [
+      {
+        "label": "입장",
+        "content": "我觉得兄弟姐妹多有利有弊，根据每个家庭的情况不一样。"
+      },
+      {
+        "label": "근거 1",
+        "content": "好处是可以互相帮助、互相照顾。比如，去年我妈妈住院的时候，我和姐姐、弟弟每天换着去医院，谁都没有太累。过节的时候大家聚在一起，也特别热闹。"
+      },
+      {
+        "label": "근거 2",
+        "content": "坏处是父母的经济压力比较大。孩子越多，生活费和教育费就越多，父母能陪每个孩子的时间也会变少。"
+      },
+      {
+        "label": "결론",
+        "content": "不过对我来说，还是好处更多，因为遇到困难的时候，家人是最大的力量。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P5-102",
+    "target_type": "question",
+    "target_id": "P5-102",
+    "part": 5,
+    "answer_zh": "买东西的时候，我更在意价格。第一，我的工资不太高，每个月还要存钱。如果只看款式，很容易买很多没有用的东西。第二，款式变化得很快，今年流行的，明年可能就没有人穿了。我以前买过一件很贵的大衣，只穿了一个冬天，到现在还觉得可惜。当然，便宜但是质量不好的东西我也不买。总的来说，先看价格，再看质量，最后看款式，这样花钱才不会后悔。",
+    "answer_pinyin": "mǎi dōng xi de shí hou ， wǒ gèng zài yì jià gé 。 dì yī ， wǒ de gōng zī bú tài gāo ， měi gè yuè hái yào cún qián 。 rú guǒ zhǐ kàn kuǎn shì ， hěn róng yì mǎi hěn duō méi yǒu yòng de dōng xi 。 dì èr ， kuǎn shì biàn huà de hěn kuài ， jīn nián liú xíng de ， míng nián kě néng jiù méi yǒu rén chuān le 。 wǒ yǐ qián mǎi guò yí jiàn hěn guì de dà yī ， zhǐ chuān le yí gè dōng tiān ， dào xiàn zài hái jué de kě xī 。 dāng rán ， pián yi dàn shì zhì liàng bù hǎo de dōng xi wǒ yě bù mǎi 。 zǒng de lái shuō ， xiān kàn jià gé ， zài kàn zhì liàng ， zuì hòu kàn kuǎn shì ， zhè yàng huā qián cái bú huì hòu huǐ 。",
+    "answer_ko": "물건을 살 때 저는 가격을 더 신경 씁니다. 첫째, 제 월급은 그리 높지 않고 매달 저축도 해야 합니다. 디자인만 보면 쓸모없는 물건을 많이 사기 쉽습니다. 둘째, 디자인은 빨리 변해서 올해 유행하는 것을 내년에는 아무도 안 입을 수 있습니다. 예전에 아주 비싼 외투를 한 벌 샀는데 겨울 한 철만 입어서 지금도 아깝습니다. 물론 싸지만 품질이 나쁜 물건도 사지 않습니다. 전체적으로 먼저 가격, 그다음 품질, 마지막으로 디자인을 봐야 돈을 쓰고 후회하지 않습니다.",
+    "structure_segments": [
+      {
+        "label": "입장",
+        "content": "买东西的时候，我更在意价格。"
+      },
+      {
+        "label": "근거 1",
+        "content": "第一，我的工资不太高，每个月还要存钱。如果只看款式，很容易买很多没有用的东西。"
+      },
+      {
+        "label": "근거 2",
+        "content": "第二，款式变化得很快，今年流行的，明年可能就没有人穿了。我以前买过一件很贵的大衣，只穿了一个冬天，到现在还觉得可惜。"
+      },
+      {
+        "label": "결론",
+        "content": "当然，便宜但是质量不好的东西我也不买。总的来说，先看价格，再看质量，最后看款式，这样花钱才不会后悔。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P5-103",
+    "target_type": "question",
+    "target_id": "P5-103",
+    "part": 5,
+    "answer_zh": "我觉得最大的原因是大企业的条件好，而且比较稳定。先说条件，大企业不仅工资高，福利待遇也不错。有的公司提供一日三餐，还有健身房和图书馆，工作环境很舒服。再说稳定，现在找工作越来越难，小公司的情况变化也很快。我有个朋友在小公司工作，去年公司突然没了，他只好重新找工作。不过，大企业竞争激烈，压力也很大，所以选择公司的时候，还是要看适不适合自己。",
+    "answer_pinyin": "wǒ jué de zuì dà de yuán yīn shì dà qǐ yè de tiáo jiàn hǎo ， ér qiě bǐ jiào wěn dìng 。 xiān shuō tiáo jiàn ， dà qǐ yè bù jǐn gōng zī gāo ， fú lì dài yù yě bú cuò 。 yǒu de gōng sī tí gōng yí rì sān cān ， hái yǒu jiàn shēn fáng hé tú shū guǎn ， gōng zuò huán jìng hěn shū fu 。 zài shuō wěn dìng ， xiàn zài zhǎo gōng zuò yuè lái yuè nán ， xiǎo gōng sī de qíng kuàng biàn huà yě hěn kuài 。 wǒ yǒu gè péng you zài xiǎo gōng sī gōng zuò ， qù nián gōng sī tū rán méi le ， tā zhǐ hǎo chóng xīn zhǎo gōng zuò 。 bú guò ， dà qǐ yè jìng zhēng jī liè ， yā lì yě hěn dà ， suǒ yǐ xuǎn zé gōng sī de shí hou ， hái shi yào kàn shì bu shì hé zì jǐ 。",
+    "answer_ko": "가장 큰 이유는 대기업의 조건이 좋고 비교적 안정적이기 때문이라고 생각합니다. 먼저 조건을 보면, 대기업은 월급이 높을 뿐 아니라 복지도 좋습니다. 어떤 회사는 하루 세 끼를 제공하고 헬스장과 도서관도 있어서 근무 환경이 쾌적합니다. 안정성을 보면, 요즘은 일자리 찾기가 갈수록 어렵고 작은 회사의 상황은 빨리 변합니다. 작은 회사에 다니던 제 친구는 작년에 회사가 갑자기 없어져서 어쩔 수 없이 다시 일자리를 찾았습니다. 하지만 대기업은 경쟁이 치열하고 스트레스도 크므로, 회사를 고를 때는 역시 자신에게 맞는지를 봐야 합니다.",
+    "structure_segments": [
+      {
+        "label": "입장",
+        "content": "我觉得最大的原因是大企业的条件好，而且比较稳定。"
+      },
+      {
+        "label": "근거 1",
+        "content": "先说条件，大企业不仅工资高，福利待遇也不错。有的公司提供一日三餐，还有健身房和图书馆，工作环境很舒服。"
+      },
+      {
+        "label": "근거 2",
+        "content": "再说稳定，现在找工作越来越难，小公司的情况变化也很快。我有个朋友在小公司工作，去年公司突然没了，他只好重新找工作。"
+      },
+      {
+        "label": "결론",
+        "content": "不过，大企业竞争激烈，压力也很大，所以选择公司的时候，还是要看适不适合自己。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P5-104",
+    "target_type": "question",
+    "target_id": "P5-104",
+    "part": 5,
+    "answer_zh": "我同意这个看法，网上的资料很方便，但是不能都相信。一方面，网上谁都可以写东西，很多内容没有人检查。有的文章看起来像经验介绍，其实是广告。我就因为相信了这样的文章，买过质量很差的东西。另一方面，我们的生活已经离不开网络了，不用是不可能的。所以更重要的是提高自己的辨别能力。比如，查资料的时候多看几个网站，再看看是谁写的、什么时候写的。只要养成这样的习惯，网络就能真正帮助我们。",
+    "answer_pinyin": "wǒ tóng yì zhè ge kàn fǎ ， wǎng shàng de zī liào hěn fāng biàn ， dàn shì bù néng dōu xiāng xìn 。 yì fāng miàn ， wǎng shàng shéi dōu kě yǐ xiě dōng xi ， hěn duō nèi róng méi yǒu rén jiǎn chá 。 yǒu de wén zhāng kàn qǐ lai xiàng jīng yàn jiè shào ， qí shí shì guǎng gào 。 wǒ jiù yīn wèi xiāng xìn le zhè yàng de wén zhāng ， mǎi guò zhì liàng hěn chà de dōng xi 。 lìng yì fāng miàn ， wǒ men de shēng huó yǐ jīng lí bu kāi wǎng luò le ， bú yòng shì bù kě néng de 。 suǒ yǐ gèng zhòng yào de shì tí gāo zì jǐ de biàn bié néng lì 。 bǐ rú ， chá zī liào de shí hou duō kàn jǐ gè wǎng zhàn ， zài kàn kan shì shéi xiě de 、 shén me shí hou xiě de 。 zhǐ yào yǎng chéng zhè yàng de xí guàn ， wǎng luò jiù néng zhēn zhèng bāng zhù wǒ men 。",
+    "answer_ko": "저는 이 의견에 동의합니다. 인터넷 자료는 편리하지만 다 믿을 수는 없습니다. 한편으로 인터넷에는 누구나 글을 쓸 수 있고, 많은 내용을 아무도 확인하지 않습니다. 어떤 글은 경험 소개처럼 보이지만 사실은 광고입니다. 저도 그런 글을 믿었다가 품질이 나쁜 물건을 산 적이 있습니다. 다른 한편으로 우리 생활은 이미 인터넷과 떼어 놓을 수 없어서 안 쓰는 것은 불가능합니다. 그래서 더 중요한 것은 자신의 판별 능력을 키우는 것입니다. 예를 들어 자료를 찾을 때 사이트를 여러 곳 보고, 누가 언제 썼는지도 확인합니다. 이런 습관만 기르면 인터넷은 정말로 우리에게 도움이 됩니다.",
+    "structure_segments": [
+      {
+        "label": "입장",
+        "content": "我同意这个看法，网上的资料很方便，但是不能都相信。"
+      },
+      {
+        "label": "근거 1",
+        "content": "一方面，网上谁都可以写东西，很多内容没有人检查。有的文章看起来像经验介绍，其实是广告。我就因为相信了这样的文章，买过质量很差的东西。"
+      },
+      {
+        "label": "근거 2",
+        "content": "另一方面，我们的生活已经离不开网络了，不用是不可能的。所以更重要的是提高自己的辨别能力。比如，查资料的时候多看几个网站，再看看是谁写的、什么时候写的。"
+      },
+      {
+        "label": "결론",
+        "content": "只要养成这样的习惯，网络就能真正帮助我们。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  },
+  {
+    "reference_answer_id": "ra-P5-105",
+    "target_type": "question",
+    "target_id": "P5-105",
+    "part": 5,
+    "answer_zh": "我觉得这个问题很严重，需要大家一起解决。第一，青少年应该提高安全意识，管理好个人信息。不认识的人发来的链接不要打开，也别随便告诉别人自己的电话。第二，学校和社会应该做好教育。比如，学校可以用真实的例子告诉学生，骗子常用什么方法，被骗了以后应该找谁帮忙。第三，对犯罪的人应该加强惩罚。如果惩罚太轻，他们很可能还会再骗人。只有个人、学校和社会一起努力，青少年才能更安全。以上是我的想法。",
+    "answer_pinyin": "wǒ jué de zhè ge wèn tí hěn yán zhòng ， xū yào dà jiā yì qǐ jiě jué 。 dì yī ， qīng shào nián yīng gāi tí gāo ān quán yì shí ， guǎn lǐ hǎo gè rén xìn xī 。 bú rèn shi de rén fā lai de liàn jiē bú yào dǎ kāi ， yě bié suí biàn gào su bié rén zì jǐ de diàn huà 。 dì èr ， xué xiào hé shè huì yīng gāi zuò hǎo jiào yù 。 bǐ rú ， xué xiào kě yǐ yòng zhēn shí de lì zi gào su xué sheng ， piàn zi cháng yòng shén me fāng fǎ ， bèi piàn le yǐ hòu yīng gāi zhǎo shéi bāng máng 。 dì sān ， duì fàn zuì de rén yīng gāi jiā qiáng chéng fá 。 rú guǒ chéng fá tài qīng ， tā men hěn kě néng hái huì zài piàn rén 。 zhǐ yǒu gè rén 、 xué xiào hé shè huì yì qǐ nǔ lì ， qīng shào nián cái néng gèng ān quán 。 yǐ shàng shì wǒ de xiǎng fǎ 。",
+    "answer_ko": "저는 이 문제가 심각하며 모두 함께 해결해야 한다고 생각합니다. 첫째, 청소년은 안전 의식을 높이고 개인정보를 잘 관리해야 합니다. 모르는 사람이 보낸 링크는 열지 말고, 자신의 전화번호를 함부로 알려 주지 말아야 합니다. 둘째, 학교와 사회가 교육을 잘해야 합니다. 예를 들어 학교는 실제 사례로 사기꾼이 자주 쓰는 방법과, 속았을 때 누구에게 도움을 청해야 하는지 알려 줄 수 있습니다. 셋째, 범죄자에 대한 처벌을 강화해야 합니다. 처벌이 너무 가벼우면 또 사람을 속일 가능성이 큽니다. 개인, 학교, 사회가 함께 노력해야만 청소년이 더 안전해질 수 있습니다. 이상이 제 생각입니다.",
+    "structure_segments": [
+      {
+        "label": "입장",
+        "content": "我觉得这个问题很严重，需要大家一起解决。"
+      },
+      {
+        "label": "근거 1",
+        "content": "第一，青少年应该提高安全意识，管理好个人信息。不认识的人发来的链接不要打开，也别随便告诉别人自己的电话。"
+      },
+      {
+        "label": "근거 2",
+        "content": "第二，学校和社会应该做好教育。比如，学校可以用真实的例子告诉学生，骗子常用什么方法，被骗了以后应该找谁帮忙。"
+      },
+      {
+        "label": "근거 3·결론",
+        "content": "第三，对犯罪的人应该加强惩罚。如果惩罚太轻，他们很可能还会再骗人。只有个人、学校和社会一起努力，青少年才能更安全。以上是我的想法。"
+      }
+    ],
+    "answer_status": "review_needed",
+    "provenance_kind": "project_created",
+    "review_notes": "프로젝트에서 직접 쓴 참고 답안. 원어민·강사 검수 전이며 공식 정답이나 등급 보장이 아님."
+  }
+]

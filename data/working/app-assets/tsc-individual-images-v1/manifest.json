@@ -1,9 +1,9 @@
 {
   "dataset_id": "tsc-individual-images-v1",
   "dataset_status": "working",
-  "source_archive_original_name": "TSC_named_visual_assets_audited_v3.zip",
-  "source_archive_sha256": "1b0e1ad6a6ca6359cb62edcc495a8bb9e707c21d995c046288b2298fcf8717db",
-  "source_archive_size": 55211354,
+  "source_archive_original_name": "TSC_named_visual_assets_audited_v4.zip",
+  "source_archive_sha256": "25ba273eb6c027965354d89f8072ce16aed0570d4d056d8512d9dc8dd6aac487",
+  "source_archive_size": 53939568,
   "source_metadata_sha256": {
     "README.txt": "2c481acdfef7f9b2c030c00fc348e1a73280663559a6234681c7d5c0f92902e0",
     "image_name_list.csv": "7e3aeae31c2ee070addad9c97dd17dc3d74914877d0a06c72bf37a756c0d00ba"
@@ -30,6 +30,51 @@
     "part7-7-4_enjoy_birthday_party_together.png",
     "part7-8-2_run_out_of_home_in_hurry.png"
   ],
+  "edited_assets": [
+    "part2-2_weather_rainy_8c_vs_sunny.png",
+    "part2-12_cafe_menu_balloons_umbrella_rain.png",
+    "part7-1-1_buy_new_pink_dress.png",
+    "part7-1-2_show_new_dress_to_friend.png",
+    "part7-1-3_spill_drink_on_dress.png",
+    "part7-1-4_wash_stained_dress.png",
+    "part7-2-1_pass_driving_test_get_license.png",
+    "part7-2-2_drive_car_after_getting_license.png",
+    "part7-3-2_watermelon_is_missing.png",
+    "part7-3-3_mother_scolds_boy.png",
+    "part7-3-4_dog_ate_the_watermelon.png",
+    "part7-4-1_mother_gives_money_for_apples.png",
+    "part7-4-2_buy_three_apples_at_market.png",
+    "part7-4-4_leave_apples_on_bench.png",
+    "part7-5-1_take_a_taxi.png",
+    "part7-5-2_realize_phone_left_in_taxi.png",
+    "part7-5-3_call_taxi_driver_about_phone.png",
+    "part7-5-4_get_phone_back_and_say_thanks.png",
+    "part7-6-1_two_friends_walk_together.png",
+    "part7-6-2_suddenly_it_starts_raining.png",
+    "part7-6-3_one_friend_has_umbrella.png",
+    "part7-6-4_share_umbrella_and_go_home.png",
+    "part7-7-2_birthday_girl_enters_dark_room.png",
+    "part7-7-3_friends_shout_surprise.png",
+    "part7-8-1_oversleep_in_the_morning.png",
+    "part7-8-3_miss_the_bus.png",
+    "part7-8-4_arrive_late_at_school.png",
+    "part7-9-1_find_wallet_on_street.png",
+    "part7-9-2_pick_up_wallet.png",
+    "part7-9-3_take_wallet_to_police_station.png",
+    "part7-9-4_owner_gets_wallet_back.png",
+    "part7-10-1_order_noodles_at_restaurant.png",
+    "part7-10-2_wrong_food_is_served.png",
+    "part7-10-3_tell_staff_order_is_wrong.png",
+    "part7-10-4_receive_correct_bowl_of_noodles.png",
+    "part7-11-1_family_prepares_for_trip.png",
+    "part7-11-2_family_arrives_at_airport.png",
+    "part7-11-3_discover_passport_left_at_home.png",
+    "part7-11-4_return_home_sadly.png",
+    "part7-12-1_find_injured_dog.png",
+    "part7-12-2_take_dog_to_vet.png",
+    "part7-12-3_make_lost_dog_poster_and_call_owner.png",
+    "part7-12-4_reunite_dog_with_owner.png"
+  ],
   "assets": [
     {
       "filename": "part2-1_park_running_bench_cat_clock.png",
@@ -42,7 +87,8 @@
       "sha256": "99317b0c9939470fd700fa8670ce0c3fbc550b61ee188cec7edda01f5ff73004",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "named_bundle_asset"
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": ""
     },
     {
       "filename": "part2-2_weather_rainy_8c_vs_sunny.png",
@@ -51,11 +97,12 @@
       "frame_number": 1,
       "korean_description": "비 오는 8도 날씨와 맑은 날씨 비교",
       "media_type": "image/png",
-      "file_size": 2352773,
-      "sha256": "721ccf6f5f14cb4c8e63beda951e3eb9d6650014d8616011de0c8df7364e6425",
+      "file_size": 2266199,
+      "sha256": "0e4b17f277320ec1628c1d1ec3bb94a01386acb8b2df345130e818ebf236fa3e",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": "오늘·어제 표시 추가"
     },
     {
       "filename": "part2-3_fruit_market_scale_2kg_grapes_5yuan.png",
@@ -68,7 +115,8 @@
       "sha256": "cde25a5c130a3fdce2e7f4deb6b975ec2f09b54c363a7ccd232424c1213df9e8",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-4_bakery_bread_magazine_watch_prices.png",
@@ -81,7 +129,8 @@
       "sha256": "922b9f669c33a769c92b8d38eb6fcd8405086b46de7db427e9cc89a4b2c2f968",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-5_city_bus_subway_hospital_school_home.png",
@@ -94,7 +143,8 @@
       "sha256": "8c18ba06e82cf73c5b64999670bc8ff050d337baaefcafb2f95053720bde033d",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-6_room_window_cat_apple_book_flower_slippers.png",
@@ -107,7 +157,8 @@
       "sha256": "6b864045aeb8d246fcbff5ccec2ad0d3edab7bad584d80a55def54d9134fc19c",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-7_copy_machine_papers_room503_clock.png",
@@ -120,7 +171,8 @@
       "sha256": "8ce1cdf5e50ab4d3c50552f487a9067c0f5c1febbffdc9243c39727aae7ce0fb",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-8_library_reading_scale_swim_ring.png",
@@ -133,7 +185,8 @@
       "sha256": "0b41a3337280b5fae9d6a1c9df590727c7c0f6d0f451866a873e4b2fb89fc2a3",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "named_bundle_asset"
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": ""
     },
     {
       "filename": "part2-9_bus5211_room103_hospital503_clock.png",
@@ -146,7 +199,8 @@
       "sha256": "fde58b8514ca2170cebf5d140cac615066a452c604aeb4fd701a477a23409241",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-10_height_180_162_laptop_3kg_suitcase_15kg.png",
@@ -159,7 +213,8 @@
       "sha256": "369e857120f4fb1c01150585dbd47574a6b2ccdb9bb9c00eff43a71143879efd",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part2-11_clothes_rack_pants_shoes_scarf.png",
@@ -172,7 +227,8 @@
       "sha256": "fa2926d1d6826bf5844eca8e219fdcaf41452ae766bdd9661bae122306dff363",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "named_bundle_asset"
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": ""
     },
     {
       "filename": "part2-12_cafe_menu_balloons_umbrella_rain.png",
@@ -181,11 +237,12 @@
       "frame_number": 1,
       "korean_description": "커피 4위안과 케이크 8위안, 사과 두 개, 젖은 우산",
       "media_type": "image/png",
-      "file_size": 2344464,
-      "sha256": "9491193340c944e5344fd57ced0da5f57d56cd03cdb77953becc9c531b17c3c6",
+      "file_size": 2267829,
+      "sha256": "abb2773f94c835b2ceebaf44b5d2c59e6d272a0a7e1caf7d68e8d40345ccf68d",
       "width": 1448,
       "height": 1086,
-      "asset_provenance_kind": "named_bundle_asset"
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "간판에 적힌 정답 문장 제거"
     },
     {
       "filename": "part7-1-1_buy_new_pink_dress.png",
@@ -194,11 +251,12 @@
       "frame_number": 1,
       "korean_description": "새 분홍 원피스를 산다",
       "media_type": "image/png",
-      "file_size": 361480,
-      "sha256": "2cf6ca5c8677431d4f5f6599e53f47df00cf7e0b3ebed04dcf8e628585ba71bb",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 340021,
+      "sha256": "7d9c2e121b8851502cbf48a7809285da550c040a62d824e55829f7bd15022091",
+      "width": 528,
+      "height": 413,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-1-2_show_new_dress_to_friend.png",
@@ -207,11 +265,12 @@
       "frame_number": 2,
       "korean_description": "친구에게 새 원피스를 보여준다",
       "media_type": "image/png",
-      "file_size": 338554,
-      "sha256": "1420bd636c4be6830a2d3d4c250f47c8fb76b26a58a33ed1f2865425848f542f",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 318626,
+      "sha256": "94f8955614f74bbd0dada7ea386a06839982e47f5817031d04ff0f325145c4d1",
+      "width": 530,
+      "height": 413,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-1-3_spill_drink_on_dress.png",
@@ -220,11 +279,12 @@
       "frame_number": 3,
       "korean_description": "원피스에 음료를 쏟는다",
       "media_type": "image/png",
-      "file_size": 333430,
-      "sha256": "3cca6a3e5854a67749e81e07e40b923470755382ea03e84f5aa15e5205a7170e",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 308186,
+      "sha256": "a6ca531eef72320a2b03924458b43e2c527cf43efdec3269de460c5ad5309aad",
+      "width": 527,
+      "height": 405,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-1-4_wash_stained_dress.png",
@@ -233,11 +293,12 @@
       "frame_number": 4,
       "korean_description": "더러워진 원피스를 세탁한다",
       "media_type": "image/png",
-      "file_size": 351442,
-      "sha256": "9a50ae8520305e065c857365c572a734c8ab0eaf3182942a21d936b2751ed2d2",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 327108,
+      "sha256": "c37b2b943dfdb1ed3d37bb4b2b3fe67f60d567e6a6af48557d8e6d9c574c50ac",
+      "width": 530,
+      "height": 405,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-2-1_pass_driving_test_get_license.png",
@@ -246,11 +307,12 @@
       "frame_number": 1,
       "korean_description": "운전면허 시험에 합격한다",
       "media_type": "image/png",
-      "file_size": 312725,
-      "sha256": "342f8648df8ec902288654017032ea1880c92b297fd88066bf9086fe682cdc78",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 291394,
+      "sha256": "cb189a3f250e8b6a76644c4d973881519c71509caa470ee07631fc700d6ad043",
+      "width": 528,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-2-2_drive_car_after_getting_license.png",
@@ -259,11 +321,12 @@
       "frame_number": 2,
       "korean_description": "면허를 따고 자동차를 운전한다",
       "media_type": "image/png",
-      "file_size": 348747,
-      "sha256": "43daed2082db07c6ca9927d005115445e2a2fd40897cc597f23d1852abffa868",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 325606,
+      "sha256": "b289344ed8392f1077554367c72d61a78727fa52ed97d4626ef47494ec063354",
+      "width": 530,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-2-3_car_accident_on_road.png",
@@ -276,7 +339,8 @@
       "sha256": "1a5602689016be4a021d56967a309fc637c86a153282229cc0b86bcd7cce2167",
       "width": 1376,
       "height": 1143,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-2-4_pay_expensive_repair_fee.png",
@@ -289,7 +353,8 @@
       "sha256": "07c3bb8d13e935ec9fabb33b17f8b2d15dcfa3630cbcb0717e082676a988a77c",
       "width": 1380,
       "height": 1140,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-3-1_neighbor_brings_oranges.png",
@@ -302,7 +367,8 @@
       "sha256": "7945d80146ec5f02c2e4a0c7a2adf550a2649ed5d258c2d313ba7cf69e699fcd",
       "width": 1380,
       "height": 1140,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-3-2_watermelon_is_missing.png",
@@ -311,11 +377,12 @@
       "frame_number": 2,
       "korean_description": "집에 있던 수박이 사라진다",
       "media_type": "image/png",
-      "file_size": 363514,
-      "sha256": "56cdfaff01de01ed84a34c1fb3d91fa517c4f3ef57329b2b5a93017086185243",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 334735,
+      "sha256": "101b04d470437f31595b5f32725b3a8d89afafc48a79f5b03e7bbd0673df21b8",
+      "width": 529,
+      "height": 396,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-3-3_mother_scolds_boy.png",
@@ -324,11 +391,12 @@
       "frame_number": 3,
       "korean_description": "엄마가 아이를 의심하고 혼낸다",
       "media_type": "image/png",
-      "file_size": 360104,
-      "sha256": "82f9b128d11de47fe1b3a82daa62aabc4005dd2b973f53cfcec5c6222502017a",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 325228,
+      "sha256": "88a241b9e7083fe512bd91e3b64ed09f147dbab95929c948df9fb2773c6ff8f8",
+      "width": 526,
+      "height": 380,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-3-4_dog_ate_the_watermelon.png",
@@ -337,11 +405,12 @@
       "frame_number": 4,
       "korean_description": "사실 강아지가 수박을 먹었다",
       "media_type": "image/png",
-      "file_size": 370811,
-      "sha256": "1b88e8e61c8b77c0394c42b919f2d4b85603d7102ae838968a7ea7dd9d2bc9c4",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 338105,
+      "sha256": "1ef480fa7d87838c3a274cd433f3f2cb9cc275bcc4a8dae1448b260ca4454a0d",
+      "width": 530,
+      "height": 380,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-4-1_mother_gives_money_for_apples.png",
@@ -350,11 +419,12 @@
       "frame_number": 1,
       "korean_description": "사과를 사오라고 돈을 준다",
       "media_type": "image/png",
-      "file_size": 350389,
-      "sha256": "218f335d6969114bd73e9969bb909fb60a98a12b840aede2c1d455003a47bcdb",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 325301,
+      "sha256": "63304aea869954cecc59d707322e24a56408246b4ca1bfb04b0c61300977cd49",
+      "width": 528,
+      "height": 405,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-4-2_buy_three_apples_at_market.png",
@@ -363,11 +433,12 @@
       "frame_number": 2,
       "korean_description": "시장/가게에서 사과를 산다",
       "media_type": "image/png",
-      "file_size": 373857,
-      "sha256": "4b5c8a17ab795c52c166c08e4b178f304d253b07b455f9a3fae0564c9c02ec5d",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 349551,
+      "sha256": "9799204746924afdb2e7c7aaf80ae5762cb47eb3c37d6a530a8a0b5f5e4e963b",
+      "width": 530,
+      "height": 405,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "봉지 속 사과를 3개로 수정; 그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-4-3_boy_gets_distracted_by_game.png",
@@ -380,7 +451,8 @@
       "sha256": "ee893d7c262012773abfaff02952de739a66db92bda10389a5452076b0d6aef6",
       "width": 1380,
       "height": 1140,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-4-4_leave_apples_on_bench.png",
@@ -389,11 +461,12 @@
       "frame_number": 4,
       "korean_description": "벤치에 사과를 두고 떠난다",
       "media_type": "image/png",
-      "file_size": 395573,
-      "sha256": "7a189030472c84458e1fb387b8b17165d66a2636ca1caae6fb9aa92bc1cecfdb",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 365447,
+      "sha256": "95998cb1ab37660d17d7f2793450b500f776a1ea87749519dbcb7d978cfe4e94",
+      "width": 530,
+      "height": 396,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-5-1_take_a_taxi.png",
@@ -402,11 +475,12 @@
       "frame_number": 1,
       "korean_description": "택시를 탄다",
       "media_type": "image/png",
-      "file_size": 357263,
-      "sha256": "cb6d150d9ad5ee2b53c175d5c74c344d9ee38721c01f63b11d391cf689907b7e",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 330748,
+      "sha256": "fbb4799a551b8126854d5a4a89f0ea46881358208302b69a03be87e5068931de",
+      "width": 528,
+      "height": 395,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "승객을 뒷좌석으로 옮기고 기사 추가; 그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-5-2_realize_phone_left_in_taxi.png",
@@ -415,11 +489,12 @@
       "frame_number": 2,
       "korean_description": "택시에 휴대전화를 두고 내린 걸 알게 된다",
       "media_type": "image/png",
-      "file_size": 381789,
-      "sha256": "39097d22a04177bdbd1d4060ab73d73634d61fa7285854ea755bf361b69a2f7e",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 351591,
+      "sha256": "c9b9bab20f5ab0e73e63b87e3d1c1b3c40a033c762c7963cd1fe0235139877f7",
+      "width": 530,
+      "height": 395,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-5-3_call_taxi_driver_about_phone.png",
@@ -428,11 +503,12 @@
       "frame_number": 3,
       "korean_description": "택시기사에게 휴대전화 분실 연락을 한다",
       "media_type": "image/png",
-      "file_size": 372757,
-      "sha256": "90633402eef2043db24e796b82ac902f25cf3aec556738619333419f8f27caab",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 359688,
+      "sha256": "731c8fd3ccdf892ee0cf6593245fd1826902bd72c2827e1cb220c29cf8da1d7d",
+      "width": 528,
+      "height": 435,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-5-4_get_phone_back_and_say_thanks.png",
@@ -441,11 +517,12 @@
       "frame_number": 4,
       "korean_description": "휴대전화를 돌려받고 감사한다",
       "media_type": "image/png",
-      "file_size": 368450,
-      "sha256": "e3e14f8594126e53937c693a253d02169a2a4ec28609e3ed7ab74ef82214ced4",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 356649,
+      "sha256": "da37e4c830dd162f63b24e5659d18b06d010e636ef7bda32b954b689a24e492e",
+      "width": 529,
+      "height": 436,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-6-1_two_friends_walk_together.png",
@@ -454,11 +531,12 @@
       "frame_number": 1,
       "korean_description": "두 친구가 함께 걷는다",
       "media_type": "image/png",
-      "file_size": 379430,
-      "sha256": "860a43ffe539f948bc810fb908d3f32530620872100dfb5ba540b1c4ea6ebfb7",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 348750,
+      "sha256": "f853a5f01808796402c278d1f4fad476e5c3f5cd431d5234c2ebc2ce05dfd131",
+      "width": 528,
+      "height": 392,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-6-2_suddenly_it_starts_raining.png",
@@ -467,11 +545,12 @@
       "frame_number": 2,
       "korean_description": "갑자기 비가 온다",
       "media_type": "image/png",
-      "file_size": 382192,
-      "sha256": "05c380b30de3ffe736406fed94086cb2a9692b9ca2209222436fe5e18b890bb4",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 350507,
+      "sha256": "1f95e076ce15bfd837b0109acde2139f5adefb290fe06a91f8d44fde1f0f91d8",
+      "width": 529,
+      "height": 391,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-6-3_one_friend_has_umbrella.png",
@@ -480,11 +559,12 @@
       "frame_number": 3,
       "korean_description": "한 친구만 우산을 가지고 있다",
       "media_type": "image/png",
-      "file_size": 387578,
-      "sha256": "63d37f2376bb55b49b192b909afe12e65d81b8d60282259b1051f91efbb7b75a",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 354974,
+      "sha256": "fd0a7a4594bb9c5f60721aeae2a23603699020834c1bf008e2b54f01f728310a",
+      "width": 528,
+      "height": 387,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-6-4_share_umbrella_and_go_home.png",
@@ -493,11 +573,12 @@
       "frame_number": 4,
       "korean_description": "우산을 함께 쓰고 돌아간다",
       "media_type": "image/png",
-      "file_size": 375703,
-      "sha256": "8fcfb0dde2fa86a4ac09d87b8925366303773dea9415463395207a68695b091f",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 344018,
+      "sha256": "0e0b730e6dd7140074f608469abbea60e6adc6749bacccdbbe24f7d2a9131911",
+      "width": 529,
+      "height": 387,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-7-1_prepare_surprise_birthday_party.png",
@@ -510,7 +591,8 @@
       "sha256": "7194d0a6cf70801113af4029ed21b9a6df98841668bda6ca4a82e21754b5ea54",
       "width": 1380,
       "height": 1140,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-7-2_birthday_girl_enters_dark_room.png",
@@ -519,11 +601,12 @@
       "frame_number": 2,
       "korean_description": "주인공이 어두운 방에 들어온다",
       "media_type": "image/png",
-      "file_size": 272696,
-      "sha256": "17f188891d415dc796d58b277792ccb371ad9d62272c05936ca44c0614952f6f",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 250466,
+      "sha256": "b7c8219ec5896c9ed51f866f0599a7b564743b244752ceaf7af9804c3944cc00",
+      "width": 526,
+      "height": 403,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-7-3_friends_shout_surprise.png",
@@ -532,11 +615,12 @@
       "frame_number": 3,
       "korean_description": "친구들이 서프라이즈를 외친다",
       "media_type": "image/png",
-      "file_size": 365655,
-      "sha256": "cd74f2b86be9c8eb980116b507c606e8cf0a892f640f49d167556d3dd1eb95c3",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 335494,
+      "sha256": "c159ffcf92eca9c2e32670e5fb8c07ffb14c8e1f7d137775d15c21006ed177ed",
+      "width": 527,
+      "height": 398,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-7-4_enjoy_birthday_party_together.png",
@@ -549,7 +633,8 @@
       "sha256": "a4c870b7124cd8e13fae3a398dd6fc18a9c6680f0757e97bd8730e262f83377a",
       "width": 1376,
       "height": 1143,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-8-1_oversleep_in_the_morning.png",
@@ -558,11 +643,12 @@
       "frame_number": 1,
       "korean_description": "아침에 늦잠을 잔다",
       "media_type": "image/png",
-      "file_size": 358777,
-      "sha256": "8dc6b66dbf2757d918225bc9a406a9c79107fd0ff8e3fe8e31e79ca7e7a541f2",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 325899,
+      "sha256": "72f3d5951798b7c833ec5dde6f3913ce491aa1589f9d5b97d62fa0350674b121",
+      "width": 527,
+      "height": 391,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-8-2_run_out_of_home_in_hurry.png",
@@ -575,7 +661,8 @@
       "sha256": "ecf41fcc246d3284143ad137bf43fe00e12a6b6688f5f75dc4f116f43edbb924",
       "width": 1381,
       "height": 1139,
-      "asset_provenance_kind": "generated_replacement"
+      "asset_provenance_kind": "generated_replacement",
+      "edit_note": ""
     },
     {
       "filename": "part7-8-3_miss_the_bus.png",
@@ -584,11 +671,12 @@
       "frame_number": 3,
       "korean_description": "버스를 놓친다",
       "media_type": "image/png",
-      "file_size": 372180,
-      "sha256": "6b311ccfe25ee9e72f3a574e2332e82afb3b05f04c7336b378806a3d26e22fd0",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 345608,
+      "sha256": "4089cd9a912eb2bbcd34c7ee21aa8e521dd64c7b3544b3624541bd966349a645",
+      "width": 527,
+      "height": 406,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-8-4_arrive_late_at_school.png",
@@ -597,11 +685,12 @@
       "frame_number": 4,
       "korean_description": "학교에 지각한다",
       "media_type": "image/png",
-      "file_size": 363532,
-      "sha256": "dfeed782482733fb251d90a1b9b6d2556b89bcef50da1b84dff7d47668dd1b08",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 339277,
+      "sha256": "79ff822fa33e669f1e6b735da331a268b63a2aa3fc4790cb4a90deb51d56ddc4",
+      "width": 529,
+      "height": 406,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "학교 시계를 8시 20분으로 수정; 그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-9-1_find_wallet_on_street.png",
@@ -610,11 +699,12 @@
       "frame_number": 1,
       "korean_description": "길에서 지갑을 발견한다",
       "media_type": "image/png",
-      "file_size": 377507,
-      "sha256": "3247f3af32e856c1636aae09483e018be7d287fa1bdcfa0a83ed7cd1aa94cef3",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 336140,
+      "sha256": "e659b30f85f349675490c7f8bd668a249132615b1d855b007c86c2d795b1a474",
+      "width": 527,
+      "height": 376,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-9-2_pick_up_wallet.png",
@@ -623,11 +713,12 @@
       "frame_number": 2,
       "korean_description": "지갑을 줍는다",
       "media_type": "image/png",
-      "file_size": 383848,
-      "sha256": "3f007d577ec0b058daeb8f0bf1cee6d0e48c84f6665ddd3c94a226ef9f0b6b53",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 343106,
+      "sha256": "62c9607509552200fe053943e6ac7591ac18305e017b7690e80079d13f954a97",
+      "width": 529,
+      "height": 376,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-9-3_take_wallet_to_police_station.png",
@@ -636,11 +727,12 @@
       "frame_number": 3,
       "korean_description": "지갑을 경찰서에 맡긴다",
       "media_type": "image/png",
-      "file_size": 337005,
-      "sha256": "084b62339c0b10a07f2ba457b85609b85f081125de872b9eb35681f3fdb5904d",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 306098,
+      "sha256": "db9b9c4cae730117d314cd6ddfbc1c8d4c2193e57bcca607582895d4cfc5667f",
+      "width": 527,
+      "height": 386,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-9-4_owner_gets_wallet_back.png",
@@ -649,11 +741,12 @@
       "frame_number": 4,
       "korean_description": "주인이 지갑을 되찾고 감사한다",
       "media_type": "image/png",
-      "file_size": 325718,
-      "sha256": "d72a10d7318f2042a43f2f042d064583e3a3fb4c0b4c7c5006e7c0264e85a7da",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 294704,
+      "sha256": "605221c0ce080119a1791d3b1f2ec25eca31291f2c406633effe00b469149e7a",
+      "width": 529,
+      "height": 386,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-10-1_order_noodles_at_restaurant.png",
@@ -662,11 +755,12 @@
       "frame_number": 1,
       "korean_description": "식당에서 국수를 주문한다",
       "media_type": "image/png",
-      "file_size": 368417,
-      "sha256": "2fb2b1dd1c77480ea7227958b6702aa948f520f51730c3aac9a8e6de10c6d668",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 344625,
+      "sha256": "f9454bc6cf9bd2fa51f5b03a92d847d6ffc47895da322149e7addb56a0f23561",
+      "width": 527,
+      "height": 407,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-10-2_wrong_food_is_served.png",
@@ -675,11 +769,12 @@
       "frame_number": 2,
       "korean_description": "주문과 다른 음식이 나온다",
       "media_type": "image/png",
-      "file_size": 364249,
-      "sha256": "8ed6a1b885bb463a29beaacb63edea64e63648b68bef6f35e9eed7808ac6e849",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 340349,
+      "sha256": "aefa8eb4926e63a867a6321150cde9209ef0d1fc1d1bb57e5fc5ab8bf2db8578",
+      "width": 528,
+      "height": 407,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-10-3_tell_staff_order_is_wrong.png",
@@ -688,11 +783,12 @@
       "frame_number": 3,
       "korean_description": "직원에게 잘못 나왔다고 말한다",
       "media_type": "image/png",
-      "file_size": 370548,
-      "sha256": "76253f80c3b103c90f736e0e12ff3b093fab03b360c9fa810783dc1f6c0562ef",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 346488,
+      "sha256": "5597a85344b0272d40760b84a1b0c1553021bff0576abbe91d37c61ab8d8f1fd",
+      "width": 527,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-10-4_receive_correct_bowl_of_noodles.png",
@@ -701,11 +797,12 @@
       "frame_number": 4,
       "korean_description": "제대로 된 국수를 다시 받는다",
       "media_type": "image/png",
-      "file_size": 378338,
-      "sha256": "44efa922790a9afc1e96f40616437ca94747fa60fae4f3dd5fe1033fffbc702c",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 353213,
+      "sha256": "72d915d60457b2ef3d4aae8a5868e0fd2806c3eacc0f90c2b8e535dee1e9f8b8",
+      "width": 528,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-11-1_family_prepares_for_trip.png",
@@ -714,11 +811,12 @@
       "frame_number": 1,
       "korean_description": "가족이 여행 준비를 한다",
       "media_type": "image/png",
-      "file_size": 397844,
-      "sha256": "32e30445ddd413f830569c42e40571528941e819e064779b27629e0331304a08",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 374327,
+      "sha256": "f6c2f1952634d28d8867370d70743fff777f69b12656a961e003dd78349a07cf",
+      "width": 527,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-11-2_family_arrives_at_airport.png",
@@ -727,11 +825,12 @@
       "frame_number": 2,
       "korean_description": "가족이 공항에 도착한다",
       "media_type": "image/png",
-      "file_size": 382054,
-      "sha256": "81e933168379a49820ece23eea14bf7ed2b261918ad13bc74bcab539466d7f6d",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 357519,
+      "sha256": "b771cffe05e47c2dc8f5d06ff382e1ab41b0d6801c3c1b88e6504441c620146a",
+      "width": 529,
+      "height": 408,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-11-3_discover_passport_left_at_home.png",
@@ -740,11 +839,12 @@
       "frame_number": 3,
       "korean_description": "여권을 집에 두고 온 것을 발견한다",
       "media_type": "image/png",
-      "file_size": 373896,
-      "sha256": "81ac55d14d5df704237b68d1606dd88b49cead7fa8c8c39203aee09bfbf26514",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 354986,
+      "sha256": "34f7d887c42aa3abcc1f2ccfb5ac15d89b471ce369641be4e70e456979815416",
+      "width": 525,
+      "height": 411,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-11-4_return_home_sadly.png",
@@ -753,11 +853,12 @@
       "frame_number": 4,
       "korean_description": "결국 다시 집으로 돌아간다",
       "media_type": "image/png",
-      "file_size": 394235,
-      "sha256": "ecd3c333c201a022713f77ba1a193df642d6892c17673a38e962613ca3e70c19",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 373268,
+      "sha256": "6f675049c629104c0364b3a9101da70fa68e8e2069f516c54d8199442fb48e40",
+      "width": 524,
+      "height": 411,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-12-1_find_injured_dog.png",
@@ -766,11 +867,12 @@
       "frame_number": 1,
       "korean_description": "길에서 다친 강아지를 발견한다",
       "media_type": "image/png",
-      "file_size": 402659,
-      "sha256": "d7ac22cbea0604728695934b22d951780b970d7fe574068ecc2995382f19c7b6",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 369162,
+      "sha256": "058332c493ee76f41de8bdcc9f8e1cd9d1f4bd4b8a93f68f693ee4ebfb56db1c",
+      "width": 525,
+      "height": 382,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "병원에 가기 전 장면의 붕대를 상처로 수정; 그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-12-2_take_dog_to_vet.png",
@@ -779,11 +881,12 @@
       "frame_number": 2,
       "korean_description": "강아지를 동물병원에 데려간다",
       "media_type": "image/png",
-      "file_size": 357105,
-      "sha256": "5ebc8e2bc45e2eacf0412e5700d06091326517c99eabfc40ed1c8696198f8177",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 329605,
+      "sha256": "2aeb0c958a3a2717e4954044d1407458bbcd4c49735644293b002213a7b855a6",
+      "width": 524,
+      "height": 382,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-12-3_make_lost_dog_poster_and_call_owner.png",
@@ -792,11 +895,12 @@
       "frame_number": 3,
       "korean_description": "전단지와 전화로 주인을 찾는다",
       "media_type": "image/png",
-      "file_size": 353975,
-      "sha256": "7ff8eef148ae30549c610bc1fba0357b417f7d5e837cf808ae1530f6aa384c8f",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 323345,
+      "sha256": "b0e1f77a998dddbe07cff6652bd6d89d87e9b4ee90bbc1adacd9773fdfada1b5",
+      "width": 525,
+      "height": 371,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     },
     {
       "filename": "part7-12-4_reunite_dog_with_owner.png",
@@ -805,22 +909,23 @@
       "frame_number": 4,
       "korean_description": "강아지가 주인과 다시 만난다",
       "media_type": "image/png",
-      "file_size": 380478,
-      "sha256": "035a2042161d9b032ead8f91e4f90e0a47d0f0905c2d176529038b9a7cfecccf",
-      "width": 538,
-      "height": 444,
-      "asset_provenance_kind": "named_bundle_asset"
+      "file_size": 348015,
+      "sha256": "f54af02f9e9eb18ff0fb01b0f31491abaa9be8ee8d3e017c8f092270d3a2c2d2",
+      "width": 524,
+      "height": 371,
+      "asset_provenance_kind": "named_bundle_asset",
+      "edit_note": "그림 밖 번호·여백·테두리 제거"
     }
   ],
   "generated_files": {
-    "README.md": "dceead313de8bde31db41e0eb8b010320214a6e6714316d9c05fbba03da4379e",
+    "README.md": "754c074da981dae0fb5cd3e3cf9b89948669a3361ee7b6915578a1ffc61afcca",
     "README.txt": "2c481acdfef7f9b2c030c00fc348e1a73280663559a6234681c7d5c0f92902e0",
     "image_name_list.csv": "7e3aeae31c2ee070addad9c97dd17dc3d74914877d0a06c72bf37a756c0d00ba",
     "part2-10_height_180_162_laptop_3kg_suitcase_15kg.png": "369e857120f4fb1c01150585dbd47574a6b2ccdb9bb9c00eff43a71143879efd",
     "part2-11_clothes_rack_pants_shoes_scarf.png": "fa2926d1d6826bf5844eca8e219fdcaf41452ae766bdd9661bae122306dff363",
-    "part2-12_cafe_menu_balloons_umbrella_rain.png": "9491193340c944e5344fd57ced0da5f57d56cd03cdb77953becc9c531b17c3c6",
+    "part2-12_cafe_menu_balloons_umbrella_rain.png": "abb2773f94c835b2ceebaf44b5d2c59e6d272a0a7e1caf7d68e8d40345ccf68d",
     "part2-1_park_running_bench_cat_clock.png": "99317b0c9939470fd700fa8670ce0c3fbc550b61ee188cec7edda01f5ff73004",
-    "part2-2_weather_rainy_8c_vs_sunny.png": "721ccf6f5f14cb4c8e63beda951e3eb9d6650014d8616011de0c8df7364e6425",
+    "part2-2_weather_rainy_8c_vs_sunny.png": "0e4b17f277320ec1628c1d1ec3bb94a01386acb8b2df345130e818ebf236fa3e",
     "part2-3_fruit_market_scale_2kg_grapes_5yuan.png": "cde25a5c130a3fdce2e7f4deb6b975ec2f09b54c363a7ccd232424c1213df9e8",
     "part2-4_bakery_bread_magazine_watch_prices.png": "922b9f669c33a769c92b8d38eb6fcd8405086b46de7db427e9cc89a4b2c2f968",
     "part2-5_city_bus_subway_hospital_school_home.png": "8c18ba06e82cf73c5b64999670bc8ff050d337baaefcafb2f95053720bde033d",
@@ -828,54 +933,54 @@
     "part2-7_copy_machine_papers_room503_clock.png": "8ce1cdf5e50ab4d3c50552f487a9067c0f5c1febbffdc9243c39727aae7ce0fb",
     "part2-8_library_reading_scale_swim_ring.png": "0b41a3337280b5fae9d6a1c9df590727c7c0f6d0f451866a873e4b2fb89fc2a3",
     "part2-9_bus5211_room103_hospital503_clock.png": "fde58b8514ca2170cebf5d140cac615066a452c604aeb4fd701a477a23409241",
-    "part7-1-1_buy_new_pink_dress.png": "2cf6ca5c8677431d4f5f6599e53f47df00cf7e0b3ebed04dcf8e628585ba71bb",
-    "part7-1-2_show_new_dress_to_friend.png": "1420bd636c4be6830a2d3d4c250f47c8fb76b26a58a33ed1f2865425848f542f",
-    "part7-1-3_spill_drink_on_dress.png": "3cca6a3e5854a67749e81e07e40b923470755382ea03e84f5aa15e5205a7170e",
-    "part7-1-4_wash_stained_dress.png": "9a50ae8520305e065c857365c572a734c8ab0eaf3182942a21d936b2751ed2d2",
-    "part7-10-1_order_noodles_at_restaurant.png": "2fb2b1dd1c77480ea7227958b6702aa948f520f51730c3aac9a8e6de10c6d668",
-    "part7-10-2_wrong_food_is_served.png": "8ed6a1b885bb463a29beaacb63edea64e63648b68bef6f35e9eed7808ac6e849",
-    "part7-10-3_tell_staff_order_is_wrong.png": "76253f80c3b103c90f736e0e12ff3b093fab03b360c9fa810783dc1f6c0562ef",
-    "part7-10-4_receive_correct_bowl_of_noodles.png": "44efa922790a9afc1e96f40616437ca94747fa60fae4f3dd5fe1033fffbc702c",
-    "part7-11-1_family_prepares_for_trip.png": "32e30445ddd413f830569c42e40571528941e819e064779b27629e0331304a08",
-    "part7-11-2_family_arrives_at_airport.png": "81e933168379a49820ece23eea14bf7ed2b261918ad13bc74bcab539466d7f6d",
-    "part7-11-3_discover_passport_left_at_home.png": "81ac55d14d5df704237b68d1606dd88b49cead7fa8c8c39203aee09bfbf26514",
-    "part7-11-4_return_home_sadly.png": "ecd3c333c201a022713f77ba1a193df642d6892c17673a38e962613ca3e70c19",
-    "part7-12-1_find_injured_dog.png": "d7ac22cbea0604728695934b22d951780b970d7fe574068ecc2995382f19c7b6",
-    "part7-12-2_take_dog_to_vet.png": "5ebc8e2bc45e2eacf0412e5700d06091326517c99eabfc40ed1c8696198f8177",
-    "part7-12-3_make_lost_dog_poster_and_call_owner.png": "7ff8eef148ae30549c610bc1fba0357b417f7d5e837cf808ae1530f6aa384c8f",
-    "part7-12-4_reunite_dog_with_owner.png": "035a2042161d9b032ead8f91e4f90e0a47d0f0905c2d176529038b9a7cfecccf",
-    "part7-2-1_pass_driving_test_get_license.png": "342f8648df8ec902288654017032ea1880c92b297fd88066bf9086fe682cdc78",
-    "part7-2-2_drive_car_after_getting_license.png": "43daed2082db07c6ca9927d005115445e2a2fd40897cc597f23d1852abffa868",
+    "part7-1-1_buy_new_pink_dress.png": "7d9c2e121b8851502cbf48a7809285da550c040a62d824e55829f7bd15022091",
+    "part7-1-2_show_new_dress_to_friend.png": "94f8955614f74bbd0dada7ea386a06839982e47f5817031d04ff0f325145c4d1",
+    "part7-1-3_spill_drink_on_dress.png": "a6ca531eef72320a2b03924458b43e2c527cf43efdec3269de460c5ad5309aad",
+    "part7-1-4_wash_stained_dress.png": "c37b2b943dfdb1ed3d37bb4b2b3fe67f60d567e6a6af48557d8e6d9c574c50ac",
+    "part7-10-1_order_noodles_at_restaurant.png": "f9454bc6cf9bd2fa51f5b03a92d847d6ffc47895da322149e7addb56a0f23561",
+    "part7-10-2_wrong_food_is_served.png": "aefa8eb4926e63a867a6321150cde9209ef0d1fc1d1bb57e5fc5ab8bf2db8578",
+    "part7-10-3_tell_staff_order_is_wrong.png": "5597a85344b0272d40760b84a1b0c1553021bff0576abbe91d37c61ab8d8f1fd",
+    "part7-10-4_receive_correct_bowl_of_noodles.png": "72d915d60457b2ef3d4aae8a5868e0fd2806c3eacc0f90c2b8e535dee1e9f8b8",
+    "part7-11-1_family_prepares_for_trip.png": "f6c2f1952634d28d8867370d70743fff777f69b12656a961e003dd78349a07cf",
+    "part7-11-2_family_arrives_at_airport.png": "b771cffe05e47c2dc8f5d06ff382e1ab41b0d6801c3c1b88e6504441c620146a",
+    "part7-11-3_discover_passport_left_at_home.png": "34f7d887c42aa3abcc1f2ccfb5ac15d89b471ce369641be4e70e456979815416",
+    "part7-11-4_return_home_sadly.png": "6f675049c629104c0364b3a9101da70fa68e8e2069f516c54d8199442fb48e40",
+    "part7-12-1_find_injured_dog.png": "058332c493ee76f41de8bdcc9f8e1cd9d1f4bd4b8a93f68f693ee4ebfb56db1c",
+    "part7-12-2_take_dog_to_vet.png": "2aeb0c958a3a2717e4954044d1407458bbcd4c49735644293b002213a7b855a6",
+    "part7-12-3_make_lost_dog_poster_and_call_owner.png": "b0e1f77a998dddbe07cff6652bd6d89d87e9b4ee90bbc1adacd9773fdfada1b5",
+    "part7-12-4_reunite_dog_with_owner.png": "f54af02f9e9eb18ff0fb01b0f31491abaa9be8ee8d3e017c8f092270d3a2c2d2",
+    "part7-2-1_pass_driving_test_get_license.png": "cb189a3f250e8b6a76644c4d973881519c71509caa470ee07631fc700d6ad043",
+    "part7-2-2_drive_car_after_getting_license.png": "b289344ed8392f1077554367c72d61a78727fa52ed97d4626ef47494ec063354",
     "part7-2-3_car_accident_on_road.png": "1a5602689016be4a021d56967a309fc637c86a153282229cc0b86bcd7cce2167",
     "part7-2-4_pay_expensive_repair_fee.png": "07c3bb8d13e935ec9fabb33b17f8b2d15dcfa3630cbcb0717e082676a988a77c",
     "part7-3-1_neighbor_brings_oranges.png": "7945d80146ec5f02c2e4a0c7a2adf550a2649ed5d258c2d313ba7cf69e699fcd",
-    "part7-3-2_watermelon_is_missing.png": "56cdfaff01de01ed84a34c1fb3d91fa517c4f3ef57329b2b5a93017086185243",
-    "part7-3-3_mother_scolds_boy.png": "82f9b128d11de47fe1b3a82daa62aabc4005dd2b973f53cfcec5c6222502017a",
-    "part7-3-4_dog_ate_the_watermelon.png": "1b88e8e61c8b77c0394c42b919f2d4b85603d7102ae838968a7ea7dd9d2bc9c4",
-    "part7-4-1_mother_gives_money_for_apples.png": "218f335d6969114bd73e9969bb909fb60a98a12b840aede2c1d455003a47bcdb",
-    "part7-4-2_buy_three_apples_at_market.png": "4b5c8a17ab795c52c166c08e4b178f304d253b07b455f9a3fae0564c9c02ec5d",
+    "part7-3-2_watermelon_is_missing.png": "101b04d470437f31595b5f32725b3a8d89afafc48a79f5b03e7bbd0673df21b8",
+    "part7-3-3_mother_scolds_boy.png": "88a241b9e7083fe512bd91e3b64ed09f147dbab95929c948df9fb2773c6ff8f8",
+    "part7-3-4_dog_ate_the_watermelon.png": "1ef480fa7d87838c3a274cd433f3f2cb9cc275bcc4a8dae1448b260ca4454a0d",
+    "part7-4-1_mother_gives_money_for_apples.png": "63304aea869954cecc59d707322e24a56408246b4ca1bfb04b0c61300977cd49",
+    "part7-4-2_buy_three_apples_at_market.png": "9799204746924afdb2e7c7aaf80ae5762cb47eb3c37d6a530a8a0b5f5e4e963b",
     "part7-4-3_boy_gets_distracted_by_game.png": "ee893d7c262012773abfaff02952de739a66db92bda10389a5452076b0d6aef6",
-    "part7-4-4_leave_apples_on_bench.png": "7a189030472c84458e1fb387b8b17165d66a2636ca1caae6fb9aa92bc1cecfdb",
-    "part7-5-1_take_a_taxi.png": "cb6d150d9ad5ee2b53c175d5c74c344d9ee38721c01f63b11d391cf689907b7e",
-    "part7-5-2_realize_phone_left_in_taxi.png": "39097d22a04177bdbd1d4060ab73d73634d61fa7285854ea755bf361b69a2f7e",
-    "part7-5-3_call_taxi_driver_about_phone.png": "90633402eef2043db24e796b82ac902f25cf3aec556738619333419f8f27caab",
-    "part7-5-4_get_phone_back_and_say_thanks.png": "e3e14f8594126e53937c693a253d02169a2a4ec28609e3ed7ab74ef82214ced4",
-    "part7-6-1_two_friends_walk_together.png": "860a43ffe539f948bc810fb908d3f32530620872100dfb5ba540b1c4ea6ebfb7",
-    "part7-6-2_suddenly_it_starts_raining.png": "05c380b30de3ffe736406fed94086cb2a9692b9ca2209222436fe5e18b890bb4",
-    "part7-6-3_one_friend_has_umbrella.png": "63d37f2376bb55b49b192b909afe12e65d81b8d60282259b1051f91efbb7b75a",
-    "part7-6-4_share_umbrella_and_go_home.png": "8fcfb0dde2fa86a4ac09d87b8925366303773dea9415463395207a68695b091f",
+    "part7-4-4_leave_apples_on_bench.png": "95998cb1ab37660d17d7f2793450b500f776a1ea87749519dbcb7d978cfe4e94",
+    "part7-5-1_take_a_taxi.png": "fbb4799a551b8126854d5a4a89f0ea46881358208302b69a03be87e5068931de",
+    "part7-5-2_realize_phone_left_in_taxi.png": "c9b9bab20f5ab0e73e63b87e3d1c1b3c40a033c762c7963cd1fe0235139877f7",
+    "part7-5-3_call_taxi_driver_about_phone.png": "731c8fd3ccdf892ee0cf6593245fd1826902bd72c2827e1cb220c29cf8da1d7d",
+    "part7-5-4_get_phone_back_and_say_thanks.png": "da37e4c830dd162f63b24e5659d18b06d010e636ef7bda32b954b689a24e492e",
+    "part7-6-1_two_friends_walk_together.png": "f853a5f01808796402c278d1f4fad476e5c3f5cd431d5234c2ebc2ce05dfd131",
+    "part7-6-2_suddenly_it_starts_raining.png": "1f95e076ce15bfd837b0109acde2139f5adefb290fe06a91f8d44fde1f0f91d8",
+    "part7-6-3_one_friend_has_umbrella.png": "fd0a7a4594bb9c5f60721aeae2a23603699020834c1bf008e2b54f01f728310a",
+    "part7-6-4_share_umbrella_and_go_home.png": "0e0b730e6dd7140074f608469abbea60e6adc6749bacccdbbe24f7d2a9131911",
     "part7-7-1_prepare_surprise_birthday_party.png": "7194d0a6cf70801113af4029ed21b9a6df98841668bda6ca4a82e21754b5ea54",
-    "part7-7-2_birthday_girl_enters_dark_room.png": "17f188891d415dc796d58b277792ccb371ad9d62272c05936ca44c0614952f6f",
-    "part7-7-3_friends_shout_surprise.png": "cd74f2b86be9c8eb980116b507c606e8cf0a892f640f49d167556d3dd1eb95c3",
+    "part7-7-2_birthday_girl_enters_dark_room.png": "b7c8219ec5896c9ed51f866f0599a7b564743b244752ceaf7af9804c3944cc00",
+    "part7-7-3_friends_shout_surprise.png": "c159ffcf92eca9c2e32670e5fb8c07ffb14c8e1f7d137775d15c21006ed177ed",
     "part7-7-4_enjoy_birthday_party_together.png": "a4c870b7124cd8e13fae3a398dd6fc18a9c6680f0757e97bd8730e262f83377a",
-    "part7-8-1_oversleep_in_the_morning.png": "8dc6b66dbf2757d918225bc9a406a9c79107fd0ff8e3fe8e31e79ca7e7a541f2",
+    "part7-8-1_oversleep_in_the_morning.png": "72f3d5951798b7c833ec5dde6f3913ce491aa1589f9d5b97d62fa0350674b121",
     "part7-8-2_run_out_of_home_in_hurry.png": "ecf41fcc246d3284143ad137bf43fe00e12a6b6688f5f75dc4f116f43edbb924",
-    "part7-8-3_miss_the_bus.png": "6b311ccfe25ee9e72f3a574e2332e82afb3b05f04c7336b378806a3d26e22fd0",
-    "part7-8-4_arrive_late_at_school.png": "dfeed782482733fb251d90a1b9b6d2556b89bcef50da1b84dff7d47668dd1b08",
-    "part7-9-1_find_wallet_on_street.png": "3247f3af32e856c1636aae09483e018be7d287fa1bdcfa0a83ed7cd1aa94cef3",
-    "part7-9-2_pick_up_wallet.png": "3f007d577ec0b058daeb8f0bf1cee6d0e48c84f6665ddd3c94a226ef9f0b6b53",
-    "part7-9-3_take_wallet_to_police_station.png": "084b62339c0b10a07f2ba457b85609b85f081125de872b9eb35681f3fdb5904d",
-    "part7-9-4_owner_gets_wallet_back.png": "d72a10d7318f2042a43f2f042d064583e3a3fb4c0b4c7c5006e7c0264e85a7da"
+    "part7-8-3_miss_the_bus.png": "4089cd9a912eb2bbcd34c7ee21aa8e521dd64c7b3544b3624541bd966349a645",
+    "part7-8-4_arrive_late_at_school.png": "79ff822fa33e669f1e6b735da331a268b63a2aa3fc4790cb4a90deb51d56ddc4",
+    "part7-9-1_find_wallet_on_street.png": "e659b30f85f349675490c7f8bd668a249132615b1d855b007c86c2d795b1a474",
+    "part7-9-2_pick_up_wallet.png": "62c9607509552200fe053943e6ac7591ac18305e017b7690e80079d13f954a97",
+    "part7-9-3_take_wallet_to_police_station.png": "db9b9c4cae730117d314cd6ddfbc1c8d4c2193e57bcca607582895d4cfc5667f",
+    "part7-9-4_owner_gets_wallet_back.png": "605221c0ce080119a1791d3b1f2ec25eca31291f2c406633effe00b469149e7a"
   },
   "validation": {
     "archive_paths_safe": true,

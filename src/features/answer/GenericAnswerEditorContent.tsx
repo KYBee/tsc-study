@@ -5,6 +5,7 @@ import { createNavigationContext, type SafeReturnPath } from '../../app/navigati
 import { EmptyState } from '../../components/EmptyState'
 import { LanguageBlock } from '../../components/LanguageBlock'
 import { StatusBadge } from '../../components/StatusBadge'
+import { isLectureQuestion } from '../../data/lectureReview'
 import type {
   InputLanguage,
   Question,
@@ -225,7 +226,9 @@ export function GenericAnswerEditorContent({
           ← 문제로 돌아가기
         </Link>
         <div className="badge-row">
-          <StatusBadge status="development_fixture" />
+          <StatusBadge
+              status={isLectureQuestion(question) ? 'lecture_material' : 'development_fixture'}
+            />
           <StatusBadge status="raw" />
         </div>
         <p className="eyebrow">PART {question.part} · {question.question_id}</p>
