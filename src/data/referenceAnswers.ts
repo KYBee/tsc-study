@@ -1,5 +1,6 @@
 import { z } from 'zod'
 
+import lectureReferenceAnswersJson from '../../data/working/lecture-review-v1/reference-answers.json'
 import referenceAnswersJson from '../../data/working/reference-answers-v1/reference-answers.json'
 
 // Reference answers are written inside this project and have not been reviewed
@@ -68,7 +69,10 @@ export function loadReferenceAnswers(): ReferenceAnswer[] {
 function referenceAnswerIndex() {
   if (!cachedIndex) {
     cachedIndex = new Map(
-      parseReferenceAnswers(referenceAnswersJson).map((answer) => [
+      parseReferenceAnswers([
+        ...referenceAnswersJson,
+        ...lectureReferenceAnswersJson,
+      ]).map((answer) => [
         `${answer.target_type}:${answer.target_id}`,
         answer,
       ]),

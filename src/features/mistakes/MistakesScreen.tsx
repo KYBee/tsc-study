@@ -6,6 +6,7 @@ import { EmptyState } from '../../components/EmptyState'
 import { ErrorState } from '../../components/ErrorState'
 import { LoadingState } from '../../components/LoadingState'
 import { StatusBadge } from '../../components/StatusBadge'
+import { LectureMistakes } from './LectureMistakes'
 
 export function MistakesScreen() {
   const { userRepository } = useAppDependencies()
@@ -45,8 +46,12 @@ export function MistakesScreen() {
       <header className="page-header">
         <p className="eyebrow">MISTAKE NOTE</p>
         <h1>실수 노트</h1>
-        <p>교정한 답변을 승인해 저장하면서 생긴 개인 오류만 표시합니다.</p>
+        <p>강의에서 자주 교정된 표현과 내 답변에서 생긴 오류를 나눠서 봅니다.</p>
       </header>
+
+      {data.length === 0 && <LectureMistakes />}
+
+      <h2>내 실수</h2>
 
       {data.length === 0 ? (
         <EmptyState
@@ -112,6 +117,8 @@ export function MistakesScreen() {
           ))}
         </ul>
       )}
+
+      {data.length > 0 && <LectureMistakes />}
     </div>
   )
 }

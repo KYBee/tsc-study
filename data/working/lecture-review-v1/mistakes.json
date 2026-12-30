@@ -1,0 +1,403 @@
+[
+  {
+    "lecture_mistake_id": "lm-001",
+    "category": "비교",
+    "wrong_zh": "哥哥比弟弟很高。",
+    "correct_zh": "哥哥比弟弟更高。",
+    "correct_pinyin": "gē ge bǐ dì di gèng gāo 。",
+    "correct_ko": "형은 남동생보다 더 키가 큽니다.",
+    "reason": "比 비교문에는 很을 쓰지 않고 更을 씁니다. “B만큼 ~하지 않다”는 A没有B+형용사로 말합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "강의 자료에 더해 기존 강의 분석의 교정 후보와 대조함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-001-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-002",
+    "category": "비교",
+    "wrong_zh": "医院比学校更很高。",
+    "correct_zh": "医院比学校更高。",
+    "correct_pinyin": "yī yuàn bǐ xué xiào gèng gāo 。",
+    "correct_ko": "병원이 학교보다 더 높습니다.",
+    "reason": "更과 很을 함께 쓰지 않습니다. 비교할 때는 更 하나만 남깁니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-002-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-003",
+    "category": "시간·횟수",
+    "wrong_zh": "我十年工作了。",
+    "correct_zh": "我工作十年了。",
+    "correct_pinyin": "wǒ gōng zuò shí nián le 。",
+    "correct_ko": "저는 일한 지 십 년이 되었습니다.",
+    "reason": "얼마 동안 했는지는 동사 뒤에 둡니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문 숫자 표기 10을 한자로 바꿈.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-003-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-004",
+    "category": "시간·횟수",
+    "wrong_zh": "我一般周末两个次运动。",
+    "correct_zh": "我一般周末运动两次。",
+    "correct_pinyin": "wǒ yì bān zhōu mò yùn dòng liǎng cì 。",
+    "correct_ko": "저는 보통 주말에 두 번 운동합니다.",
+    "reason": "횟수는 两个次가 아니라 两次이고, 동사 뒤에 둡니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-004-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-005",
+    "category": "시간·횟수",
+    "wrong_zh": "一个小时半",
+    "correct_zh": "一个半小时",
+    "correct_pinyin": "yí gè bàn xiǎo shí",
+    "correct_ko": "한 시간 반",
+    "reason": "“반”은 个 바로 뒤에 넣어 一个半小时라고 합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-005-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-006",
+    "category": "시간·횟수",
+    "wrong_zh": "我一般起床早上七点。",
+    "correct_zh": "我一般早上七点起床。",
+    "correct_pinyin": "wǒ yì bān zǎo shang qī diǎn qǐ chuáng 。",
+    "correct_ko": "저는 보통 아침 일곱 시에 일어납니다.",
+    "reason": "언제 하는지는 동사 앞에 둡니다. 시간의 길이(동사 뒤)와 반대입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "영상 음성과 강사의 어순 설명을 바탕으로 문장을 정리함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-006-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-007",
+    "category": "是…的",
+    "wrong_zh": "我二零零一年进公司了。",
+    "correct_zh": "我是二零零一年进公司的。",
+    "correct_pinyin": "wǒ shì èr líng líng yī nián jìn gōng sī de 。",
+    "correct_ko": "저는 이천일 년에 입사했습니다.",
+    "reason": "이미 일어난 일의 시간·장소·방법을 강조할 때는 是…的를 씁니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문 숫자 표기 2001을 한자로 바꿈.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-007-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-008",
+    "category": "전치사 어순",
+    "wrong_zh": "我现在住在我的爱人。",
+    "correct_zh": "我现在跟我的爱人住在一起。",
+    "correct_pinyin": "wǒ xiàn zài gēn wǒ de ài rén zhù zài yì qǐ 。",
+    "correct_ko": "저는 지금 배우자와 함께 살고 있습니다.",
+    "reason": "“~와 함께”는 跟+사람을 동사 앞에 두고 住在一起로 끝냅니다. 住在 뒤에는 장소가 옵니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문에 이어지는 가족 구성원은 줄임.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-008-01",
+      "sr-lecture-lm-008-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-009",
+    "category": "전치사 어순",
+    "wrong_zh": "我常常打电话和朋友们。",
+    "correct_zh": "我常常和朋友们打电话。",
+    "correct_pinyin": "wǒ cháng cháng hé péng you men dǎ diàn huà 。",
+    "correct_ko": "저는 자주 친구들과 통화합니다.",
+    "reason": "和·跟+사람은 동사 앞에 둡니다. 跟上司沟通도 같은 구조입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "틀린 문장은 영상 음성, 고친 문장은 PDF에서 확인함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-009-01",
+      "sr-lecture-lm-009-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-010",
+    "category": "전치사 어순",
+    "wrong_zh": "我很感兴趣中国电影。",
+    "correct_zh": "我对中国电影很感兴趣。",
+    "correct_pinyin": "wǒ duì zhōng guó diàn yǐng hěn gǎn xìng qù 。",
+    "correct_ko": "저는 중국 영화에 관심이 많습니다.",
+    "reason": "“~에 관심이 있다”는 对…感兴趣입니다. 대상을 뒤에 붙이지 않습니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "강의 교정문은 中国文化로 바꿔 말했으나 비교하기 쉽게 원래 목적어를 유지함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-010-01",
+      "sr-lecture-lm-010-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-011",
+    "category": "전치사 어순",
+    "wrong_zh": "我跟外国职员常常开会。",
+    "correct_zh": "我常常跟外国职员开会。",
+    "correct_pinyin": "wǒ cháng cháng gēn wài guó zhí yuán kāi huì 。",
+    "correct_ko": "저는 자주 외국인 직원들과 회의합니다.",
+    "reason": "常常 같은 빈도 부사는 跟 전치사구보다 앞에 둡니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "틀린 어순은 영상의 강사 설명에서 확인함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-011-01",
+      "sr-lecture-lm-011-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-012",
+    "category": "전치사 어순",
+    "wrong_zh": "健身房对天气不影响。",
+    "correct_zh": "健身房不受天气的影响。",
+    "correct_pinyin": "jiàn shēn fáng bú shòu tiān qì de yǐng xiǎng 。",
+    "correct_ko": "헬스장은 날씨의 영향을 받지 않습니다.",
+    "reason": "“~의 영향을 받지 않다”는 不受…的影响입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-012-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-013",
+    "category": "장소 어순",
+    "wrong_zh": "我在家附近常常去。",
+    "correct_zh": "我常常去家附近的公园运动。",
+    "correct_pinyin": "wǒ cháng cháng qù jiā fù jìn de gōng yuán yùn dòng 。",
+    "correct_ko": "저는 자주 집 근처 공원에 가서 운동합니다.",
+    "reason": "어디에 가는지는 去 뒤에 구체적인 장소로 말하고, 할 일을 이어 붙입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-013-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-014",
+    "category": "동사·성분 누락",
+    "wrong_zh": "我去年中国出差。",
+    "correct_zh": "我去年去中国出差了。",
+    "correct_pinyin": "wǒ qù nián qù zhōng guó chū chāi le 。",
+    "correct_ko": "저는 작년에 중국으로 출장을 갔습니다.",
+    "reason": "장소로 이동할 때 去가 빠지기 쉽습니다. 이미 끝난 일이면 了도 넣습니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-014-01",
+      "sr-lecture-lm-014-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-015",
+    "category": "동사·성분 누락",
+    "wrong_zh": "我交中国朋友。",
+    "correct_zh": "我交了很多中国朋友。",
+    "correct_pinyin": "wǒ jiāo le hěn duō zhōng guó péng you 。",
+    "correct_ko": "저는 중국인 친구를 많이 사귀었습니다.",
+    "reason": "이미 사귄 경우에는 了를 넣습니다. 很多를 더하면 더 자연스럽습니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-015-01",
+      "sr-lecture-lm-015-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-016",
+    "category": "동사·성분 누락",
+    "wrong_zh": "我有很多用外语。",
+    "correct_zh": "我有很多用外语的机会。",
+    "correct_pinyin": "wǒ yǒu hěn duō yòng wài yǔ de jī huì 。",
+    "correct_ko": "저는 외국어를 쓸 기회가 많습니다.",
+    "reason": "많은 것은 외국어가 아니라 “기회”입니다. 的机会까지 말해야 문장이 끝납니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-016-01",
+      "sr-lecture-lm-016-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-017",
+    "category": "동사·성분 누락",
+    "wrong_zh": "因为我工作的开发部门。",
+    "correct_zh": "因为我在开发部门工作。",
+    "correct_pinyin": "yīn wèi wǒ zài kāi fā bù mén gōng zuò 。",
+    "correct_ko": "왜냐하면 저는 개발 부서에서 일하기 때문입니다.",
+    "reason": "“~에서 일하다”는 在+장소+工作입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-017-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-018",
+    "category": "정도 표현",
+    "wrong_zh": "准备很好。",
+    "correct_zh": "准备得很好。",
+    "correct_pinyin": "zhǔn bèi de hěn hǎo 。",
+    "correct_ko": "준비를 잘했습니다.",
+    "reason": "어떤 정도로 했는지 말할 때는 동사 뒤에 得를 넣습니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-018-01",
+      "sr-lecture-lm-018-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-019",
+    "category": "정도 표현",
+    "wrong_zh": "因特网很快的发展。",
+    "correct_zh": "因特网发展得很快。",
+    "correct_pinyin": "yīn tè wǎng fā zhǎn de hěn kuài 。",
+    "correct_ko": "인터넷은 빠르게 발전했습니다.",
+    "reason": "“빠르게 발전하다”를 한국어 순서로 옮기지 않고 동사+得+정도로 말합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문의 어순 메모를 문장으로 정리함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-019-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-020",
+    "category": "중복 표현",
+    "wrong_zh": "物价越来越很贵。",
+    "correct_zh": "物价越来越贵。",
+    "correct_pinyin": "wù jià yuè lái yuè guì 。",
+    "correct_ko": "물가가 점점 비싸집니다.",
+    "reason": "越来越에 이미 정도의 뜻이 있어 很을 넣지 않습니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-020-01",
+      "sr-lecture-lm-020-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-021",
+    "category": "중복 표현",
+    "wrong_zh": "我每天都每天努力学习。",
+    "correct_zh": "我每天都努力学习。",
+    "correct_pinyin": "wǒ měi tiān dōu nǔ lì xué xí 。",
+    "correct_ko": "저는 매일 열심히 공부합니다.",
+    "reason": "每天은 한 번만 씁니다. 강조하고 싶으면 每天 뒤에 都를 붙입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문 앞의 因为와 문장 끝의 了는 줄임.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-021-01",
+      "sr-lecture-lm-021-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-022",
+    "category": "중복 표현",
+    "wrong_zh": "我要去公园做运动。",
+    "correct_zh": "我要去公园运动。",
+    "correct_pinyin": "wǒ yào qù gōng yuán yùn dòng 。",
+    "correct_ko": "저는 공원에 가서 운동할 겁니다.",
+    "reason": "运动 자체가 “운동하다”라는 동사라서 강사는 做를 붙이지 말라고 지도합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "영상 음성과 강사 설명을 바탕으로 정리함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-022-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-023",
+    "category": "중복 표현",
+    "wrong_zh": "他们在图书馆做读书。",
+    "correct_zh": "他们在图书馆看书。",
+    "correct_pinyin": "tā men zài tú shū guǎn kàn shū 。",
+    "correct_ko": "그들은 도서관에서 책을 읽고 있습니다.",
+    "reason": "“책을 읽다”는 看书입니다. 读书는 학교에 다니며 공부한다는 뜻으로도 쓰입니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-023-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-024",
+    "category": "자연스러운 표현",
+    "wrong_zh": "我也不知道你第一天上班。",
+    "correct_zh": "我才知道你第一天上班。",
+    "correct_pinyin": "wǒ cái zhī dào nǐ dì yī tiān shàng bān 。",
+    "correct_ko": "당신이 첫 출근인 걸 이제야 알았어요.",
+    "reason": "몰랐다가 방금 알게 됐을 때는 我才知道…라고 반응합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-024-01",
+      "sr-lecture-lm-024-02"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-025",
+    "category": "자연스러운 표현",
+    "wrong_zh": "所以我们是三个人。",
+    "correct_zh": "所以我家有三口人。",
+    "correct_pinyin": "suǒ yǐ wǒ jiā yǒu sān kǒu rén 。",
+    "correct_ko": "그래서 우리 집은 세 식구입니다.",
+    "reason": "식구 수는 我家有…口人으로 말합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "원문 숫자 표기 3을 한자로 바꿈.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-025-01"
+    ]
+  },
+  {
+    "lecture_mistake_id": "lm-026",
+    "category": "자연스러운 표현",
+    "wrong_zh": "我的公司福利很好。",
+    "correct_zh": "我们公司福利很好。",
+    "correct_pinyin": "wǒ men gōng sī fú lì hěn hǎo 。",
+    "correct_ko": "우리 회사는 복지가 좋습니다.",
+    "reason": "내가 다니는 회사는 보통 我们公司라고 합니다.",
+    "source_kind": "instructor",
+    "adaptation_note": "영상 음성과 강사 설명을 바탕으로 정리함.",
+    "mistake_status": "review_needed",
+    "source_reference_ids": [
+      "sr-lecture-lm-026-01"
+    ]
+  }
+]

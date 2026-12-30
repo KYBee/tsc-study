@@ -160,7 +160,8 @@ RecallAttempt를 보존하며 검수 전용 DB에는 영향을 주지 않는다.
 - 암기 연습: Part 4 전용 네 모드와 다른 Part의 전체·답변·질문 모드
 - 나의 답변: `교정 완료`와 `연습 초안` 분리 및 Part 필터
 - 복습: 텍스트 193개, Part 2 시각 48개와 Part 7 세트 12개, Part·종류·검색·유형·상태 필터, 랜덤
-- 실수 노트: 승인 저장에서 생성된 개인 Correction만 표시
+- 실수 노트: 승인 저장에서 생성된 개인 Correction과, 강의에서 교정된 표현 26개(`lecture-review-v1`)를 나눠 표시
+- 강의 보강 문제: `D-040`에 따라 Part 3·4·5에 21개를 fixture 뒤에 합쳐 표시(텍스트 문제 합계 214개, 참고 답안 합계 226개). 이 문서의 193·205는 원본 fixture와 `reference-answers-v1` 기준이다.
 
 ## 교정 provider와 ModelAnswer
 

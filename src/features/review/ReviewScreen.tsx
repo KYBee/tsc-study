@@ -20,6 +20,7 @@ import type {
   VisualQuestion,
 } from '../../domain/entities'
 import { REVIEW_VISUAL_ASSETS_ENABLED } from '../../data/localVisualAssetUrl'
+import { isLectureQuestion } from '../../data/lectureReview'
 import { findReferenceAnswer } from '../../data/referenceAnswers'
 import { Part2VisualImage } from '../part2/Part2VisualImage'
 import { Part7VisualGallery } from '../part7/Part7VisualGallery'
@@ -35,6 +36,7 @@ type ReviewItemKind = 'text' | 'visual' | 'story'
 
 interface ReviewItem {
   kind: ReviewItemKind
+  fromLecture?: boolean
   targetType: LearningTargetType
   targetId: string
   part: number
@@ -95,6 +97,7 @@ export function ReviewScreen() {
     const textItems: ReviewItem[] = await Promise.all(
       textQuestions.map(async (question: Question) => ({
         kind: 'text' as const,
+        fromLecture: isLectureQuestion(question),
         targetType: 'question' as const,
         targetId: question.question_id,
         part: question.part,
@@ -493,7 +496,9 @@ export function ReviewScreen() {
             <h2 id="review-question-heading">질문을 보고 답을 떠올려 보세요</h2>
           </div>
           <div className="badge-row">
-            <StatusBadge status="development_fixture" />
+            <StatusBadge
+              status={current.fromLecture ? 'lecture_material' : 'development_fixture'}
+            />
             <StatusBadge status="raw" />
             <StatusBadge status={currentReviewState?.learning_status ?? 'unstarted'} />
           </div>

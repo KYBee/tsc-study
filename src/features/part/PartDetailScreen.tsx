@@ -295,7 +295,7 @@ export function PartDetailScreen() {
       <details className="card details-panel supporting-materials">
         <summary>추가 학습 자료 보기</summary>
         <aside className="notice">
-          원본 workbook 기반 Part {partNumber} 검수 전 문제입니다. 답변 예시는 아직 없습니다.
+          원본 workbook과 강의 자료에서 가져온 Part {partNumber} 검수 전 문제입니다. 검수된 답변 예시는 아직 없습니다.
         </aside>
         {responseStructure.length > 0 && (
           <section aria-labelledby="structure-heading">

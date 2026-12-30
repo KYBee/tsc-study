@@ -88,7 +88,7 @@ describe('text Parts navigation', () => {
     expect(
       within(partList).getByRole('link', { name: /Part 4.*일상 화제 설명하기/ }),
     ).toHaveAttribute('href', '/parts/4')
-    for (const [part, count] of [[1, 4], [3, 84], [4, 50], [5, 36], [6, 19]]) {
+    for (const [part, count] of [[1, 4], [3, 95], [4, 55], [5, 41], [6, 19]]) {
       expect(
         within(partList).getByRole('link', {
           name: new RegExp(`Part ${part}.*${count}문제`),
@@ -139,14 +139,14 @@ describe('text Parts navigation', () => {
     const partList = screen.getByRole('list', { name: 'Part 목록' })
     expect(
       within(partList).getByRole('link', {
-        name: /Part 3.*84문제.*내 답변 1 \/ 84.*외움 1.*공부하기/,
+        name: /Part 3.*95문제.*내 답변 1 \/ 95.*외움 1.*공부하기/,
       }),
     ).toHaveAttribute('href', '/parts/3')
     expect(screen.queryByText('텍스트 파트 학습 현황')).not.toBeInTheDocument()
     expect(screen.queryByText('무엇을 연습할까요?')).not.toBeInTheDocument()
   })
 
-  it('shows all fifty canonical Part 4 questions', async () => {
+  it('shows all fifty workbook Part 4 questions followed by the lecture questions', async () => {
     renderApp('/parts/4')
 
     const questionList = await screen.findByRole('list', { name: 'Part 4 문제 목록' })
@@ -154,17 +154,22 @@ describe('text Parts navigation', () => {
       .getAllByTestId('question-id')
       .map((element) => element.textContent)
 
-    expect(ids).toEqual(
-      Array.from({ length: 50 }, (_, index) =>
+    expect(ids).toEqual([
+      ...Array.from({ length: 50 }, (_, index) =>
         `P4-${String(index + 1).padStart(3, '0')}`,
       ),
-    )
+      'P4-101',
+      'P4-102',
+      'P4-103',
+      'P4-104',
+      'P4-105',
+    ])
   })
 
   it.each([
     [1, 4],
-    [3, 84],
-    [5, 36],
+    [3, 95],
+    [5, 41],
     [6, 19],
   ])('shows all Part %s questions through the common list', async (part, count) => {
     renderApp(`/parts/${part}`)
@@ -556,6 +561,31 @@ describe('question and answer flow', () => {
     expect(screen.getByText('검수 전 문제')).toBeInTheDocument()
   })
 
+  it('labels a lecture question with its own source and reference answer', async () => {
+    renderApp('/questions/P5-105')
+
+    expect(await screen.findByText('강의 자료 기반')).toBeInTheDocument()
+    expect(screen.queryByText('원본 workbook 기반')).not.toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: '참고 답안' })).toBeInTheDocument()
+  })
+
+  it('shows lecture mistakes before any personal mistake exists', async () => {
+    const user = userEvent.setup()
+    renderApp('/mistakes')
+
+    const list = await screen.findByRole('list', { name: '강의 오답 목록' })
+    expect(within(list).getAllByRole('listitem')).toHaveLength(26)
+    const wrong = within(list).getByText('哥哥比弟弟很高。')
+    const answer = within(wrong.closest('li') as HTMLElement)
+      .getByText('哥哥比弟弟更高。')
+      .closest('details')
+    expect(answer).not.toHaveAttribute('open')
+
+    await user.click(screen.getByRole('button', { name: '비교' }))
+    expect(within(list).getAllByRole('listitem')).toHaveLength(2)
+    expect(screen.getByText('아직 저장된 개인 실수가 없습니다')).toBeInTheDocument()
+  })
+
   it('blocks a blank or whitespace-only answer', async () => {
     const user = userEvent.setup()
     renderApp('/questions/P4-006/answer')
@@ -827,7 +857,7 @@ describe('question and answer flow', () => {
 })
 
 describe('review flow', () => {
-  it('filters all fifty review questions by search, type, and explicit state', async () => {
+  it('filters all Part 4 review questions by search, type, and explicit state', async () => {
     const user = userEvent.setup()
     const userRepository = createTestUserRepository()
     await userRepository.upsertReviewState({
@@ -839,7 +869,7 @@ describe('review flow', () => {
     renderApp('/review', { userRepository })
 
     await user.selectOptions(await screen.findByLabelText('파트 필터'), '4')
-    expect(await screen.findByText('현재 결과 50개')).toBeInTheDocument()
+    expect(await screen.findByText('현재 결과 55개')).toBeInTheDocument()
     await user.type(screen.getByLabelText('문제 검색'), '어디에서 운동')
     expect(screen.getByText('현재 결과 1개')).toBeInTheDocument()
     expect(screen.getByText(/P4-006/)).toBeInTheDocument()
@@ -883,10 +913,17 @@ describe('review flow', () => {
     expect(screen.getByText(/P4-002/)).toBeInTheDocument()
     expect(screen.getByText('답변이 숨겨져 있습니다')).toBeInTheDocument()
 
-    const remainingIds = Array.from(
-      { length: 49 },
-      (_, index) => `P4-${String(index + 2).padStart(3, '0')}`,
-    )
+    const remainingIds = [
+      ...Array.from(
+        { length: 49 },
+        (_, index) => `P4-${String(index + 2).padStart(3, '0')}`,
+      ),
+      'P4-101',
+      'P4-102',
+      'P4-103',
+      'P4-104',
+      'P4-105',
+    ]
     for (const questionId of remainingIds) {
       expect(screen.getByText(new RegExp(questionId))).toBeInTheDocument()
       expect(screen.getByRole('button', { name: '다음 문제' })).toBeDisabled()

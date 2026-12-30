@@ -1,6 +1,7 @@
 interface StatusBadgeProps {
   status:
     | 'development_fixture'
+    | 'lecture_material'
     | 'raw'
     | 'review_needed'
     | 'source_review_needed'
@@ -14,6 +15,7 @@ interface StatusBadgeProps {
 
 const STATUS_LABELS: Record<StatusBadgeProps['status'], string> = {
   development_fixture: '원본 workbook 기반',
+  lecture_material: '강의 자료 기반',
   raw: '검수 전 문제',
   review_needed: '검수 필요',
   source_review_needed: '출처 확인 필요',
@@ -27,6 +29,7 @@ const STATUS_LABELS: Record<StatusBadgeProps['status'], string> = {
 
 const STATUS_CLASSES: Record<StatusBadgeProps['status'], string> = {
   development_fixture: 'development-fixture',
+  lecture_material: 'development-fixture',
   raw: 'raw',
   review_needed: 'review-needed',
   source_review_needed: 'source-review-needed',

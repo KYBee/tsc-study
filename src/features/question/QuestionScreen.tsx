@@ -21,6 +21,7 @@ import { LoadingState } from '../../components/LoadingState'
 import { ReferenceAnswerPanel } from '../../components/ReferenceAnswerPanel'
 import { SimpleAnswerEditor } from '../../components/SimpleAnswerEditor'
 import { StatusBadge } from '../../components/StatusBadge'
+import { isLectureQuestion } from '../../data/lectureReview'
 import { findReferenceAnswer } from '../../data/referenceAnswers'
 import type { StoredPracticeDraft } from '../../data/userDataRepository'
 import { isTextExamPart } from '../exam/examSession'
@@ -447,7 +448,9 @@ export function QuestionScreen() {
         <section className="resource-section data-information">
           <h3>데이터 정보</h3>
           <div className="badge-row">
-            <StatusBadge status="development_fixture" />
+            <StatusBadge
+              status={isLectureQuestion(question) ? 'lecture_material' : 'development_fixture'}
+            />
             <StatusBadge status="raw" />
             {currentDraft && <StatusBadge status="has_draft" />}
             {userAnswer && <StatusBadge status="has_answer" />}

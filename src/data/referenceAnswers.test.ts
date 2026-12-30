@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { loadPart7VisualFixture, loadTextPartsFixture } from './fixtureLoader'
+import { loadLectureReview } from './lectureReview'
 import {
   findReferenceAnswer,
   loadReferenceAnswers,
@@ -11,11 +12,15 @@ const HANZI = /[一-鿿]/
 const PUNCTUATION = '，。？！、：；'
 
 describe('reference answers', () => {
+  const textQuestions = [
+    ...loadTextPartsFixture().questions,
+    ...loadLectureReview().questions,
+  ]
   const answers = loadReferenceAnswers()
 
   it('covers every text Part question and every Part 7 set exactly once', () => {
-    const questionIds = loadTextPartsFixture()
-      .questions.map((question) => question.question_id)
+    const questionIds = textQuestions
+      .map((question) => question.question_id)
       .sort()
     const setIds = loadPart7VisualFixture()
       .visualSets.map((set) => set.visual_set_id)
@@ -33,12 +38,12 @@ describe('reference answers', () => {
         .map((answer) => answer.target_id)
         .sort(),
     ).toEqual(setIds)
-    expect(answers).toHaveLength(205)
+    expect(answers).toHaveLength(226)
   })
 
   it('keeps the part of each answer in line with its target', () => {
     const partByQuestion = new Map(
-      loadTextPartsFixture().questions.map((question) => [
+      textQuestions.map((question) => [
         question.question_id,
         question.part,
       ]),

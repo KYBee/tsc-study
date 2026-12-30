@@ -157,7 +157,7 @@ npm run check:data
 - `/questions/:questionId/answer`: 답변 작성
 - `/questions/:questionId/correction`: mock 교정 결과
 - `/my-answers`: 교정 완료 답변과 연습 초안
-- `/review`: 텍스트 193개, Part 2 시각 질문 48개와 Part 7 스토리 12세트의 필터 복습
+- `/review`: 텍스트 214개(원본 fixture 193개 + [강의 보강](data/working/lecture-review-v1/README.md) 21개), Part 2 시각 질문 48개와 Part 7 스토리 12세트의 필터 복습
 - `/mistakes`: 저장된 개인 실수
 - `/data-review/part4`: 개발 환경의 로컬 Part 4 데이터 검수
 
