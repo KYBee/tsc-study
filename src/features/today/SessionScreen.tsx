@@ -107,6 +107,8 @@ export function SessionScreen() {
     index: state.session?.index ?? 0,
     done: false,
   }))
+  // The record before the last judged word, to take a mistaken tap back.
+  const [before, setBefore] = useState<StudyState | null>(null)
   const session = state.session
   if (!session) return <Navigate replace to="/today" />
 
@@ -123,16 +125,25 @@ export function SessionScreen() {
     )
   }
 
-  const finish = (result: ItemResult) => {
-    const today = dateKey(new Date())
-    update((current) =>
-      current.session?.index === shown.index ? advanceSession(current, result, today) : current,
-    )
-    setShown({ index: shown.index, done: true })
-  }
   const next = () => {
     setShown({ index: shown.index + 1, done: false })
     window.scrollTo?.(0, 0)
+  }
+  const undo = () => {
+    if (!before) return
+    update((current) => (current.log.length === before.log.length + 1 ? before : current))
+    setShown({ index: shown.index - 1, done: false })
+    setBefore(null)
+  }
+  const finish = (result: ItemResult) => {
+    const today = dateKey(new Date())
+    setBefore(item.kind === 'word' && item.mode === 'card' ? state : null)
+    update((current) =>
+      current.session?.index === shown.index ? advanceSession(current, result, today) : current,
+    )
+    // Judging a word is the last step of its card, so the next one follows at once.
+    if (item.kind === 'word' && item.mode === 'card') next()
+    else setShown({ index: shown.index, done: true })
   }
   const found = item.kind === 'question' ? findQuestion(item.id) : undefined
   const tsc = item.kind === 'tsc' ? findTscItem(item.id) : undefined
@@ -163,6 +174,11 @@ export function SessionScreen() {
       <h1 className="bct-session__title">
         <ExamChip id={item.id} />
         {itemInfo(item.id)?.name ?? '단어'}
+        {before && (
+          <button type="button" className="text-button bct-session__undo" onClick={undo}>
+            되돌리기
+          </button>
+        )}
       </h1>
       {found && (
         <GroupPractice

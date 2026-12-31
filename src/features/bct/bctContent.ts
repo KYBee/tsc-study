@@ -11,6 +11,10 @@ const optionSchema = trilingualSchema.extend({ key: text })
 
 const questionWordSchema = trilingualSchema.extend({ example: trilingualSchema })
 
+/** How to solve one question: the words that decide it, then what to do in order. */
+export const howSchema = z.object({ clue: text, clue_ko: text, steps: z.array(text).min(2).max(3) })
+export type HowToSolve = z.infer<typeof howSchema>
+
 const questionSchema = z.object({
   question_id: text,
   number: z.number().int().positive(),
@@ -22,6 +26,7 @@ const questionSchema = z.object({
   /** Why each wrong option is wrong. The project's own questions keep this in a separate file. */
   wrong: z.record(z.string(), text).optional(),
   words: z.array(questionWordSchema).optional(),
+  how: howSchema.optional(),
 })
 
 export const groupSchema = z.object({

@@ -17,6 +17,7 @@ import {
   buildItems,
   dailyAnswer,
   mistakesOf,
+  solvedOf,
   progressOf,
   setPerDay,
   slotOf,
@@ -253,6 +254,22 @@ describe('session', () => {
     expect(state.session?.items).toHaveLength(2)
     expect(state.days[TODAY]).toMatchObject({ sessions: 1, daily: 0 })
     expect(streakOf(state, TODAY)).toBe(1)
+  })
+})
+
+describe('solved questions', () => {
+  it('lists right answers and takes a corrected mistake over from the notes', () => {
+    const [first, second] = allGroups().flatMap((group) => group.questions).map(
+      (question) => question.question_id,
+    )
+    const day = (state: StudyState, id: string, ok: boolean) =>
+      recordAnswers(state, { answers: [{ id, picked: 'A', ok, skill: '' }], seconds: 1 }, TODAY)
+    let state = day(day(EMPTY_STATE, first, true), second, false)
+    expect(solvedOf(state)).toEqual([first])
+    expect(mistakesOf(state)).toEqual([second])
+    state = day(state, second, true)
+    expect(solvedOf(state)).toEqual([second, first])
+    expect(mistakesOf(state)).toEqual([])
   })
 })
 

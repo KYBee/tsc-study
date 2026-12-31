@@ -1,15 +1,18 @@
 import type { BctGroup, Trilingual } from './bctContent'
+import { Sentences } from './Sentences'
 
 export function Gloss({ value }: { value: Trilingual }) {
   return (
     <>
       {value.pinyin && (
         <span className="bct-gloss language-pinyin" lang="zh-Latn">
-          {value.pinyin}
+          <Sentences text={value.pinyin} />
         </span>
       )}
       {value.ko !== value.zh && (
-        <span className="bct-gloss language-ko">{value.ko}</span>
+        <span className="bct-gloss language-ko">
+          <Sentences text={value.ko} />
+        </span>
       )}
     </>
   )
@@ -133,7 +136,9 @@ export function ReadingMaterial({ group, gloss }: { group: BctGroup; gloss: bool
       )}
       {group.paragraphs?.map((paragraph) => (
         <p key={paragraph.zh}>
-          <span lang="zh-CN">{paragraph.zh}</span>
+          <span lang="zh-CN">
+            <Sentences text={paragraph.zh} />
+          </span>
           {gloss && <Gloss value={paragraph} />}
         </p>
       ))}
@@ -144,7 +149,9 @@ export function ReadingMaterial({ group, gloss }: { group: BctGroup; gloss: bool
             {material.name && <span lang="zh-CN"> {material.name}</span>}
           </h3>
           <p>
-            <span lang="zh-CN">{material.zh}</span>
+            <span lang="zh-CN">
+              <Sentences text={material.zh} />
+            </span>
             {gloss && <Gloss value={material} />}
           </p>
         </section>
@@ -197,7 +204,9 @@ export function Transcript({
               <strong lang="zh-CN">
                 {line.speaker === '旁白' ? '' : `${line.speaker}: `}
               </strong>
-              <span lang="zh-CN">{line.zh}</span>
+              <span lang="zh-CN">
+                <Sentences text={line.zh} />
+              </span>
               <Gloss value={line} />
             </p>
           )}

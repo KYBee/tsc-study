@@ -37,6 +37,13 @@ describe('widget plan', () => {
     }
   })
 
+  it('names the cells of a table instead of drawing columns', () => {
+    const items = buildWidgetPlan(EMPTY_STATE, TODAY).days.flatMap((day) => day.items)
+    const table = items.find((item) => item.material.some((text) => text.startsWith('**牡丹厅**')))
+    expect(table?.material.join()).toContain('可容纳人数：20人')
+    expect(items.flatMap((item) => item.material).join()).not.toContain(' | ')
+  })
+
   it('prepares ten words a day', () => {
     for (const { words } of buildWidgetPlan(EMPTY_STATE, TODAY).days) {
       expect(new Set(words.map((word) => word.id)).size).toBe(10)

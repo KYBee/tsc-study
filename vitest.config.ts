@@ -8,5 +8,7 @@ export default defineConfig({
     setupFiles: ['./src/test/setup.ts'],
     clearMocks: true,
     restoreMocks: true,
+    // Screen tests slow each other down past their time limit when every core is busy.
+    maxWorkers: 4,
   },
 })

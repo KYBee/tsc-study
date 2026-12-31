@@ -125,6 +125,39 @@ KOREAN = {
     '只要养成这样的习惯，网络就能真正帮助我们。': '이런 습관만 기르면 인터넷은 정말로 우리에게 도움이 됩니다.',
 }
 
+# The first sentence alone would not answer these questions, so the right choice says more.
+FULLER = {
+    'P3-008': (
+        '太好了，谢谢你！我要一杯冰咖啡。',
+        'tài hǎo le， xiè xie nǐ！ wǒ yào yì bēi bīng kā fēi。',
+        '정말 좋아요, 고마워요! 저는 아이스커피 한 잔 할게요.',
+    ),
+    'P3-025': (
+        '对不起，我刚才去三楼开会了。',
+        'duì bu qǐ， wǒ gāng cái qù sān lóu kāi huì le。',
+        '미안해요. 방금 삼 층에 회의하러 갔었어요.',
+    ),
+    'P3-037': (
+        '谢谢你的关心，我都已经准备好了。',
+        'xiè xie nǐ de guān xīn， wǒ dōu yǐ jīng zhǔn bèi hǎo le。',
+        '신경 써 주셔서 감사합니다. 이미 다 준비했어요.',
+    ),
+    'P3-079': (
+        '别担心，我们两个人一起用我的雨伞吧。',
+        'bié dān xīn， wǒ men liǎng gè rén yì qǐ yòng wǒ de yǔ sǎn ba。',
+        '걱정하지 마세요. 우리 둘이 제 우산을 같이 써요.',
+    ),
+    'P3-082': (
+        '我在看一本汉语语法书，当然可以借给你。',
+        'wǒ zài kàn yì běn hàn yǔ yǔ fǎ shū， dāng rán kě yǐ jiè gěi nǐ。',
+        '저는 중국어 문법책을 보고 있어요. 물론 빌려드릴 수 있어요.',
+    ),
+}
+
+# Wording that fits the item better than what the rules or the sources give.
+MEANING = {'TD-P3-070': '여기에서 수업을 들은 지 얼마나 되었습니까?', 'TD-lm-007': '저는 2001년에 입사했습니다.'}
+WHY = {'TD-P5-002': '如果…会…는 ‘만약 ~하면 ~할 것이다’입니다. 식구가 많은 경우를 가정했습니다.'}
+
 STOP = '。！？'
 
 
@@ -191,6 +224,8 @@ def main():
     ]:
         ids = [f'P3-{int(value):03d}' for value in (number, left, right)]
         question, choices = by_id[ids[0]], [reply(value) for value in ids]
+        if ids[0] in FULLER:
+            choices[0] = dict(zip(('zh', 'pinyin', 'ko'), FULLER[ids[0]]))
         add('reply', ids[0], number, speak=speak(ids[0]), context=None, context_ko=None,
             text={'zh': question['question_zh'], 'pinyin': tidy(question['question_pinyin']), 'ko': question['question_ko']},
             options=choices, answer=choices[0],
@@ -230,6 +265,12 @@ def main():
             text={'zh': sentence[:at] + '＿＿' + sentence[at + len(blank):], 'pinyin': pinyin[index], 'ko': korean[index] if korean else KOREAN[sentence]},
             options=choices, answer=choices[0], explanation=why)
 
+    for item in items:
+        if item['item_id'] in MEANING:
+            item['text']['ko'] = MEANING[item['item_id']]
+            if item['kind'] == 'sentence':
+                next(option for option in item['options'] if option['key'] == item['answer'])['ko'] = item['text']['ko']
+        item['explanation'] = WHY.get(item['item_id'], item['explanation'])
     assert len({item['item_id'] for item in items}) == len(items)
     OUT.write_text(json.dumps(items, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return items

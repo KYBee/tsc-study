@@ -8,8 +8,14 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.graphics.Typeface
 import android.os.Bundle
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.RelativeSizeSpan
+import android.text.style.StyleSpan
 import android.util.TypedValue
+import android.view.Gravity
 import android.view.View
 import android.widget.RemoteViews
 import java.time.LocalDate
@@ -62,6 +68,10 @@ class DailyWidget : AppWidgetProvider() {
     private enum class Scroll { KEEP, START }
 
     companion object {
+        private const val LONG = 90
+
+        /** The names that the page gives to the reason and to the solving steps. */
+        private val REASONS = setOf("왜", "풀이")
         private const val TAP = "app.dailyfour.TAP"
         private const val SHOW = "app.dailyfour.SHOW"
         private const val REFRESH = "app.dailyfour.REFRESH"
@@ -151,22 +161,21 @@ class DailyWidget : AppWidgetProvider() {
             views.setOnClickPendingIntent(R.id.tag, open(context, "/today"))
             tab(R.id.tab_questions, R.string.tab_questions, Deck.QUESTIONS)
             tab(R.id.tab_words, R.string.tab_words, Deck.WORDS)
-            var resultRow = 0
+            var lastRow = 0
             when {
                 items.isEmpty() -> {
                     header(context.getString(R.string.widget_name), context.getString(R.string.open_once))
                     button(R.id.action, R.string.open_app, open(context, "/today"), filled = true)
                 }
                 deck == Deck.WORDS -> word(cards[index])
-                else -> resultRow = question(cards[index])
+                else -> lastRow = question(cards[index])
             }
             views.setViewVisibility(R.id.list, if (size == Size.SMALL) View.INVISIBLE else View.VISIBLE)
             views.setRemoteAdapter(R.id.list, rows.build())
             views.setPendingIntentTemplate(R.id.list, template(context))
             // An answered question opens at its explanation, any other at the top.
             if (scroll == Scroll.START) {
-                val row = if (resultRow == 0) 0 else minOf(resultRow + 2, count - 1)
-                views.setScrollPosition(R.id.list, row)
+                views.setScrollPosition(R.id.list, minOf(lastRow, count - 1))
             }
             return views
         }
@@ -218,15 +227,24 @@ class DailyWidget : AppWidgetProvider() {
             views.setTextViewCompoundDrawablesRelative(R.id.tag, icon, 0, 0, 0)
         }
 
-        /** Returns the row that holds the result, or 0 before an answer. */
+        /** Returns the row to scroll into view, so that the result and the first notes show. */
         private fun question(item: JSONObject): Int {
             val id = item.getString("id")
             val answer = plan.answer(date, id)
             // The question stays above the list, so a long text is read with it in mind.
             header(item.optString("tag"), item.getString("prompt"), item.getString("slot"))
-            item.getJSONArray("material").strings().forEach { text(it) }
-            item.getJSONArray("options").objects().forEach { option(item, it, answer) }
-            val resultRow = if (answer == null) 0 else count
+            val material = item.getJSONArray("material").strings()
+            val options = item.getJSONArray("options").objects()
+            val body = {
+                material.forEach { text(it) }
+                options.forEach { option(item, it, answer) }
+            }
+            // The list cannot scroll far by itself, so after a long text the result goes on top.
+            val long = (material + options.map { it.getString("text") }).sumOf { it.length } > LONG
+            val resultFirst = answer != null && long
+            if (!resultFirst) body()
+            // A right answer has one note less before the long ones, which would push the result out.
+            val lastRow = if (answer == null || long) 0 else count + (if (answer.ok) 1 else 2)
             if (answer != null) {
                 text(
                     if (answer.ok) context.getString(R.string.right)
@@ -236,14 +254,17 @@ class DailyWidget : AppWidgetProvider() {
                 // What went wrong comes first, then the right answer.
                 val why = item.getJSONArray("options").objects()
                     .firstOrNull { it.getString("key") == answer.picked }?.optString("why").orEmpty()
+                // Unless it is the translation of a whole text: then the reason and the steps come before it.
+                val (reason, others) = item.optJSONArray("notes").objects()
+                    .partition { item.optBoolean("translated") && it.getString("name") in REASONS }
+                reason.forEach { note(it.getString("name"), it.getString("text")) }
                 if (!answer.ok && why.isNotEmpty()) note(context.getString(R.string.picked_note), why)
-                item.optJSONArray("notes").objects().forEach {
-                    note(it.getString("name"), it.getString("text"))
-                }
+                others.forEach { note(it.getString("name"), it.getString("text")) }
             }
+            if (resultFirst) body()
             if (size == Size.SMALL) {
                 button(R.id.action, R.string.solve, open(context, "/today"), filled = true)
-                return resultRow
+                return lastRow
             }
             val speech = item.getJSONArray("speech")
             if (speech.length() > 0) {
@@ -252,7 +273,7 @@ class DailyWidget : AppWidgetProvider() {
                 button(R.id.listen, R.string.listen, listen(speech.toString()), filled = first)
             }
             move(filled = answer != null)
-            return resultRow
+            return lastRow
         }
 
         /** The set has no end: after the last card comes the first, so one can always go on or back. */
@@ -302,9 +323,27 @@ class DailyWidget : AppWidgetProvider() {
             move(filled = answer != null)
         }
 
+        /** `**` marks bold, and an empty line is drawn as a small gap. */
+        private fun styled(value: String): CharSequence {
+            val out = SpannableStringBuilder()
+            value.split("**").forEachIndexed { at, part ->
+                val start = out.length
+                out.append(part)
+                if (at % 2 == 1) {
+                    out.setSpan(StyleSpan(Typeface.BOLD), start, out.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                }
+            }
+            var gap = out.indexOf("\n\n")
+            while (gap >= 0) {
+                out.setSpan(RelativeSizeSpan(0.25f), gap + 1, gap + 2, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                gap = out.indexOf("\n\n", gap + 2)
+            }
+            return out
+        }
+
         private fun note(name: String, value: String) = row(R.layout.row_note) {
             setTextViewText(R.id.note_name, name)
-            setTextViewText(R.id.note_text, value)
+            setTextViewText(R.id.note_text, styled(value))
         }
 
         private fun option(item: JSONObject, option: JSONObject, answer: DailyPlan.Answer?) {
@@ -312,7 +351,9 @@ class DailyWidget : AppWidgetProvider() {
             val right = answer != null && key == item.getString("answer")
             val picked = answer != null && !right && key == answer.picked
             row(R.layout.row_option) {
-                setTextViewText(R.id.option_text, "$key.  ${option.getString("text")}")
+                val value = option.getString("text")
+                val long = "\n" in value
+                setTextViewText(R.id.option_text, styled("**$key.**  $value"))
                 setTextViewTextSize(R.id.option_text, TypedValue.COMPLEX_UNIT_SP, hanzi)
                 if (size != Size.FULL) setInt(R.id.option, "setMinimumHeight", dp(40))
                 setInt(
@@ -322,6 +363,10 @@ class DailyWidget : AppWidgetProvider() {
                     else if (picked) R.drawable.option_wrong
                     else R.drawable.option,
                 )
+                if (long) {
+                    setInt(R.id.option, "setGravity", Gravity.TOP)
+                    setViewPadding(R.id.option, dp(14), dp(12), dp(14), dp(12))
+                }
                 setViewVisibility(R.id.mark, if (right || picked) View.VISIBLE else View.GONE)
                 setTextViewText(
                     R.id.mark,
@@ -339,7 +384,7 @@ class DailyWidget : AppWidgetProvider() {
         }
 
         private fun text(value: String, color: Int = R.color.text) = row(R.layout.row_text) {
-            setTextViewText(R.id.text, value)
+            setTextViewText(R.id.text, styled(value))
             setColor(R.id.text, "setTextColor", color)
         }
 

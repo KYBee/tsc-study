@@ -13,8 +13,9 @@ import {
 } from '../bct/bctStudy'
 import type { SpeechLine } from '../bct/bctSpeech'
 import { speechLinesOf } from '../bct/useSpeech'
+import { widgetText } from '../bct/readable'
 import { itemInfo } from './itemInfo'
-import { wrongNote } from './answerNotes'
+import { howToSolve, wrongNote } from './answerNotes'
 import { TSC_KINDS, findTscItem } from './tscDaily'
 
 /** Everything the widget needs to ask a question without opening the app. */
@@ -28,6 +29,8 @@ export interface WidgetItem {
   /** `why` tells what was wrong with a wrong option, shown when it was picked. */
   options: Array<{ key: string; text: string; why: string }>
   answer: string
+  /** Each `why` is the translation of a whole text, so the reason and steps go before it. */
+  translated?: boolean
   /** Shown once answered, each under its own name. */
   notes: Array<{ name: string; text: string }>
   speech: SpeechLine[]
@@ -54,21 +57,36 @@ export interface WidgetPlan {
 
 const DAYS = 60
 
+/** A widget is too narrow for columns, so each row names its own cells. */
+function tableRows({ head, rows }: NonNullable<BctGroup['table']>) {
+  return rows.map(([first, ...cells]) =>
+    cells.length === 1
+      ? `**${first}**  ${cells[0]}`
+      : [`**${first}**`, ...cells.map((cell, index) => `${head[index + 1].zh}：${cell}`)].join('\n'),
+  )
+}
+
+/** Shops and companies are asked for by name, so the name belongs to the option. */
+const optionText = (option: { zh: string; name?: string }) =>
+  (option.name ? `**${option.name}**\n\n` : '') + widgetText(option.zh)
+
 function readingText(group: BctGroup) {
   return [
-    ...(group.paragraphs ?? []).map((paragraph) => paragraph.zh),
-    ...(group.table
-      ? [
-          group.table.caption.zh,
-          group.table.head.map((cell) => cell.zh).join(' | '),
-          ...group.table.rows.map((row) => row.join(' | ')),
-        ]
-      : []),
+    ...(group.paragraphs ?? []).map((paragraph) => widgetText(paragraph.zh)),
+    ...(group.table ? [`**${group.table.caption.zh}**`, ...tableRows(group.table)] : []),
   ]
 }
 
 const notes = (rows: Array<[string, string]>) =>
   rows.filter(([, text]) => text).map(([name, text]) => ({ name, text }))
+
+/** The deciding words, then one step per line. */
+function solving(id: string) {
+  const how = howToSolve(id)
+  if (!how) return ''
+  const steps = how.steps.map((step, index) => `**${index + 1}**  ${step}`)
+  return [`**${how.clue}**\n${how.clue_ko}`, ...steps].join('\n\n')
+}
 
 function tagOf(id: string) {
   const info = itemInfo(id)
@@ -117,6 +135,7 @@ export function widgetItem(item: SessionItem): WidgetItem | null {
       notes: notes([
         ['정답', tsc.kind === 'connective' ? '' : `${right.pinyin}${zh ? `\n${right.ko}` : ''}`],
         ['왜', tsc.explanation],
+        ['풀이', solving(tsc.item_id)],
         ['뜻', zh ? [tsc.context_ko, tsc.text.ko].filter(Boolean).join('\n') : ''],
       ]),
       speech: tsc.kind === 'reply' ? [{ text: zh, voice: 'narrator' }] : [],
@@ -136,13 +155,15 @@ export function widgetItem(item: SessionItem): WidgetItem | null {
     prompt: listening ? '듣고 알맞은 답을 고르세요' : question.prompt.zh,
     options: options.map((option) => ({
       key: option.key,
-      text: option.zh,
-      why: whyWrong(question.question_id, option),
+      text: optionText(option),
+      why: widgetText(whyWrong(question.question_id, option)),
     })),
     answer: question.answer,
+    translated: Boolean(group.materials),
     notes: notes([
-      ['정답', right?.ko ?? ''],
-      ['왜', question.explanation],
+      ['정답', widgetText(right?.ko ?? '')],
+      ['왜', widgetText(question.explanation)],
+      ['풀이', solving(question.question_id)],
       ['질문', `${listening ? `${question.prompt.zh}\n` : ''}${question.prompt.ko}`],
       [
         '대본',
@@ -150,7 +171,7 @@ export function widgetItem(item: SessionItem): WidgetItem | null {
           ? (group.lines ?? []).map((line) => `${line.speaker} ${line.zh}\n${line.ko}`).join('\n')
           : '',
       ],
-      ['해석', listening ? '' : (group.paragraphs ?? []).map(({ ko }) => ko).join('\n')],
+      ['해석', listening ? '' : (group.paragraphs ?? []).map(({ ko }) => widgetText(ko)).join('\n\n')],
     ]),
     speech: listening ? speechLinesOf(group, [question]) : [],
   }

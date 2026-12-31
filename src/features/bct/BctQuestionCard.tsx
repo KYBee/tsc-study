@@ -1,6 +1,7 @@
 import { optionsOf, type BctGroup, type BctQuestion } from './bctContent'
 import { Gloss } from './BctMaterial'
-import { WrongNotes } from '../today/WrongNotes'
+import { SolvingSteps } from '../today/SolvingSteps'
+import { OtherNotes, PickedNote } from '../today/WrongNotes'
 
 interface BctQuestionCardProps {
   group: BctGroup
@@ -81,8 +82,10 @@ export function BctQuestionCard({
             </strong>{' '}
             <span className="count-label">{question.skill}</span>
           </p>
+          <PickedNote id={question.question_id} picked={correct ? '' : selected} />
           <p>{question.explanation}</p>
-          <WrongNotes
+          <SolvingSteps id={question.question_id} />
+          <OtherNotes
             id={question.question_id}
             keys={optionsOf(group, question).map((option) => option.key)}
             picked={selected}

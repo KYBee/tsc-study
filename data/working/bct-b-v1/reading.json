@@ -1996,8 +1996,8 @@
     "question_id": "BCT-R1-G12-Q3",
     "number": 3,
     "prompt": {
-     "zh": "画线词“未必”的意思最接近下列哪项？",
-     "pinyin": "Huàxiàn cí “wèibì” de yìsi zuì jiējìn xiàliè nǎxiàng?",
+     "zh": "文中“未必”的意思最接近下列哪项？",
+     "pinyin": "Wén zhōng “wèibì” de yìsi zuì jiējìn xiàliè nǎxiàng?",
      "ko": "“未必”의 뜻과 가장 가까운 것은 무엇입니까?"
     },
     "options": [
@@ -2165,7 +2165,7 @@
      }
     ],
     "answer": "B",
-    "explanation": "파란 막대(上半年)만 비교하면 860인 선풍기가 가장 큽니다.",
+    "explanation": "上半年(상반기) 숫자만 비교하면 860인 선풍기가 가장 큽니다.",
     "skill": "도표 읽기"
    },
    {
@@ -3003,7 +3003,7 @@
      }
     ],
     "answer": "C",
-    "explanation": "正是这种真实，赢得了信任가 근거입니다. 不会说漂亮话라고 했으므로 말솜씨는 아닙니다.",
+    "explanation": "赢得了顾客的信任가 근거입니다. 不会说漂亮话라고 했으므로 말솜씨는 아닙니다.",
     "skill": "이유"
    },
    {
