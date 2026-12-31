@@ -12,7 +12,7 @@ export function offlinePlugin(): Plugin {
       this.emitFile({
         type: 'asset',
         fileName: 'sw.js',
-        source: serviceWorker(version, ['./', 'icon-192.png', ...files]),
+        source: serviceWorker(version, ['./', 'icon-192.png', 'logo.svg', ...files]),
       })
     },
   }

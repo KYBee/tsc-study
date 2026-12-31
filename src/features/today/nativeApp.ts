@@ -4,6 +4,7 @@ export interface AndroidApp {
   takeAnswers(): string
   ackAnswers(count: number): void
   savePlan(plan: string): void
+  version(): string
   /**
    * A file of the app, written at once. The web view writes localStorage to disk minutes
    * later, so answers would be lost when Android ends the app in between.

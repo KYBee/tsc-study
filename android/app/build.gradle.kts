@@ -4,12 +4,13 @@ android {
     namespace = "app.dailyfour"
     compileSdk = 36
     defaultConfig {
+        // The first name of the app. It stays, or updates would install as a second app.
         applicationId = "app.dailyfour"
         // Android 12 is the first version whose widgets accept a list of prepared rows.
         minSdk = 31
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.2"
     }
     buildTypes {
         release {

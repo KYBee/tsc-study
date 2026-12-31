@@ -2423,3 +2423,21 @@ summary.today-row::-webkit-details-marker {
   cursor: pointer;
   font-weight: 700;
 }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.brand img {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.brand span {
+  margin-left: auto;
+  color: var(--secondary-text);
+  font-weight: 700;
+}

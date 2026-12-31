@@ -95,7 +95,10 @@ class Store(private val context: Context) {
     fun shown(date: String, plan: DailyPlan, deck: Deck): Int {
         val size = plan.deck(deck, date).size
         val place = if (view.getString("date", "") == date) view.getInt(deck.name, -1) else -1
-        return if (place < 0) firstOpen(date, plan, deck) else place.coerceIn(0, maxOf(0, size - 1))
+        if (place >= 0) return place.coerceIn(0, maxOf(0, size - 1))
+        // Kept from the first look on. Otherwise an answer would move the first open card,
+        // and its explanation would never be seen.
+        return firstOpen(date, plan, deck).also { if (size > 0) show(date, deck, it, switch = false) }
     }
 
     fun revealed(id: String) = view.getString("revealed", "") == id
@@ -106,7 +109,9 @@ class Store(private val context: Context) {
 
     fun show(date: String, deck: Deck, index: Int, switch: Boolean = true) {
         val edit = view.edit()
-        if (view.getString("date", "") != date) edit.clear().putString("date", date)
+        if (view.getString("date", "") != date) {
+            edit.clear().putString("date", date).putLong("since", System.currentTimeMillis())
+        }
         edit.putInt(deck.name, index)
         if (switch) {
             edit.putBoolean("words", deck == Deck.WORDS).putString("revealed", "")
