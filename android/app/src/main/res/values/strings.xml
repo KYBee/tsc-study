@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">하루 4문제</string>
+    <string name="widget_name">하루 4문제</string>
+    <string name="widget_description">TSC와 BCT 문제를 홈 화면에서 풉니다.</string>
+    <string name="title_streak">%1$d일째</string>
+    <string name="listen">▶ 듣기</string>
+    <string name="open_app">앱에서 풀기</string>
+    <string name="open_once">앱을 한 번 열면 오늘 문제가 나옵니다.</string>
+    <string name="speech_channel">듣기 재생</string>
+    <string name="speech_playing">듣기 문제를 재생하고 있습니다</string>
+    <string name="speech_missing">중국어 음성이 없습니다. 휴대폰 설정의 글자 읽어주기(TTS)에서 중국어를 내려받아 주세요.</string>
+    <string name="solve">풀기</string>
+    <string name="mark_answer">✓ 정답</string>
+    <string name="mark_picked">✗ 내 답</string>
+    <string name="right">✓ 맞았습니다</string>
+    <string name="wrong">✗ 틀렸습니다 · 정답 %1$s · 오답노트에 저장</string>
+    <string name="previous">‹ 이전</string>
+    <string name="next">다음 ›</string>
+    <string name="picked_note">내 답</string>
+    <string name="tab_questions">문제 %1$d/%2$d</string>
+    <string name="tab_words">단어 %1$d/%2$d</string>
+    <string name="tab_done">%1$s ✓</string>
+    <string name="word_tag">단어 외우기</string>
+    <string name="word_prompt">뜻을 떠올려 보세요</string>
+    <string name="word_tap">누르면 뜻이 보입니다</string>
+    <string name="word_example">예문</string>
+    <string name="forget">몰라요</string>
+    <string name="know">알아요</string>
+    <string name="word_known">✓ 아는 단어로 기록했습니다</string>
+    <string name="word_forgotten">내일 다시 나옵니다</string>
+</resources>

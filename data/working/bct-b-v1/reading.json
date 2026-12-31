@@ -1,0 +1,6367 @@
+[
+ {
+  "group_id": "BCT-R1-G01",
+  "section": "reading",
+  "part": 1,
+  "title": "이메일: 납품 지연",
+  "kind": "email",
+  "paragraphs": [
+   {
+    "zh": "主题：关于推迟交货的说明",
+    "pinyin": "Zhǔtí: guānyú tuīchí jiāohuò de shuōmíng",
+    "ko": "제목: 납품 지연에 대한 설명"
+   },
+   {
+    "zh": "尊敬的陈经理：",
+    "pinyin": "Zūnjìng de Chén jīnglǐ:",
+    "ko": "존경하는 천 매니저님께"
+   },
+   {
+    "zh": "您好！贵公司五月八日订购的八百套办公桌椅，原定六月十日交货。由于近期南方连续下大雨，部分原材料没能按时运到工厂，生产受到了影响。我们预计交货时间将推迟到六月二十日。",
+    "pinyin": "Nínhǎo! Guì gōngsī wǔyuè bārì dìnggòu de bābǎi tào bàngōng zhuōyǐ, yuándìng liùyuè shírì jiāohuò. Yóuyú jìnqī nánfāng liánxù xià dàyǔ, bùfen yuáncáiliào méi néng ànshí yùndào gōngchǎng, shēngchǎn shòudào le yǐngxiǎng. Wǒmen yùjì jiāohuò shíjiān jiāng tuīchí dào liùyuè èrshírì.",
+    "ko": "안녕하세요. 귀사가 5월 8일에 주문하신 사무용 책상과 의자 800세트는 원래 6월 10일에 납품할 예정이었습니다. 최근 남부 지방에 큰비가 이어져 일부 원자재가 제때 공장에 도착하지 못했고, 생산에 영향을 받았습니다. 납품은 6월 20일로 늦어질 것으로 예상합니다."
+   },
+   {
+    "zh": "为了表示歉意，我们愿意承担全部运费，并将保修期从一年延长到两年。如果您急需使用，我们可以先发三百套。请您在五月三十日以前回复，以便我们安排发货。",
+    "pinyin": "Wèile biǎoshì qiànyì, wǒmen yuànyì chéngdān quánbù yùnfèi, bìng jiāng bǎoxiūqī cóng yìnián yáncháng dào liǎngnián. Rúguǒ nín jíxū shǐyòng, wǒmen kěyǐ xiān fā sānbǎi tào. Qǐng nín zài wǔyuè sānshírì yǐqián huífù, yǐbiàn wǒmen ānpái fāhuò.",
+    "ko": "사과의 뜻으로 운송비를 모두 저희가 부담하고, 품질 보증 기간을 1년에서 2년으로 늘려 드리겠습니다. 급히 필요하시면 300세트를 먼저 보내 드릴 수 있습니다. 발송 준비를 할 수 있도록 5월 30일 전에 답장해 주시기 바랍니다."
+   },
+   {
+    "zh": "顺祝商祺！",
+    "pinyin": "Shùnzhù shāngqí!",
+    "ko": "사업이 번창하시기를 바랍니다."
+   },
+   {
+    "zh": "华美家具有限公司　周明",
+    "pinyin": "Huáměi jiājù yǒuxiàn gōngsī Zhōu Míng",
+    "ko": "화메이 가구 유한회사 저우밍"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G01-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "周明写这封邮件的目的是什么？",
+     "pinyin": "Zhōu Míng xiě zhè fēng yóujiàn de mùdì shì shénme?",
+     "ko": "저우밍이 이 메일을 쓴 목적은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "邀请对方参观",
+      "pinyin": "Yāoqǐng duìfāng cānguān",
+      "ko": "상대방을 견학에 초대하려고"
+     },
+     {
+      "key": "B",
+      "zh": "要求对方付款",
+      "pinyin": "Yāoqiú duìfāng fùkuǎn",
+      "ko": "상대방에게 결제를 요구하려고"
+     },
+     {
+      "key": "C",
+      "zh": "介绍新的产品",
+      "pinyin": "Jièshào xīn de chǎnpǐn",
+      "ko": "새 제품을 소개하려고"
+     },
+     {
+      "key": "D",
+      "zh": "说明交货推迟",
+      "pinyin": "Shuōmíng jiāohuò tuīchí",
+      "ko": "납품 지연을 설명하려고"
+     }
+    ],
+    "answer": "D",
+    "explanation": "메일의 목적은 主题(제목)에 드러납니다. “关于推迟交货的说明”을 먼저 읽으면 본문을 다 읽기 전에 답할 수 있습니다.",
+    "skill": "목적"
+   },
+   {
+    "question_id": "BCT-R1-G01-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "生产为什么受到了影响？",
+     "pinyin": "Shēngchǎn wèishénme shòudào le yǐngxiǎng?",
+     "ko": "생산은 왜 영향을 받았습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "工厂的机器坏了",
+      "pinyin": "Gōngchǎng de jīqì huài le",
+      "ko": "공장 기계가 고장 나서"
+     },
+     {
+      "key": "B",
+      "zh": "工人不够",
+      "pinyin": "Gōngrén búgòu",
+      "ko": "작업자가 부족해서"
+     },
+     {
+      "key": "C",
+      "zh": "原材料没有按时运到",
+      "pinyin": "Yuáncáiliào méiyǒu ànshí yùndào",
+      "ko": "원자재가 제때 도착하지 않아서"
+     },
+     {
+      "key": "D",
+      "zh": "订单太多",
+      "pinyin": "Dìngdān tàiduō",
+      "ko": "주문이 너무 많아서"
+     }
+    ],
+    "answer": "C",
+    "explanation": "由于 뒤가 원인입니다. 큰비 때문에 원자재 운송이 늦어진 것이 직접적인 이유입니다.",
+    "skill": "이유"
+   },
+   {
+    "question_id": "BCT-R1-G01-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "根据邮件，下列哪项正确？",
+     "pinyin": "Gēnjù yóujiàn, xiàliè nǎxiàng zhèngquè?",
+     "ko": "메일에 따르면 다음 중 맞는 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "客户需要付运费",
+      "pinyin": "Kèhù xūyào fù yùnfèi",
+      "ko": "고객이 운송비를 내야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "保修期仍然是一年",
+      "pinyin": "Bǎoxiūqī réngrán shì yìnián",
+      "ko": "보증 기간은 그대로 1년이다"
+     },
+     {
+      "key": "C",
+      "zh": "可以先收到一部分货",
+      "pinyin": "Kěyǐ xiān shōudào yíbùfen huò",
+      "ko": "물건 일부를 먼저 받을 수 있다"
+     },
+     {
+      "key": "D",
+      "zh": "六月十日能收到全部的货",
+      "pinyin": "Liùyuè shírì néng shōudào quánbù de huò",
+      "ko": "6월 10일에 모든 물건을 받을 수 있다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "“可以先发三百套”가 근거입니다. 운송비는 판매자가 부담하고, 보증은 2년으로 늘었으며, 전체 납품은 6월 20일입니다.",
+    "skill": "일치"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G02",
+  "section": "reading",
+  "part": 1,
+  "title": "표: 회의실 대여",
+  "kind": "table",
+  "paragraphs": [
+   {
+    "zh": "半天为四个小时，超过的时间，每小时加收半天费用的30%。",
+    "pinyin": "Bàntiān wéi sìgè xiǎoshí, chāoguò de shíjiān, měi xiǎoshí jiāshōu bàntiān fèiyòng de 30%.",
+    "ko": "반나절은 4시간이며, 초과한 시간은 시간당 반나절 요금의 30%를 더 받습니다."
+   },
+   {
+    "zh": "提前两周以上预订，可以打九折。",
+    "pinyin": "Tíqián liǎngzhōu yǐshàng yùdìng, kěyǐ dǎjiǔzhé.",
+    "ko": "2주 이상 앞서 예약하면 10% 할인됩니다."
+   },
+   {
+    "zh": "全天租用，免费提供茶点。",
+    "pinyin": "Quántiān zūyòng, miǎnfèi tígōng chádiǎn.",
+    "ko": "종일 대여하면 차와 간식을 무료로 드립니다."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "会议室租用价格表",
+    "pinyin": "Huìyìshì zūyòng jiàgébiǎo",
+    "ko": "회의실 대여 가격표"
+   },
+   "head": [
+    {
+     "zh": "名称",
+     "pinyin": "Míngchēng",
+     "ko": "이름"
+    },
+    {
+     "zh": "可容纳人数",
+     "pinyin": "Kě róngnà rénshù",
+     "ko": "수용 인원"
+    },
+    {
+     "zh": "设备",
+     "pinyin": "Shèbèi",
+     "ko": "설비"
+    },
+    {
+     "zh": "半天",
+     "pinyin": "Bàntiān",
+     "ko": "반나절"
+    },
+    {
+     "zh": "全天",
+     "pinyin": "Quántiān",
+     "ko": "종일"
+    }
+   ],
+   "rows": [
+    [
+     "牡丹厅",
+     "20人",
+     "电视",
+     "600元",
+     "1000元"
+    ],
+    [
+     "荷花厅",
+     "50人",
+     "投影仪、音响",
+     "1200元",
+     "2000元"
+    ],
+    [
+     "梅花厅",
+     "120人",
+     "投影仪、音响、灯光",
+     "2800元",
+     "5000元"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G02-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "公司有四十人要开一整天会，提前三周预订，最少要付多少钱？",
+     "pinyin": "Gōngsī yǒu sìshí rén yào kāi yìzhěngtiān huì, tíqián sānzhōu yùdìng, zuìshǎo yào fù duōshǎo qián?",
+     "ko": "40명이 하루 종일 회의를 하고 3주 전에 예약하면, 최소 얼마를 내야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "1000元",
+      "pinyin": "1000 yuán",
+      "ko": "1000위안"
+     },
+     {
+      "key": "B",
+      "zh": "1800元",
+      "pinyin": "1800 yuán",
+      "ko": "1800위안"
+     },
+     {
+      "key": "C",
+      "zh": "2000元",
+      "pinyin": "2000 yuán",
+      "ko": "2000위안"
+     },
+     {
+      "key": "D",
+      "zh": "4500元",
+      "pinyin": "4500 yuán",
+      "ko": "4500위안"
+     }
+    ],
+    "answer": "B",
+    "explanation": "40명이면 荷花厅(50명) 종일 2000위안입니다. 2주 이상 앞서 예약했으므로 2000 × 0.9 = 1800위안입니다.",
+    "skill": "표 계산"
+   },
+   {
+    "question_id": "BCT-R1-G02-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "当天租用荷花厅五个小时，应该付多少钱？",
+     "pinyin": "Dàngtiān zūyòng héhuātīng wǔgè xiǎoshí, yīnggāi fù duōshǎo qián?",
+     "ko": "당일에 荷花厅을 5시간 빌리면 얼마를 내야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "1200元",
+      "pinyin": "1200 yuán",
+      "ko": "1200위안"
+     },
+     {
+      "key": "B",
+      "zh": "1404元",
+      "pinyin": "1404 yuán",
+      "ko": "1404위안"
+     },
+     {
+      "key": "C",
+      "zh": "1560元",
+      "pinyin": "1560 yuán",
+      "ko": "1560위안"
+     },
+     {
+      "key": "D",
+      "zh": "2000元",
+      "pinyin": "2000 yuán",
+      "ko": "2000위안"
+     }
+    ],
+    "answer": "C",
+    "explanation": "반나절(4시간) 1200위안에 초과 1시간분 1200 × 30% = 360위안을 더합니다. 당일 이용이라 할인은 없습니다.",
+    "skill": "표 계산"
+   },
+   {
+    "question_id": "BCT-R1-G02-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "全天租用会议室，可以得到什么？",
+     "pinyin": "Quántiān zūyòng huìyìshì, kěyǐ dédào shénme?",
+     "ko": "회의실을 종일 빌리면 무엇을 받을 수 있습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "免费停车",
+      "pinyin": "Miǎnfèi tíngchē",
+      "ko": "무료 주차"
+     },
+     {
+      "key": "B",
+      "zh": "免费的午餐",
+      "pinyin": "Miǎnfèi de wǔcān",
+      "ko": "무료 점심"
+     },
+     {
+      "key": "C",
+      "zh": "免费的茶点",
+      "pinyin": "Miǎnfèi de chádiǎn",
+      "ko": "무료 차와 간식"
+     },
+     {
+      "key": "D",
+      "zh": "更大的会议室",
+      "pinyin": "Gèng dà de huìyìshì",
+      "ko": "더 큰 회의실"
+     }
+    ],
+    "answer": "C",
+    "explanation": "표 아래 참고 사항의 “免费提供茶点”이 근거입니다. 표 문제는 작은 글씨의 조건에서 자주 나옵니다.",
+    "skill": "세부 내용"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G03",
+  "section": "reading",
+  "part": 1,
+  "title": "통지: 사무동 관리",
+  "kind": "notice",
+  "paragraphs": [
+   {
+    "zh": "通知",
+    "pinyin": "Tōngzhī",
+    "ko": "통지"
+   },
+   {
+    "zh": "各部门：",
+    "pinyin": "Gè bùmén:",
+    "ko": "각 부서 앞"
+   },
+   {
+    "zh": "为了节约用电、保证安全，公司决定从七月一日起调整办公楼的管理办法。",
+    "pinyin": "Wèile jiéyuē yòngdiàn, bǎozhèng ānquán, gōngsī juédìng cóng qīyuè yírì qǐ tiáozhěng bàngōnglóu de guǎnlǐ bànfǎ.",
+    "ko": "전기를 아끼고 안전을 지키기 위해, 회사는 7월 1일부터 사무동 관리 방법을 바꾸기로 했습니다."
+   },
+   {
+    "zh": "一、办公楼的开放时间为早上七点到晚上九点。",
+    "pinyin": "Yī, bàngōnglóu de kāifàng shíjiān wéi zǎoshang qīdiǎn dào wǎnshang jiǔdiǎn.",
+    "ko": "1. 사무동 개방 시간은 오전 7시부터 저녁 9시까지입니다."
+   },
+   {
+    "zh": "二、九点以后需要加班的员工，应在当天下午五点以前向行政部申请。",
+    "pinyin": "Èr, jiǔdiǎn yǐhòu xūyào jiābān de yuángōng, yīng zài dàngtiān xiàwǔ wǔdiǎn yǐqián xiàng xíngzhèngbù shēnqǐng.",
+    "ko": "2. 9시 이후 야근해야 하는 직원은 당일 오후 5시 전에 행정부에 신청해야 합니다."
+   },
+   {
+    "zh": "三、周末进入办公楼，必须出示工作证并登记。",
+    "pinyin": "Sān, zhōumò jìnrù bàngōnglóu, bìxū chūshì gōngzuòzhèng bìng dēngjì.",
+    "ko": "3. 주말에 사무동에 들어갈 때는 반드시 사원증을 보여 주고 기록해야 합니다."
+   },
+   {
+    "zh": "四、最后离开办公室的人，请关好空调、电灯和门窗。",
+    "pinyin": "Sì, zuìhòu líkāi bàngōngshì de rén, qǐng guānhǎo kōngtiáo, diàndēng hé ménchuāng.",
+    "ko": "4. 마지막으로 사무실을 나가는 사람은 에어컨과 전등을 끄고 문과 창문을 닫아 주십시오."
+   },
+   {
+    "zh": "行政部　六月二十日",
+    "pinyin": "Xíngzhèngbù liùyuè èrshírì",
+    "ko": "행정부 6월 20일"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G03-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "这个通知主要说什么？",
+     "pinyin": "Zhège tōngzhī zhǔyào shuō shénme?",
+     "ko": "이 통지는 주로 무엇에 관한 것입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "周末的培训安排",
+      "pinyin": "Zhōumò de péixùn ānpái",
+      "ko": "주말 교육 일정"
+     },
+     {
+      "key": "B",
+      "zh": "办公室搬家的时间",
+      "pinyin": "Bàngōngshì bānjiā de shíjiān",
+      "ko": "사무실 이사 시간"
+     },
+     {
+      "key": "C",
+      "zh": "员工加班的工资",
+      "pinyin": "Yuángōng jiābān de gōngzī",
+      "ko": "직원의 야근 수당"
+     },
+     {
+      "key": "D",
+      "zh": "办公楼管理的新办法",
+      "pinyin": "Bàngōnglóu guǎnlǐ de xīn bànfǎ",
+      "ko": "사무동 관리의 새 방법"
+     }
+    ],
+    "answer": "D",
+    "explanation": "“决定从七月一日起调整……管理办法”이 주제문입니다. 야근과 주말은 그 안의 세부 항목입니다.",
+    "skill": "주제"
+   },
+   {
+    "question_id": "BCT-R1-G03-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "要加班到晚上十点的员工应该怎么做？",
+     "pinyin": "Yào jiābān dào wǎnshang shídiǎn de yuángōng yīnggāi zěnme zuò?",
+     "ko": "밤 10시까지 야근하려는 직원은 어떻게 해야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "九点以后登记",
+      "pinyin": "Jiǔdiǎn yǐhòu dēngjì",
+      "ko": "9시 이후에 기록한다"
+     },
+     {
+      "key": "B",
+      "zh": "下午五点前申请",
+      "pinyin": "Xiàwǔ wǔdiǎn qián shēnqǐng",
+      "ko": "오후 5시 전에 신청한다"
+     },
+     {
+      "key": "C",
+      "zh": "给经理打电话",
+      "pinyin": "Gěi jīnglǐ dǎ diànhuà",
+      "ko": "매니저에게 전화한다"
+     },
+     {
+      "key": "D",
+      "zh": "第二天再说明",
+      "pinyin": "Dì'èrtiān zài shuōmíng",
+      "ko": "다음 날 설명한다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "2번 항목의 当天下午五点以前이 기한입니다. 登记는 주말 출입에 필요한 절차입니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G03-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "根据通知，下列哪项不正确？",
+     "pinyin": "Gēnjù tōngzhī, xiàliè nǎxiàng bú zhèngquè?",
+     "ko": "통지에 따르면 다음 중 틀린 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "周末不能进入办公楼",
+      "pinyin": "Zhōumò bùnéng jìnrù bàngōnglóu",
+      "ko": "주말에는 사무동에 들어갈 수 없다"
+     },
+     {
+      "key": "B",
+      "zh": "新办法七月开始实行",
+      "pinyin": "Xīn bànfǎ qīyuè kāishǐ shíxíng",
+      "ko": "새 방법은 7월부터 시행한다"
+     },
+     {
+      "key": "C",
+      "zh": "最后走的人要关空调",
+      "pinyin": "Zuìhòu zǒu de rén yào guān kōngtiáo",
+      "ko": "마지막에 나가는 사람이 에어컨을 꺼야 한다"
+     },
+     {
+      "key": "D",
+      "zh": "办公楼早上七点开门",
+      "pinyin": "Bàngōnglóu zǎoshang qīdiǎn kāimén",
+      "ko": "사무동은 오전 7시에 문을 연다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "“不正确”를 묻는 문제입니다. 주말에도 사원증을 보여 주고 기록하면 들어갈 수 있습니다. 질문의 不에 표시하고 푸세요.",
+    "skill": "불일치"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G04",
+  "section": "reading",
+  "part": 1,
+  "title": "표: 고속열차 시간",
+  "kind": "table",
+  "paragraphs": [
+   {
+    "zh": "开车前三十分钟停止网上售票。",
+    "pinyin": "Kāichē qián sānshí fēnzhōng tíngzhǐ wǎngshàng shòupiào.",
+    "ko": "출발 30분 전에 온라인 판매를 마칩니다."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "上海—北京　8月12日车票信息",
+    "pinyin": "Shànghǎi– Běijīng 8 yuè 12 rì chēpiào xìnxī",
+    "ko": "상하이–베이징 8월 12일 열차표 정보"
+   },
+   "head": [
+    {
+     "zh": "车次",
+     "pinyin": "Chēcì",
+     "ko": "열차 번호"
+    },
+    {
+     "zh": "出发",
+     "pinyin": "Chūfā",
+     "ko": "출발"
+    },
+    {
+     "zh": "到达",
+     "pinyin": "Dàodá",
+     "ko": "도착"
+    },
+    {
+     "zh": "全程时间",
+     "pinyin": "Quánchéng shíjiān",
+     "ko": "소요 시간"
+    },
+    {
+     "zh": "二等座",
+     "pinyin": "Èrděngzuò",
+     "ko": "2등석"
+    },
+    {
+     "zh": "余票",
+     "pinyin": "Yúpiào",
+     "ko": "남은 표"
+    }
+   ],
+   "rows": [
+    [
+     "G102",
+     "07:20",
+     "11:50",
+     "4小时30分",
+     "553元",
+     "无"
+    ],
+    [
+     "G118",
+     "08:30",
+     "13:20",
+     "4小时50分",
+     "553元",
+     "有"
+    ],
+    [
+     "G126",
+     "09:45",
+     "14:10",
+     "4小时25分",
+     "576元",
+     "有"
+    ],
+    [
+     "D310",
+     "08:05",
+     "15:35",
+     "7小时30分",
+     "360元",
+     "有"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G04-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "哪趟车用的时间最短？",
+     "pinyin": "Nǎ tàng chē yòng de shíjiān zuì duǎn?",
+     "ko": "시간이 가장 적게 걸리는 열차는 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "G102",
+      "pinyin": "",
+      "ko": "G102"
+     },
+     {
+      "key": "B",
+      "zh": "G118",
+      "pinyin": "",
+      "ko": "G118"
+     },
+     {
+      "key": "C",
+      "zh": "D310",
+      "pinyin": "",
+      "ko": "D310"
+     },
+     {
+      "key": "D",
+      "zh": "G126",
+      "pinyin": "",
+      "ko": "G126"
+     }
+    ],
+    "answer": "D",
+    "explanation": "소요 시간(全程时间) 열만 비교하면 4시간 25분인 G126이 가장 짧습니다.",
+    "skill": "표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G04-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "小王下午两点以前要到北京，他可以买哪趟车的票？",
+     "pinyin": "Xiǎo Wáng xiàwǔ liǎngdiǎn yǐqián yào dào Běijīng, tā kěyǐ mǎi nǎ tàng chē de piào?",
+     "ko": "샤오왕은 오후 2시 전에 베이징에 도착해야 합니다. 어느 열차표를 살 수 있습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "G118",
+      "pinyin": "",
+      "ko": "G118"
+     },
+     {
+      "key": "B",
+      "zh": "D310",
+      "pinyin": "",
+      "ko": "D310"
+     },
+     {
+      "key": "C",
+      "zh": "G126",
+      "pinyin": "",
+      "ko": "G126"
+     },
+     {
+      "key": "D",
+      "zh": "G102",
+      "pinyin": "",
+      "ko": "G102"
+     }
+    ],
+    "answer": "A",
+    "explanation": "2시(14:00) 전에 도착하는 열차는 G102와 G118인데, G102는 남은 표가 无(없음)입니다. 조건 두 개를 모두 확인해야 합니다.",
+    "skill": "조건 찾기"
+   },
+   {
+    "question_id": "BCT-R1-G04-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "关于D310，下列哪项正确？",
+     "pinyin": "Guānyú D310, xiàliè nǎxiàng zhèngquè?",
+     "ko": "D310에 대해 맞는 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "出发最早",
+      "pinyin": "Chūfā zuìzǎo",
+      "ko": "가장 일찍 출발한다"
+     },
+     {
+      "key": "B",
+      "zh": "票价最低",
+      "pinyin": "Piàojià zuìdī",
+      "ko": "표값이 가장 싸다"
+     },
+     {
+      "key": "C",
+      "zh": "已经没有票了",
+      "pinyin": "Yǐjīng méiyǒu piào le",
+      "ko": "이미 표가 없다"
+     },
+     {
+      "key": "D",
+      "zh": "五个小时就能到",
+      "pinyin": "Wǔgè xiǎoshí jiù néng dào",
+      "ko": "5시간이면 도착한다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "D310은 360위안으로 가장 쌉니다. 가장 일찍 출발하는 것은 G102이고, D310은 7시간 30분이 걸립니다.",
+    "skill": "표 읽기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G05",
+  "section": "reading",
+  "part": 1,
+  "title": "도표: 분기별 매출",
+  "kind": "chart",
+  "paragraphs": [
+   {
+    "zh": "该公司2025年7月推出了新款空气净化器，并开始在网上销售。",
+    "pinyin": "Gāi gōngsī 2025 nián 7 yuè tuīchū le xīnkuǎn kōngqì jìnghuàqì, bìng kāishǐ zài wǎngshàng xiāoshòu.",
+    "ko": "이 회사는 2025년 7월에 새 공기청정기를 내놓고 온라인 판매를 시작했습니다."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "某公司2024年和2025年各季度销售额（万元）",
+    "pinyin": "Mǒu gōngsī 2024 nián hé 2025 nián gè jìdù xiāoshòu'é (wànyuán)",
+    "ko": "어느 회사의 2024년과 2025년 분기별 매출(만 위안)"
+   },
+   "head": [
+    {
+     "zh": "季度",
+     "pinyin": "Jìdù",
+     "ko": "분기"
+    },
+    {
+     "zh": "2024年",
+     "pinyin": "2024 nián",
+     "ko": "2024년"
+    },
+    {
+     "zh": "2025年",
+     "pinyin": "2025 nián",
+     "ko": "2025년"
+    }
+   ],
+   "rows": [
+    [
+     "第一季度",
+     "320",
+     "400"
+    ],
+    [
+     "第二季度",
+     "450",
+     "430"
+    ],
+    [
+     "第三季度",
+     "500",
+     "650"
+    ],
+    [
+     "第四季度",
+     "680",
+     "700"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G05-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "2025年哪个季度的销售额比上一年低？",
+     "pinyin": "2025 nián nǎge jìdù de xiāoshòu'é bǐ shàng yìnián dī?",
+     "ko": "2025년에 매출이 전년보다 낮은 분기는 언제입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "第四季度",
+      "pinyin": "Dìsì jìdù",
+      "ko": "4분기"
+     },
+     {
+      "key": "B",
+      "zh": "第一季度",
+      "pinyin": "Dìyī jìdù",
+      "ko": "1분기"
+     },
+     {
+      "key": "C",
+      "zh": "第二季度",
+      "pinyin": "Dì'èr jìdù",
+      "ko": "2분기"
+     },
+     {
+      "key": "D",
+      "zh": "第三季度",
+      "pinyin": "Dìsān jìdù",
+      "ko": "3분기"
+     }
+    ],
+    "answer": "C",
+    "explanation": "2분기만 450에서 430으로 줄었습니다. 比上一年低는 ‘전년보다 낮다’입니다.",
+    "skill": "도표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G05-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "和2024年相比，2025年哪个季度增长得最多？",
+     "pinyin": "Hé 2024 nián xiāngbǐ, 2025 nián nǎge jìdù zēngzhǎng de zuì duō?",
+     "ko": "2024년과 비교해 2025년에 가장 많이 늘어난 분기는 언제입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "第一季度",
+      "pinyin": "Dìyī jìdù",
+      "ko": "1분기"
+     },
+     {
+      "key": "B",
+      "zh": "第四季度",
+      "pinyin": "Dìsì jìdù",
+      "ko": "4분기"
+     },
+     {
+      "key": "C",
+      "zh": "第二季度",
+      "pinyin": "Dì'èr jìdù",
+      "ko": "2분기"
+     },
+     {
+      "key": "D",
+      "zh": "第三季度",
+      "pinyin": "Dìsān jìdù",
+      "ko": "3분기"
+     }
+    ],
+    "answer": "D",
+    "explanation": "증가액은 1분기 80, 3분기 150, 4분기 20입니다. 매출이 가장 큰 4분기와 혼동하지 마세요.",
+    "skill": "도표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G05-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "第三季度增长的原因最可能是什么？",
+     "pinyin": "Dìsān jìdù zēngzhǎng de yuányīn zuì kěnéng shì shénme?",
+     "ko": "3분기에 늘어난 이유로 가장 가능성이 큰 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "关闭了一些商店",
+      "pinyin": "Guānbì le yìxiē shāngdiàn",
+      "ko": "매장 일부를 닫아서"
+     },
+     {
+      "key": "B",
+      "zh": "推出新产品并在网上销售",
+      "pinyin": "Tuīchū xīn chǎnpǐn bìng zài wǎngshàng xiāoshòu",
+      "ko": "새 제품을 내놓고 온라인에서 팔아서"
+     },
+     {
+      "key": "C",
+      "zh": "产品价格提高了",
+      "pinyin": "Chǎnpǐn jiàgé tígāo le",
+      "ko": "제품 가격을 올려서"
+     },
+     {
+      "key": "D",
+      "zh": "减少了广告费用",
+      "pinyin": "Jiǎnshǎo le guǎnggào fèiyòng",
+      "ko": "광고비를 줄여서"
+     }
+    ],
+    "answer": "B",
+    "explanation": "7월은 3분기에 속합니다. 도표 아래의 설명과 숫자를 연결하는 문제입니다.",
+    "skill": "이유"
+   },
+   {
+    "question_id": "BCT-R1-G05-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "2025年全年的销售额是多少？",
+     "pinyin": "2025 nián quánnián de xiāoshòu'é shì duōshǎo?",
+     "ko": "2025년 한 해의 매출은 얼마입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "1950万元",
+      "pinyin": "1950 wànyuán",
+      "ko": "1950만 위안"
+     },
+     {
+      "key": "B",
+      "zh": "2080万元",
+      "pinyin": "2080 wànyuán",
+      "ko": "2080만 위안"
+     },
+     {
+      "key": "C",
+      "zh": "2180万元",
+      "pinyin": "2180 wànyuán",
+      "ko": "2180만 위안"
+     },
+     {
+      "key": "D",
+      "zh": "2280万元",
+      "pinyin": "2280 wànyuán",
+      "ko": "2280만 위안"
+     }
+    ],
+    "answer": "C",
+    "explanation": "400 + 430 + 650 + 700 = 2180입니다. 1950은 2024년의 합계입니다. 계산 문제는 연도 열부터 확인하세요.",
+    "skill": "도표 계산"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G06",
+  "section": "reading",
+  "part": 1,
+  "title": "글: 먼저 써 보고 사기",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "过去，人们买家具、家电时主要在商店里看样品，回家以后才发现大小不合适或者颜色不协调，退货十分麻烦。近几年，不少企业推出了“先试后买”的服务：顾客可以把商品带回家试用一段时间，满意再付款，不满意可以免费退回。",
+    "pinyin": "Guòqù, rénmen mǎi jiājù, jiādiàn shí zhǔyào zài shāngdiàn lǐ kàn yàngpǐn, huíjiā yǐhòu cái fāxiàn dàxiǎo bù héshì huòzhě yánsè bù xiétiáo, tuìhuò shífēn máfan. Jìnjǐnián, bùshǎo qǐyè tuīchū le “xiānshì hòumǎi” de fúwù: gùkè kěyǐ bǎ shāngpǐn dài huíjiā shìyòng yíduàn shíjiān, mǎnyì zài fùkuǎn, bù mǎnyì kěyǐ miǎnfèi tuìhuí.",
+    "ko": "예전에는 가구나 가전을 살 때 주로 매장에서 견본을 보았고, 집에 와서야 크기가 맞지 않거나 색이 어울리지 않는 것을 알게 되어 반품이 매우 번거로웠습니다. 최근 몇 년 사이 많은 기업이 ‘먼저 써 보고 사기’ 서비스를 내놓았습니다. 고객은 상품을 집에 가져가 일정 기간 써 보고, 만족하면 돈을 내고 만족하지 않으면 무료로 돌려보낼 수 있습니다."
+   },
+   {
+    "zh": "很多人担心这样做会让企业赔钱。实际上，真正退货的顾客并不多。一方面，愿意申请试用的人本来就有购买需求；另一方面，商品在家里用了几天以后，人们会慢慢习惯它，觉得它已经是自己的东西了，舍不得退回去。",
+    "pinyin": "Hěnduō rén dānxīn zhèyàng zuò huì ràng qǐyè péiqián. Shíjìshàng, zhēnzhèng tuìhuò de gùkè bìng bù duō. Yìfāngmiàn, yuànyì shēnqǐng shìyòng de rén běnlái jiù yǒu gòumǎi xūqiú; lìngyì fāngmiàn, shāngpǐn zài jiālǐ yòng le jǐtiān yǐhòu, rénmen huì mànmàn xíguàn tā, juéde tā yǐjīng shì zìjǐ de dōngxi le, shěbude tuìhuíqù.",
+    "ko": "이렇게 하면 기업이 손해를 볼 것이라고 걱정하는 사람이 많습니다. 실제로는 정말 반품하는 고객이 많지 않습니다. 한편으로 써 보기를 신청하는 사람은 원래 살 필요가 있고, 다른 한편으로 상품을 집에서 며칠 쓰고 나면 점점 익숙해져 이미 자기 물건처럼 느끼고 돌려보내기 아까워하기 때문입니다."
+   },
+   {
+    "zh": "当然，这种方式并不适合所有商品。如果商品的质量不过硬，试用只会让缺点更快地暴露出来。此外，运输和清洁也需要一笔不小的费用。所以，企业在采用这种方式以前，应该先算好这笔账。",
+    "pinyin": "Dāngrán, zhèzhǒng fāngshì bìng bú shìhé suǒyǒu shāngpǐn. Rúguǒ shāngpǐn de zhìliàng bú guòyìng, shìyòng zhǐ huì ràng quēdiǎn gèng kuài de bàolù chūlái. Cǐwài, yùnshū hé qīngjié yě xūyào yìbǐ bùxiǎo de fèiyòng. Suǒyǐ, qǐyè zài cǎiyòng zhèzhǒng fāngshì yǐqián, yīnggāi xiān suàn hǎo zhèbǐ zhàng.",
+    "ko": "물론 이 방식이 모든 상품에 맞는 것은 아닙니다. 품질이 뛰어나지 않으면 써 보기는 단점을 더 빨리 드러낼 뿐입니다. 또한 운송과 세척에도 적지 않은 비용이 듭니다. 그래서 기업은 이 방식을 쓰기 전에 먼저 비용을 잘 따져 봐야 합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G06-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "“先试后买”主要解决了什么问题？",
+     "pinyin": "“Xiānshì hòumǎi” zhǔyào jiějué le shénme wèntí?",
+     "ko": "‘先试后买’는 주로 어떤 문제를 해결했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "商店离家太远",
+      "pinyin": "Shāngdiàn líjiā tài yuǎn",
+      "ko": "매장이 집에서 너무 먼 문제"
+     },
+     {
+      "key": "B",
+      "zh": "家电的价格太高",
+      "pinyin": "Jiādiàn de jiàgé tài gāo",
+      "ko": "가전 가격이 너무 비싼 문제"
+     },
+     {
+      "key": "C",
+      "zh": "商品的种类太少",
+      "pinyin": "Shāngpǐn de zhǒnglèi tài shǎo",
+      "ko": "상품 종류가 너무 적은 문제"
+     },
+     {
+      "key": "D",
+      "zh": "买回家才发现不合适",
+      "pinyin": "Mǎi huíjiā cái fāxiàn bù héshì",
+      "ko": "사 온 뒤에야 맞지 않는 것을 알게 되는 문제"
+     }
+    ],
+    "answer": "D",
+    "explanation": "첫 문단에서 过去(예전)의 문제를 말하고 近几年(최근)의 해결책을 소개합니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G06-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "真正退货的顾客为什么不多？",
+     "pinyin": "Zhēnzhèng tuìhuò de gùkè wèishénme bù duō?",
+     "ko": "정말 반품하는 고객은 왜 많지 않습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "用习惯了，舍不得退",
+      "pinyin": "Yòng xíguàn le, shěbude tuì",
+      "ko": "익숙해져서 돌려보내기 아까워서"
+     },
+     {
+      "key": "B",
+      "zh": "退货要付很多钱",
+      "pinyin": "Tuìhuò yào fù hěnduō qián",
+      "ko": "반품에 돈이 많이 들어서"
+     },
+     {
+      "key": "C",
+      "zh": "试用的时间太短",
+      "pinyin": "Shìyòng de shíjiān tài duǎn",
+      "ko": "써 보는 기간이 너무 짧아서"
+     },
+     {
+      "key": "D",
+      "zh": "企业不同意退货",
+      "pinyin": "Qǐyè bù tóngyì tuìhuò",
+      "ko": "기업이 반품을 받아 주지 않아서"
+     }
+    ],
+    "answer": "A",
+    "explanation": "一方面……另一方面……로 두 가지 이유를 듭니다. 舍不得는 ‘아까워하다’입니다. 반품은 무료라고 했습니다.",
+    "skill": "이유"
+   },
+   {
+    "question_id": "BCT-R1-G06-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "第三段中的“过硬”是什么意思？",
+     "pinyin": "Dìsānduàn zhōng de “guòyìng” shì shénme yìsi?",
+     "ko": "셋째 문단의 ‘过硬’은 무슨 뜻입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "太重了",
+      "pinyin": "Tài zhòng le",
+      "ko": "너무 무겁다"
+     },
+     {
+      "key": "B",
+      "zh": "不够软",
+      "pinyin": "Búgòu ruǎn",
+      "ko": "충분히 부드럽지 않다"
+     },
+     {
+      "key": "C",
+      "zh": "非常好",
+      "pinyin": "Fēicháng hǎo",
+      "ko": "매우 좋다"
+     },
+     {
+      "key": "D",
+      "zh": "很普通",
+      "pinyin": "Hěn pǔtōng",
+      "ko": "아주 평범하다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "不过硬이면 단점이 드러난다고 했으므로, 过硬은 품질이 믿을 만하게 좋다는 뜻입니다. 글자 뜻(딱딱하다)이 아니라 문맥으로 풀어야 합니다.",
+    "skill": "단어 추측"
+   },
+   {
+    "question_id": "BCT-R1-G06-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "作者认为企业应该怎么做？",
+     "pinyin": "Zuòzhě rènwéi qǐyè yīnggāi zěnme zuò?",
+     "ko": "글쓴이는 기업이 어떻게 해야 한다고 생각합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "先考虑质量和成本",
+      "pinyin": "Xiān kǎolǜ zhìliàng hé chéngběn",
+      "ko": "먼저 품질과 비용을 고려한다"
+     },
+     {
+      "key": "B",
+      "zh": "不再接受退货",
+      "pinyin": "Búzài jiēshòu tuìhuò",
+      "ko": "더는 반품을 받지 않는다"
+     },
+     {
+      "key": "C",
+      "zh": "只在商店里卖东西",
+      "pinyin": "Zhǐ zài shāngdiàn lǐ mài dōngxi",
+      "ko": "매장에서만 판다"
+     },
+     {
+      "key": "D",
+      "zh": "马上提供试用服务",
+      "pinyin": "Mǎshàng tígōng shìyòng fúwù",
+      "ko": "바로 써 보기 서비스를 제공한다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "마지막 문단이 글쓴이의 의견입니다. 算账는 여기서 ‘비용을 따지다’입니다.",
+    "skill": "의견"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G07",
+  "section": "reading",
+  "part": 1,
+  "title": "회의 일정표",
+  "kind": "table",
+  "paragraphs": [
+   {
+    "zh": "会议地点：总部大楼八层会议室。请参会人员提前十分钟签到。",
+    "pinyin": "Huìyì dìdiǎn: zǒngbù dàlóu bācéng huìyìshì. Qǐng cānhuì rényuán tíqián shífēnzhōng qiāndào.",
+    "ko": "장소: 본사 건물 8층 회의실. 참석자는 10분 전에 서명해 주십시오."
+   },
+   {
+    "zh": "十二点在二层餐厅举行欢迎午宴，需要素食的来宾请提前告知秘书处。",
+    "pinyin": "Shí'èrdiǎn zài èrcéng cāntīng jǔxíng huānyíng wǔyàn, xūyào sùshí de láibīn qǐng tíqián gàozhī mìshūchù.",
+    "ko": "12시에 2층 식당에서 환영 오찬이 있습니다. 채식이 필요한 분은 비서실에 미리 알려 주십시오."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "中韩合作项目会议安排",
+    "pinyin": "Zhōnghán hézuò xiàngmù huìyì ānpái",
+    "ko": "한중 협력 프로젝트 회의 일정"
+   },
+   "head": [
+    {
+     "zh": "时间",
+     "pinyin": "Shíjiān",
+     "ko": "시간"
+    },
+    {
+     "zh": "内容",
+     "pinyin": "Nèiróng",
+     "ko": "내용"
+    },
+    {
+     "zh": "负责人",
+     "pinyin": "Fùzérén",
+     "ko": "담당자"
+    }
+   ],
+   "rows": [
+    [
+     "9:00—9:15",
+     "双方代表致辞",
+     "王明、金总"
+    ],
+    [
+     "9:15—9:45",
+     "介绍上半年工作情况",
+     "李芳"
+    ],
+    [
+     "9:45—10:30",
+     "讨论下半年预算",
+     "双方代表"
+    ],
+    [
+     "10:45—11:30",
+     "参观新生产线",
+     "赵强"
+    ],
+    [
+     "11:30—12:00",
+     "签署合作协议",
+     "王明、金总"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G07-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "参会人员最晚应该几点签到？",
+     "pinyin": "Cānhuì rényuán zuìwǎn yīnggāi jǐdiǎn qiāndào?",
+     "ko": "참석자는 늦어도 몇 시에 서명해야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "八点五十分",
+      "pinyin": "Bādiǎn wǔ shífēn",
+      "ko": "8시 50분"
+     },
+     {
+      "key": "B",
+      "zh": "九点",
+      "pinyin": "Jiǔdiǎn",
+      "ko": "9시"
+     },
+     {
+      "key": "C",
+      "zh": "九点十五分",
+      "pinyin": "Jiǔdiǎn shíwǔfēn",
+      "ko": "9시 15분"
+     },
+     {
+      "key": "D",
+      "zh": "十点半",
+      "pinyin": "Shí diǎn bàn",
+      "ko": "10시 반"
+     }
+    ],
+    "answer": "A",
+    "explanation": "회의가 9시에 시작하고 提前十分钟签到이므로 8시 50분입니다.",
+    "skill": "시간 계산"
+   },
+   {
+    "question_id": "BCT-R1-G07-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "想了解上半年的工作，应该听谁介绍？",
+     "pinyin": "Xiǎng liǎojiě shàngbànnián de gōngzuò, yīnggāi tīng shéi jièshào?",
+     "ko": "상반기 업무를 알려면 누구의 소개를 들어야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "秘书处",
+      "pinyin": "Mìshūchù",
+      "ko": "비서실"
+     },
+     {
+      "key": "B",
+      "zh": "王明",
+      "pinyin": "Wáng Míng",
+      "ko": "왕밍"
+     },
+     {
+      "key": "C",
+      "zh": "李芳",
+      "pinyin": "Lǐ Fāng",
+      "ko": "리팡"
+     },
+     {
+      "key": "D",
+      "zh": "赵强",
+      "pinyin": "Zhào Qiáng",
+      "ko": "자오창"
+     }
+    ],
+    "answer": "C",
+    "explanation": "표에서 上半年工作情况 행의 담당자를 찾습니다.",
+    "skill": "표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G07-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "关于这次会议，下列哪项正确？",
+     "pinyin": "Guānyú zhècì huìyì, xiàliè nǎxiàng zhèngquè?",
+     "ko": "이 회의에 대해 맞는 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "所有人都要吃素食",
+      "pinyin": "Suǒyǒurén dōu yào chī sùshí",
+      "ko": "모두 채식을 해야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "签协议前先参观",
+      "pinyin": "Qiān xiéyì qián xiān cānguān",
+      "ko": "협약 서명 전에 견학을 한다"
+     },
+     {
+      "key": "C",
+      "zh": "会议中间没有休息",
+      "pinyin": "Huìyì zhōngjiān méiyǒu xiūxi",
+      "ko": "회의 중 쉬는 시간이 없다"
+     },
+     {
+      "key": "D",
+      "zh": "午宴在八层举行",
+      "pinyin": "Wǔyàn zài bācéng jǔxíng",
+      "ko": "오찬은 8층에서 열린다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "견학(10:45)이 서명(11:30)보다 먼저입니다. 10:30~10:45는 쉬는 시간이고 오찬은 2층입니다.",
+    "skill": "일치"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G08",
+  "section": "reading",
+  "part": 1,
+  "title": "통지: 엘리베이터 점검",
+  "kind": "notice",
+  "paragraphs": [
+   {
+    "zh": "关于电梯检修的通知",
+    "pinyin": "Guānyú diàntī jiǎnxiū de tōngzhī",
+    "ko": "엘리베이터 점검 통지"
+   },
+   {
+    "zh": "尊敬的各位用户：昨天日常检查时，工作人员发现东侧电梯运行时有异常声音。为了保障大家的安全，该电梯从明天早上七点起暂停使用，预计需要两天时间更换零件。",
+    "pinyin": "Zūnjìng de gèwèi yònghù: zuótiān rìcháng jiǎnchá shí, gōngzuò rényuán fāxiàn dōngcè diàntī yùnxíng shí yǒu yìcháng shēngyīn. Wèile bǎozhàng dàjiā de ānquán, gāi diàntī cóng míngtiān zǎoshang qīdiǎn qǐ zàntíng shǐyòng, yùjì xūyào liǎngtiān shíjiān gēnghuàn língjiàn.",
+    "ko": "이용자 여러분께: 어제 일상 점검에서 직원이 동쪽 엘리베이터가 움직일 때 이상한 소리가 나는 것을 발견했습니다. 여러분의 안전을 위해 이 엘리베이터는 내일 오전 7시부터 운행을 멈추며, 부품 교체에 이틀이 걸릴 것으로 예상합니다."
+   },
+   {
+    "zh": "更换以后，还要经过安全部门的检查，合格后才能重新开放，具体时间另行通知。",
+    "pinyin": "Gēnghuàn yǐhòu, háiyào jīngguò ānquán bùmén de jiǎnchá, hégé hòu cáinéng chóngxīn kāifàng, jùtǐ shíjiān lìngxíng tōngzhī.",
+    "ko": "교체한 뒤에도 안전 부서의 검사를 거쳐 합격해야 다시 운행하며, 정확한 시간은 따로 알려 드리겠습니다."
+   },
+   {
+    "zh": "检修期间，请使用西侧电梯。上下班高峰时人比较多，建议五层以下的用户走楼梯。",
+    "pinyin": "Jiǎnxiū qījiān, qǐng shǐyòng xīcè diàntī. Shàngxiàbān gāofēng shírén bǐjiào duō, jiànyì wǔcéng yǐxià de yònghù zǒu lóutī.",
+    "ko": "점검 기간에는 서쪽 엘리베이터를 이용해 주십시오. 출퇴근 시간에는 사람이 많으니 5층 이하 이용자는 계단을 이용하시기 바랍니다."
+   },
+   {
+    "zh": "物业管理处　三月四日",
+    "pinyin": "Wùyè guǎnlǐ chù sānyuè sìrì",
+    "ko": "관리사무소 3월 4일"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G08-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "东侧电梯为什么要停用？",
+     "pinyin": "Dōngcè diàntī wèishénme yào tíngyòng?",
+     "ko": "동쪽 엘리베이터는 왜 멈춥니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "使用的人太少",
+      "pinyin": "Shǐyòng de rén tài shǎo",
+      "ko": "이용자가 너무 적어서"
+     },
+     {
+      "key": "B",
+      "zh": "大楼要停电",
+      "pinyin": "Dàlóu yào tíngdiàn",
+      "ko": "건물이 정전될 예정이라서"
+     },
+     {
+      "key": "C",
+      "zh": "运行时声音不正常",
+      "pinyin": "Yùnxíng shí shēngyīn bú zhèngcháng",
+      "ko": "움직일 때 소리가 이상해서"
+     },
+     {
+      "key": "D",
+      "zh": "安全部门没有合格证",
+      "pinyin": "Ānquán bùmén méiyǒu hégézhèng",
+      "ko": "안전 부서에 합격증이 없어서"
+     }
+    ],
+    "answer": "C",
+    "explanation": "有异常声音을 声音不正常으로 바꿔 말했습니다.",
+    "skill": "바꿔 말하기"
+   },
+   {
+    "question_id": "BCT-R1-G08-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "电梯从哪天开始停用？",
+     "pinyin": "Diàntī cóng nǎtiān kāishǐ tíngyòng?",
+     "ko": "엘리베이터는 언제부터 멈춥니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "三月五日",
+      "pinyin": "Sānyuè wǔrì",
+      "ko": "3월 5일"
+     },
+     {
+      "key": "B",
+      "zh": "三月七日",
+      "pinyin": "Sānyuè qīrì",
+      "ko": "3월 7일"
+     },
+     {
+      "key": "C",
+      "zh": "三月四日",
+      "pinyin": "Sānyuè sìrì",
+      "ko": "3월 4일"
+     },
+     {
+      "key": "D",
+      "zh": "三月三日",
+      "pinyin": "Sānyuè sānrì",
+      "ko": "3월 3일"
+     }
+    ],
+    "answer": "A",
+    "explanation": "통지 날짜가 3월 4일이고 从明天早上七点起이므로 3월 5일입니다. 날짜는 맨 아래에 있습니다.",
+    "skill": "시간 계산"
+   },
+   {
+    "question_id": "BCT-R1-G08-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "根据通知，可以知道什么？",
+     "pinyin": "Gēnjù tōngzhī, kěyǐ zhīdào shénme?",
+     "ko": "통지에서 알 수 있는 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "五层以下不能坐电梯",
+      "pinyin": "Wǔcéng yǐxià bùnéng zuòdiàntī",
+      "ko": "5층 이하는 엘리베이터를 탈 수 없다"
+     },
+     {
+      "key": "B",
+      "zh": "恢复使用的时间还没确定",
+      "pinyin": "Huīfù shǐyòng de shíjiān hái méi quèdìng",
+      "ko": "재운행 시간은 아직 정해지지 않았다"
+     },
+     {
+      "key": "C",
+      "zh": "两部电梯都有问题",
+      "pinyin": "Liǎngbù diàntī dōu yǒu wèntí",
+      "ko": "두 엘리베이터 모두 문제가 있다"
+     },
+     {
+      "key": "D",
+      "zh": "两天后一定能使用",
+      "pinyin": "Liǎngtiān hòu yídìng néng shǐyòng",
+      "ko": "이틀 뒤면 반드시 쓸 수 있다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "另行通知는 ‘따로 알리겠다’입니다. 이틀은 교체 기간일 뿐이고 검사가 남아 있습니다.",
+    "skill": "일치"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G09",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 편의점의 물건 배치",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "走进便利店，你会发现饮料和牛奶几乎总是放在最里面。这并不是偶然的。大部分顾客进店就是为了买饮料，把它们放在最里面，顾客就不得不穿过整个商店，途中很可能顺手拿起面包、零食等本来没打算买的东西。",
+    "pinyin": "Zǒujìn biànlìdiàn, nǐ huì fāxiàn yǐnliào hé niúnǎi jīhū zǒngshì fàngzài zuì lǐmiàn. Zhè bìng búshì ǒurán de. Dàbùfen gùkè jìn diàn jiùshì wèile mǎi yǐnliào, bǎ tāmen fàngzài zuì lǐmiàn, gùkè jiù bùdébù chuānguò zhěnggè shāngdiàn, túzhōng hěn kěnéng shùnshǒu náqǐ miànbāo, língshí děng běnlái méi dǎsuàn mǎi de dōngxi.",
+    "ko": "편의점에 들어가면 음료와 우유가 거의 늘 가장 안쪽에 있습니다. 우연이 아닙니다. 고객 대부분은 음료를 사러 들어오는데, 이를 가장 안쪽에 두면 고객은 가게 전체를 지나야 하고, 가는 길에 원래 살 생각이 없던 빵이나 간식을 집어 들기 쉽습니다."
+   },
+   {
+    "zh": "收银台旁边的安排也有学问。那里通常摆着口香糖、巧克力和电池，这些商品体积小、价格低，顾客排队付款时不用多想就会放进购物篮。",
+    "pinyin": "Shōuyíntái pángbiān de ānpái yě yǒu xuéwèn. Nàlǐ tōngcháng bǎi zhe kǒuxiāngtáng, qiǎokèlì hé diànchí, zhèxiē shāngpǐn tǐjīxiǎo, jiàgédī, gùkè páiduì fùkuǎn shí búyòng duō xiǎng jiù huì fàngjìn gòuwùlán.",
+    "ko": "계산대 옆 배치에도 요령이 있습니다. 그곳에는 보통 껌, 초콜릿, 건전지가 있는데, 작고 값이 싸서 고객이 줄을 서 있는 동안 별 고민 없이 장바구니에 넣습니다."
+   },
+   {
+    "zh": "此外，利润高的商品往往放在与眼睛高度相同的位置，因为那里最容易被看到。如果想省钱，不妨弯下腰，看看最下面一层。",
+    "pinyin": "Cǐwài, lìrùn gāo de shāngpǐn wǎngwǎng fàngzài yǔ yǎnjīng gāodù xiāngtóng de wèizhì, yīnwèi nàlǐ zuì róngyì bèi kàndào. Rúguǒ xiǎng shěngqián, bùfáng wān xiàyāo, kànkan zuì xiàmiàn yìcéng.",
+    "ko": "또 이윤이 높은 상품은 흔히 눈높이에 놓입니다. 가장 눈에 잘 띄기 때문입니다. 돈을 아끼고 싶다면 허리를 숙여 맨 아래 칸을 보는 것도 좋습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G09-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "便利店为什么把饮料放在最里面？",
+     "pinyin": "Biànlìdiàn wèishénme bǎ yǐnliào fàngzài zuì lǐmiàn?",
+     "ko": "편의점은 왜 음료를 가장 안쪽에 둡니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "饮料的体积太大",
+      "pinyin": "Yǐnliào de tǐjī tàidà",
+      "ko": "음료 부피가 너무 커서"
+     },
+     {
+      "key": "B",
+      "zh": "里面的温度更低",
+      "pinyin": "Lǐmiàn de wēndù gèng dī",
+      "ko": "안쪽 온도가 더 낮아서"
+     },
+     {
+      "key": "C",
+      "zh": "买饮料的顾客不多",
+      "pinyin": "Mǎi yǐnliào de gùkè bù duō",
+      "ko": "음료를 사는 고객이 적어서"
+     },
+     {
+      "key": "D",
+      "zh": "让顾客看到更多商品",
+      "pinyin": "Ràng gùkè kàndào gèng duō shāngpǐn",
+      "ko": "고객이 더 많은 상품을 보게 하려고"
+     }
+    ],
+    "answer": "D",
+    "explanation": "不得不穿过整个商店이 목적입니다. 지나는 동안 다른 물건도 사게 만드는 것입니다.",
+    "skill": "목적"
+   },
+   {
+    "question_id": "BCT-R1-G09-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "第二段中“有学问”是什么意思？",
+     "pinyin": "Dì'èrduàn zhōng “yǒu xuéwèn” shì shénme yìsi?",
+     "ko": "둘째 단락의 “有学问”은 무슨 뜻입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "需要上过大学",
+      "pinyin": "Xūyào shàng guò dàxué",
+      "ko": "대학을 나와야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "有一定的道理和方法",
+      "pinyin": "Yǒu yídìng de dàolǐ hé fāngfǎ",
+      "ko": "나름의 이치와 방법이 있다"
+     },
+     {
+      "key": "C",
+      "zh": "顾客不能理解",
+      "pinyin": "Gùkè bùnéng lǐjiě",
+      "ko": "고객이 이해할 수 없다"
+     },
+     {
+      "key": "D",
+      "zh": "价格非常便宜",
+      "pinyin": "Jiàgé fēicháng piányi",
+      "ko": "가격이 매우 싸다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "문맥으로 뜻을 묻는 문제입니다. 뒤에서 배치의 이유를 설명하므로 이치와 요령이 있다는 뜻입니다.",
+    "skill": "어휘 추론"
+   },
+   {
+    "question_id": "BCT-R1-G09-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "根据本文，最下面一层的商品怎么样？",
+     "pinyin": "Gēnjù běnwén, zuì xiàmiàn yìcéng de shāngpǐn zěnmeyàng?",
+     "ko": "글에 따르면 맨 아래 칸의 상품은 어떻습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "质量不好",
+      "pinyin": "Zhìliàng bùhǎo",
+      "ko": "품질이 나쁘다"
+     },
+     {
+      "key": "B",
+      "zh": "利润最高",
+      "pinyin": "Lìrùn zuìgāo",
+      "ko": "이윤이 가장 높다"
+     },
+     {
+      "key": "C",
+      "zh": "最容易被看到",
+      "pinyin": "Zuì róngyì bèi kàndào",
+      "ko": "가장 눈에 잘 띈다"
+     },
+     {
+      "key": "D",
+      "zh": "可能更便宜",
+      "pinyin": "Kěnéng gèng piányi",
+      "ko": "더 쌀 수 있다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "돈을 아끼려면 아래 칸을 보라고 했으므로 더 쌀 가능성이 큽니다.",
+    "skill": "추론"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G10",
+  "section": "reading",
+  "part": 1,
+  "title": "연표: 한 회사의 성장",
+  "kind": "timeline",
+  "paragraphs": [
+   {
+    "zh": "某茶饮公司发展历程",
+    "pinyin": "Mǒu chá yǐn gōngsī fāzhǎn lìchéng",
+    "ko": "어느 차 음료 회사의 발전 과정"
+   },
+   {
+    "zh": "2008—2012年　起步：公司在成都开了第一家店，只卖三种奶茶。由于味道好、价格低，很快受到附近学生的欢迎，四年内开了二十家分店，但都在本省。",
+    "pinyin": "2008–2012 nián qǐbù: gōngsī zài Chéngdū kāi le dìyījiā diàn, zhǐ mài sānzhǒng nǎichá. Yóuyú wèidào hǎo, jiàgédī, hěnkuài shòudào fùjìn xuésheng de huānyíng, sìnián nèi kāi le èrshíjiā fēndiàn, dàn dōu zài běnshěng.",
+    "ko": "2008~2012년 시작: 청두에 첫 매장을 열고 밀크티 세 종류만 팔았습니다. 맛이 좋고 값이 싸 근처 학생들에게 곧 인기를 얻어 4년 만에 지점 20곳을 열었지만, 모두 같은 성 안이었습니다."
+   },
+   {
+    "zh": "2013—2016年　扩张：公司开始允许加盟，店铺数量迅速增加到五百家。但由于管理跟不上，部分店铺出现了食品安全问题，公司的名声受到影响。",
+    "pinyin": "2013–2016 nián kuòzhāng: gōngsī kāishǐ yǔnxǔ jiāméng, diànpù shùliàng xùnsù zēngjiā dào wǔbǎijiā. Dàn yóuyú guǎnlǐ gēnbúshàng, bùfen diànpù chūxiàn le shípǐn ānquán wèntí, gōngsī de míngshēng shòudào yǐngxiǎng.",
+    "ko": "2013~2016년 확장: 가맹을 허용하면서 매장이 빠르게 500곳으로 늘었습니다. 그러나 관리가 따라가지 못해 일부 매장에서 식품 안전 문제가 생겼고, 회사의 평판이 나빠졌습니다."
+   },
+   {
+    "zh": "2017—2020年　调整：公司关闭了八十家不合格的店铺，建立了自己的培训学校和原料基地，所有员工必须通过考试才能上岗。",
+    "pinyin": "2017–2020 nián tiáozhěng: gōngsī guānbì le bāshí jiā bù hégé de diànpù, jiànlì le zìjǐ de péixùn xuéxiào hé yuánliào jīdì, suǒyǒu yuángōng bìxū tōngguò kǎoshì cáinéng shànggǎng.",
+    "ko": "2017~2020년 조정: 기준에 못 미치는 매장 80곳을 닫고 자체 교육 학교와 원료 기지를 세웠으며, 모든 직원은 시험에 합격해야 일할 수 있게 했습니다."
+   },
+   {
+    "zh": "2021年至今　走向海外：公司进入新加坡、泰国等市场，并根据当地人的口味推出了新产品。",
+    "pinyin": "2021 nián zhìjīn zǒuxiàng hǎiwài: gōngsī jìnrù Xīnjiāpō, Tàiguó děng shìchǎng, bìng gēnjù dāngdìrén de kǒuwèi tuīchū le xīn chǎnpǐn.",
+    "ko": "2021년~현재 해외 진출: 싱가포르, 태국 등에 진출했고, 현지인의 입맛에 맞춘 신제품을 내놓았습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G10-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "公司刚开始时有什么特点？",
+     "pinyin": "Gōngsī gāng kāishǐ shí yǒu shénme tèdiǎn?",
+     "ko": "회사는 초기에 어떤 특징이 있었습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "店铺都在外省",
+      "pinyin": "Diànpù dōu zài wàishěng",
+      "ko": "매장이 모두 다른 성에 있었다"
+     },
+     {
+      "key": "B",
+      "zh": "价格比较高",
+      "pinyin": "Jiàgé bǐjiào gāo",
+      "ko": "가격이 비싼 편이었다"
+     },
+     {
+      "key": "C",
+      "zh": "产品种类很少",
+      "pinyin": "Chǎnpǐn zhǒnglèi hěnshǎo",
+      "ko": "제품 종류가 적었다"
+     },
+     {
+      "key": "D",
+      "zh": "主要顾客是老人",
+      "pinyin": "Zhǔyào gùkè shì lǎorén",
+      "ko": "주 고객이 노인이었다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "只卖三种奶茶가 근거입니다. 매장은 本省, 고객은 학생, 가격은 낮았습니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G10-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "第二个时期公司出现了什么问题？",
+     "pinyin": "Dì'èrgè shíqī gōngsī chūxiàn le shénme wèntí?",
+     "ko": "두 번째 시기에 회사에 어떤 문제가 생겼습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "管理没有跟上发展速度",
+      "pinyin": "Guǎnlǐ méiyǒu gēnshàng fāzhǎn sùdù",
+      "ko": "관리가 성장 속도를 따라가지 못했다"
+     },
+     {
+      "key": "B",
+      "zh": "没有人愿意加盟",
+      "pinyin": "Méiyǒu rén yuànyì jiāméng",
+      "ko": "가맹하려는 사람이 없었다"
+     },
+     {
+      "key": "C",
+      "zh": "店铺数量不断减少",
+      "pinyin": "Diànpù shùliàng búduàn jiǎnshǎo",
+      "ko": "매장이 계속 줄었다"
+     },
+     {
+      "key": "D",
+      "zh": "学生不喜欢奶茶了",
+      "pinyin": "Xuésheng bù xǐhuan nǎichá le",
+      "ko": "학생들이 밀크티를 싫어하게 됐다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "管理跟不上과 같은 말입니다. 그 결과로 식품 안전 문제가 생겼습니다.",
+    "skill": "바꿔 말하기"
+   },
+   {
+    "question_id": "BCT-R1-G10-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "公司什么时候开始要求员工考试？",
+     "pinyin": "Gōngsī shénme shíhou kāishǐ yāoqiú yuángōng kǎoshì?",
+     "ko": "회사는 언제부터 직원에게 시험을 치르게 했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "2008—2012年",
+      "pinyin": "2008–2012 nián",
+      "ko": "2008~2012년"
+     },
+     {
+      "key": "B",
+      "zh": "2013—2016年",
+      "pinyin": "2013–2016 nián",
+      "ko": "2013~2016년"
+     },
+     {
+      "key": "C",
+      "zh": "2017—2020年",
+      "pinyin": "2017–2020 nián",
+      "ko": "2017~2020년"
+     },
+     {
+      "key": "D",
+      "zh": "2021年至今",
+      "pinyin": "2021 nián zhìjīn",
+      "ko": "2021년~현재"
+     }
+    ],
+    "answer": "C",
+    "explanation": "通过考试才能上岗이 있는 단락의 연도를 고릅니다. 연표 문제는 핵심 단어를 먼저 찾으면 빠릅니다.",
+    "skill": "세부 내용"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G11",
+  "section": "reading",
+  "part": 1,
+  "title": "이메일: 가격 협의",
+  "kind": "email",
+  "paragraphs": [
+   {
+    "zh": "主题：回复：关于订购保温杯的报价",
+    "pinyin": "Zhǔtí: huífù: guānyú dìnggòu bǎowēnbēi de bàojià",
+    "ko": "제목: 회신: 보온병 주문 견적"
+   },
+   {
+    "zh": "朴经理：您好！",
+    "pinyin": "Piáo jīnglǐ: nínhǎo!",
+    "ko": "박 매니저님께, 안녕하세요."
+   },
+   {
+    "zh": "感谢您对我公司产品的关注。您提出希望每个保温杯降价五元，我们认真研究了成本以后，认为目前的价格已经很难再降。不过，考虑到这是我们第一次合作，如果贵公司的订购数量从一千个增加到两千个，我们可以每个降低三元，并免费在杯子上印贵公司的标志。",
+    "pinyin": "Gǎnxiènín duì wǒ gōngsī chǎnpǐn de guānzhù. Nín tíchū xīwàng měigè bǎowēnbēi jiàngjià wǔyuán, wǒmen rènzhēn yánjiū le chéngběn yǐhòu, rènwéi mùqián de jiàgé yǐjīng hěn nán zàijiàng. Búguò, kǎolǜ dào zhè shì wǒmen dìyīcì hézuò, rúguǒ guì gōngsī de dìnggòu shùliàng cóng yìqiāngè zēngjiā dào liǎngqiāngè, wǒmen kěyǐ měigè jiàngdī sānyuán, bìng miǎnfèi zài bēizi shàng yìn guì gōngsī de biāozhì.",
+    "ko": "저희 제품에 관심을 가져 주셔서 감사합니다. 보온병을 개당 5위안 낮춰 달라고 하셨는데, 원가를 꼼꼼히 검토해 보니 지금 가격에서 더 내리기는 어렵습니다. 다만 첫 거래임을 고려해, 주문 수량을 1,000개에서 2,000개로 늘려 주시면 개당 3위안을 낮추고 귀사 로고도 무료로 인쇄해 드리겠습니다."
+   },
+   {
+    "zh": "另外，由于春节前工厂非常忙，如果您希望一月底以前收到货，请务必在本周五之前确认订单。",
+    "pinyin": "Lìngwài, yóuyú Chūnjié qián gōngchǎng fēicháng máng, rúguǒ nín xīwàng yīyuèdǐ yǐqián shōudào huò, qǐng wùbì zài běn zhōuwǔ zhīqián quèrèn dìngdān.",
+    "ko": "또한 설 전에는 공장이 매우 바쁘므로, 1월 말 전에 물건을 받으시려면 반드시 이번 주 금요일까지 주문을 확정해 주시기 바랍니다."
+   },
+   {
+    "zh": "期待您的回复。",
+    "pinyin": "Qīdài nín de huífù.",
+    "ko": "답장 기다리겠습니다."
+   },
+   {
+    "zh": "光明日用品公司　孙丽",
+    "pinyin": "Guāngmíng rìyòngpǐn gōngsī Sūn Lì",
+    "ko": "광밍 생활용품 회사 쑨리"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G11-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "朴经理原来提出了什么要求？",
+     "pinyin": "Piáo jīnglǐ yuánlái tíchū le shénme yāoqiú?",
+     "ko": "박 매니저는 원래 무엇을 요구했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "增加订购数量",
+      "pinyin": "Zēngjiā dìnggòu shùliàng",
+      "ko": "주문 수량 늘리기"
+     },
+     {
+      "key": "B",
+      "zh": "每个便宜五元",
+      "pinyin": "Měigè piányi wǔyuán",
+      "ko": "개당 5위안 할인"
+     },
+     {
+      "key": "C",
+      "zh": "免费印标志",
+      "pinyin": "Miǎnfèi yìn biāozhì",
+      "ko": "로고 무료 인쇄"
+     },
+     {
+      "key": "D",
+      "zh": "每个便宜三元",
+      "pinyin": "Měigè piányi sānyuán",
+      "ko": "개당 3위안 할인"
+     }
+    ],
+    "answer": "B",
+    "explanation": "您提出希望 뒤가 상대의 요구입니다. 3위안과 로고 인쇄는 판매자의 제안입니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G11-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "订购多少个可以降价？",
+     "pinyin": "Dìnggòu duōshǎo gè kěyǐ jiàngjià?",
+     "ko": "몇 개를 주문하면 가격이 내려갑니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "一千个",
+      "pinyin": "Yìqiāngè",
+      "ko": "1,000개"
+     },
+     {
+      "key": "B",
+      "zh": "五千个",
+      "pinyin": "Wǔqiāngè",
+      "ko": "5,000개"
+     },
+     {
+      "key": "C",
+      "zh": "三千个",
+      "pinyin": "Sānqiāngè",
+      "ko": "3,000개"
+     },
+     {
+      "key": "D",
+      "zh": "两千个",
+      "pinyin": "Liǎngqiāngè",
+      "ko": "2,000개"
+     }
+    ],
+    "answer": "D",
+    "explanation": "从一千个增加到两千个가 조건입니다. 到 뒤의 숫자가 최종 수량입니다.",
+    "skill": "조건"
+   },
+   {
+    "question_id": "BCT-R1-G11-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "孙丽为什么希望朴经理尽快确认？",
+     "pinyin": "Sūn Lì wèishénme xīwàng Piáo jīnglǐ jǐnkuài quèrèn?",
+     "ko": "쑨리는 왜 박 매니저가 빨리 확정하기를 바랍니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "春节前工厂很忙",
+      "pinyin": "Chūnjié qián gōngchǎng hěnmáng",
+      "ko": "설 전에 공장이 바빠서"
+     },
+     {
+      "key": "B",
+      "zh": "产品快要卖完了",
+      "pinyin": "Chǎnpǐn kuàiyào màiwán le",
+      "ko": "제품이 거의 다 팔려서"
+     },
+     {
+      "key": "C",
+      "zh": "她周五要去出差",
+      "pinyin": "Tā zhōuwǔ yào qù chūchāi",
+      "ko": "금요일에 출장을 가서"
+     },
+     {
+      "key": "D",
+      "zh": "价格马上要上涨",
+      "pinyin": "Jiàgé mǎshàng yào shàngzhǎng",
+      "ko": "곧 가격이 올라서"
+     }
+    ],
+    "answer": "A",
+    "explanation": "由于春节前工厂非常忙이 이유입니다. 务必는 ‘반드시’라는 뜻의 격식 있는 표현입니다.",
+    "skill": "이유"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G12",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 공유 사무실",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "近年来，共享办公室在大城市越来越常见。所谓共享办公室，就是几家甚至几十家公司在同一个空间里办公，共同使用会议室、打印机、咖啡厅等设施，按月付费。",
+    "pinyin": "Jìnniánlái, gòngxiǎng bàngōngshì zài dàchéngshì yuèláiyuè chángjiàn. Suǒwèi gòngxiǎng bàngōngshì, jiùshì jǐjiā shènzhì jǐshíjiā gōngsī zài tóngyígè kōngjiān lǐ bàngōng, gòngtóng shǐyòng huìyìshì, dǎyìnjī, kāfēitīng děng shèshī, àn yuè fùfèi.",
+    "ko": "최근 대도시에서 공유 사무실을 점점 더 자주 볼 수 있습니다. 공유 사무실이란 몇 곳, 많게는 수십 곳의 회사가 한 공간에서 일하면서 회의실, 프린터, 카페 등을 함께 쓰고 매달 비용을 내는 곳입니다."
+   },
+   {
+    "zh": "对刚成立的小公司来说，它最大的吸引力是灵活。租传统的办公室一般要签两三年的合同，还得花钱装修、买家具；而共享办公室可以只租一个月，提着电脑就能开始工作。公司人数增加了，再多租几个位子就行。",
+    "pinyin": "Duì gāngchénglì de xiǎo gōngsī láishuō, tā zuìdà de xīyǐnlì shì línghuó. Zū chuántǒng de bàngōngshì yìbān yào qiān liǎngsānnián de hétóng, hái děi huāqián zhuāngxiū, mǎi jiājù; ér gòngxiǎng bàngōngshì kěyǐ zhǐ zū yígèyuè, tízhe diànnǎo jiù néng kāishǐ gōngzuò. Gōngsī rénshù zēngjiā le, zài duō zū jǐgè wèizi jiù xíng.",
+    "ko": "막 세운 작은 회사에게 가장 큰 매력은 유연함입니다. 기존 사무실을 빌리려면 보통 2~3년 계약을 하고 인테리어와 가구에도 돈을 써야 하지만, 공유 사무실은 한 달만 빌릴 수도 있고 컴퓨터만 들고 가면 바로 일할 수 있습니다. 직원이 늘면 자리를 몇 개 더 빌리면 됩니다."
+   },
+   {
+    "zh": "当然，缺点也很明显。环境比较吵，谈话内容容易被别人听到，因此不太适合需要保密的工作。另外，如果长期使用，总费用未必比传统办公室低。",
+    "pinyin": "Dāngrán, quēdiǎn yě hěn míngxiǎn. Huánjìng bǐjiào chǎo, tánhuà nèiróng róngyì bèi biérén tīngdào, yīncǐ bú tài shìhé xūyào bǎomì de gōngzuò. Lìngwài, rúguǒ chángqī shǐyòng, zǒngfèiyòng wèibì bǐ chuántǒng bàngōngshì dī.",
+    "ko": "물론 단점도 뚜렷합니다. 시끄러운 편이고 대화 내용이 남에게 들리기 쉬워 보안이 필요한 일에는 맞지 않습니다. 또 오래 쓰면 총비용이 기존 사무실보다 꼭 싸다고 할 수는 없습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G12-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "共享办公室最吸引小公司的是什么？",
+     "pinyin": "Gòngxiǎng bàngōngshì zuì xīyǐn xiǎo gōngsī de shì shénme?",
+     "ko": "공유 사무실의 어떤 점이 작은 회사에 가장 매력적입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "装修很漂亮",
+      "pinyin": "Zhuāngxiū hěn piàoliang",
+      "ko": "인테리어가 예쁘다"
+     },
+     {
+      "key": "B",
+      "zh": "环境非常安静",
+      "pinyin": "Huánjìng fēicháng ānjìng",
+      "ko": "환경이 매우 조용하다"
+     },
+     {
+      "key": "C",
+      "zh": "离市中心近",
+      "pinyin": "Lí shìzhōngxīn jìn",
+      "ko": "도심에서 가깝다"
+     },
+     {
+      "key": "D",
+      "zh": "使用方式灵活",
+      "pinyin": "Shǐyòng fāngshì línghuó",
+      "ko": "이용 방식이 유연하다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "最大的吸引力是灵活에서 바로 확인됩니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G12-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "哪种公司不适合使用共享办公室？",
+     "pinyin": "Nǎzhǒng gōngsī bú shìhé shǐyòng gòngxiǎng bàngōngshì?",
+     "ko": "공유 사무실이 맞지 않는 회사는 어디입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "刚刚成立的公司",
+      "pinyin": "Gānggāng chénglì de gōngsī",
+      "ko": "막 세운 회사"
+     },
+     {
+      "key": "B",
+      "zh": "人数经常变化的公司",
+      "pinyin": "Rénshù jīngcháng biànhuà de gōngsī",
+      "ko": "인원이 자주 바뀌는 회사"
+     },
+     {
+      "key": "C",
+      "zh": "处理客户秘密资料的公司",
+      "pinyin": "Chǔlǐ kèhù mìmì zīliào de gōngsī",
+      "ko": "고객의 비밀 자료를 다루는 회사"
+     },
+     {
+      "key": "D",
+      "zh": "只有两三个人的公司",
+      "pinyin": "Zhǐyǒu liǎngsāngè rén de gōngsī",
+      "ko": "두세 명뿐인 회사"
+     }
+    ],
+    "answer": "C",
+    "explanation": "不太适合需要保密的工作가 근거입니다. 保密는 ‘비밀을 지키다’입니다.",
+    "skill": "추론"
+   },
+   {
+    "question_id": "BCT-R1-G12-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "画线词“未必”的意思最接近下列哪项？",
+     "pinyin": "Huàxiàn cí “wèibì” de yìsi zuì jiējìn xiàliè nǎxiàng?",
+     "ko": "“未必”의 뜻과 가장 가까운 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "一定不",
+      "pinyin": "Yídìng bù",
+      "ko": "절대 아니다"
+     },
+     {
+      "key": "B",
+      "zh": "没必要",
+      "pinyin": "Méi bìyào",
+      "ko": "그럴 필요가 없다"
+     },
+     {
+      "key": "C",
+      "zh": "不一定",
+      "pinyin": "Bù yídìng",
+      "ko": "꼭 그렇지는 않다"
+     },
+     {
+      "key": "D",
+      "zh": "很可能",
+      "pinyin": "Hěn kěnéng",
+      "ko": "아마 그럴 것이다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "未必는 ‘반드시 …인 것은 아니다’입니다. 没必要(필요 없다)와 헷갈리지 마세요.",
+    "skill": "어휘 추론"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G13",
+  "section": "reading",
+  "part": 1,
+  "title": "도표: 제품별 판매량",
+  "kind": "chart",
+  "paragraphs": [
+   {
+    "zh": "该商店从八月开始为吸尘器提供免费上门维修服务。",
+    "pinyin": "Gāi shāngdiàn cóng bāyuè kāishǐ wèi xīchénqì tígōng miǎnfèi shàngmén wéixiū fúwù.",
+    "ko": "이 가게는 8월부터 청소기에 무료 방문 수리 서비스를 제공했습니다."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "某商店上半年和下半年各类商品销量（件）",
+    "pinyin": "Mǒu shāngdiàn shàngbànnián hé xiàbànnián gèlèi shāngpǐn xiāoliàng (jiàn)",
+    "ko": "어느 가게의 상·하반기 상품별 판매량(개)"
+   },
+   "head": [
+    {
+     "zh": "商品",
+     "pinyin": "Shāngpǐn",
+     "ko": "상품"
+    },
+    {
+     "zh": "上半年",
+     "pinyin": "Shàngbànnián",
+     "ko": "상반기"
+    },
+    {
+     "zh": "下半年",
+     "pinyin": "Xiàbànnián",
+     "ko": "하반기"
+    }
+   ],
+   "rows": [
+    [
+     "电风扇",
+     "860",
+     "240"
+    ],
+    [
+     "加湿器",
+     "210",
+     "620"
+    ],
+    [
+     "电水壶",
+     "430",
+     "450"
+    ],
+    [
+     "吸尘器",
+     "300",
+     "580"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G13-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "哪种商品的销量受季节影响最小？",
+     "pinyin": "Nǎzhǒng shāngpǐn de xiāoliàng shòu jìjié yǐngxiǎng zuìxiǎo?",
+     "ko": "계절의 영향을 가장 적게 받는 상품은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "电水壶",
+      "pinyin": "Diànshuǐhú",
+      "ko": "전기 주전자"
+     },
+     {
+      "key": "B",
+      "zh": "吸尘器",
+      "pinyin": "Xīchénqì",
+      "ko": "청소기"
+     },
+     {
+      "key": "C",
+      "zh": "电风扇",
+      "pinyin": "Diànfēngshàn",
+      "ko": "선풍기"
+     },
+     {
+      "key": "D",
+      "zh": "加湿器",
+      "pinyin": "Jiāshīqì",
+      "ko": "가습기"
+     }
+    ],
+    "answer": "A",
+    "explanation": "상·하반기 차이가 가장 작은 것은 전기 주전자(430 → 450)입니다.",
+    "skill": "도표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G13-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "上半年卖得最好的商品是哪种？",
+     "pinyin": "Shàngbànnián mài de zuìhǎo de shāngpǐn shì nǎzhǒng?",
+     "ko": "상반기에 가장 많이 팔린 상품은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "加湿器",
+      "pinyin": "Jiāshīqì",
+      "ko": "가습기"
+     },
+     {
+      "key": "B",
+      "zh": "电风扇",
+      "pinyin": "Diànfēngshàn",
+      "ko": "선풍기"
+     },
+     {
+      "key": "C",
+      "zh": "吸尘器",
+      "pinyin": "Xīchénqì",
+      "ko": "청소기"
+     },
+     {
+      "key": "D",
+      "zh": "电水壶",
+      "pinyin": "Diànshuǐhú",
+      "ko": "전기 주전자"
+     }
+    ],
+    "answer": "B",
+    "explanation": "파란 막대(上半年)만 비교하면 860인 선풍기가 가장 큽니다.",
+    "skill": "도표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G13-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "吸尘器下半年销量增加，原因可能是什么？",
+     "pinyin": "Xīchénqì xiàbànnián xiāoliàng zēngjiā, yuányīn kěnéng shì shénme?",
+     "ko": "하반기에 청소기 판매가 늘어난 이유는 무엇일까요?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "价格降低了一半",
+      "pinyin": "Jiàgé jiàngdī le yíbàn",
+      "ko": "가격이 반으로 내려서"
+     },
+     {
+      "key": "B",
+      "zh": "推出了新颜色",
+      "pinyin": "Tuīchū le xīn yánsè",
+      "ko": "새 색을 내놓아서"
+     },
+     {
+      "key": "C",
+      "zh": "售后服务更好了",
+      "pinyin": "Shòuhòu fúwù gènghǎo le",
+      "ko": "애프터서비스가 좋아져서"
+     },
+     {
+      "key": "D",
+      "zh": "天气变热了",
+      "pinyin": "Tiānqì biànrè le",
+      "ko": "날씨가 더워져서"
+     }
+    ],
+    "answer": "C",
+    "explanation": "도표 아래의 免费上门维修服务가 근거입니다. 이런 문제는 도표 밖의 한 줄을 꼭 읽어야 합니다.",
+    "skill": "추론"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G14",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 사과하는 기술",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "企业出了错，应该怎样向顾客道歉？研究人员分析了两百多家公司的道歉信，发现效果最好的道歉有三个共同点。",
+    "pinyin": "Qǐyè chū le cuò, yīnggāi zěnyàng xiàng gùkè dàoqiàn? Yánjiū rényuán fēnxī le liǎngbǎiduō jiā gōngsī de dàoqiànxìn, fāxiàn xiàoguǒ zuìhǎo de dàoqiàn yǒu sāngè gòngtóngdiǎn.",
+    "ko": "기업이 잘못했을 때 고객에게 어떻게 사과해야 할까요? 연구자들이 200여 회사의 사과문을 분석해 보니 가장 효과가 좋은 사과에는 세 가지 공통점이 있었습니다."
+   },
+   {
+    "zh": "首先是快。问题发生后二十四小时之内公开说明情况的公司，更容易得到原谅。其次是具体。“给您带来不便，深表歉意”这样的话谁都会说，顾客真正想知道的是哪里出了错、为什么会出错。",
+    "pinyin": "Shǒuxiān shì kuài. Wèntí fāshēng hòu èrshísì xiǎoshí zhīnèi gōngkāi shuōmíng qíngkuàng de gōngsī, gèng róngyì dédào yuánliàng. Qícì shì jùtǐ. “gěi nín dàilái búbiàn, shēnbiǎo qiànyì” zhèyàng dehuà shéi dōu huì shuō, gùkè zhēnzhèng xiǎng zhīdào de shì nǎlǐ chū le cuò, wèishénme huì chūcuò.",
+    "ko": "첫째는 신속함입니다. 문제가 생기고 24시간 안에 상황을 공개한 회사가 더 쉽게 용서받았습니다. 둘째는 구체성입니다. “불편을 드려 깊이 사과드립니다”라는 말은 누구나 할 수 있습니다. 고객이 정말 알고 싶은 것은 어디가 잘못됐고 왜 잘못됐는지입니다."
+   },
+   {
+    "zh": "最后也是最重要的一点，是告诉顾客今后怎样避免同样的问题。只道歉而没有行动，反而会让顾客觉得公司缺乏诚意。有意思的是，处理得好的话，有些顾客会比以前更加信任这家公司。",
+    "pinyin": "Zuìhòu yě shì zuì zhòngyào de yìdiǎn, shì gàosu gùkè jīnhòu zěnyàng bìmiǎn tóngyàng de wèntí. Zhǐ dàoqiàn ér méiyǒu xíngdòng, fǎn'ér huì ràng gùkè juéde gōngsī quēfá chéngyì. Yǒuyìsi de shì, chǔlǐ de hǎo dehuà, yǒuxiē gùkè huì bǐ yǐqián gèngjiā xìnrèn zhèjiā gōngsī.",
+    "ko": "마지막이자 가장 중요한 것은 앞으로 같은 문제를 어떻게 막을지 알려 주는 것입니다. 사과만 하고 행동이 없으면 오히려 성의가 없다고 느낍니다. 흥미롭게도 잘 처리하면 어떤 고객은 전보다 그 회사를 더 믿게 됩니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G14-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "研究人员认为道歉时最重要的是什么？",
+     "pinyin": "Yánjiū rényuán rènwéi dàoqiàn shí zuì zhòngyào de shì shénme?",
+     "ko": "연구자들은 사과할 때 무엇이 가장 중요하다고 봅니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "给顾客送礼物",
+      "pinyin": "Gěi gùkè sòng lǐwù",
+      "ko": "고객에게 선물하는 것"
+     },
+     {
+      "key": "B",
+      "zh": "使用礼貌的语言",
+      "pinyin": "Shǐyòng lǐmào de yǔyán",
+      "ko": "예의 바른 말을 쓰는 것"
+     },
+     {
+      "key": "C",
+      "zh": "由老板亲自道歉",
+      "pinyin": "Yóu lǎobǎn qīnzì dàoqiàn",
+      "ko": "사장이 직접 사과하는 것"
+     },
+     {
+      "key": "D",
+      "zh": "说明以后怎么改进",
+      "pinyin": "Shuōmíng yǐhòu zěnme gǎijìn",
+      "ko": "앞으로 어떻게 고칠지 설명하는 것"
+     }
+    ],
+    "answer": "D",
+    "explanation": "最后也是最重要的一点 뒤가 답입니다. 今后怎样避免을 改进으로 바꿔 말했습니다.",
+    "skill": "바꿔 말하기"
+   },
+   {
+    "question_id": "BCT-R1-G14-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "作者为什么提到“深表歉意”这句话？",
+     "pinyin": "Zuòzhě wèishénme tídào “shēnbiǎo qiànyì” zhè jù huà?",
+     "ko": "글쓴이는 왜 “깊이 사과드립니다”라는 말을 언급했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "介绍写信的基本格式",
+      "pinyin": "Jièshào xiěxìn de jīběn géshì",
+      "ko": "편지의 기본 형식을 소개하려고"
+     },
+     {
+      "key": "B",
+      "zh": "说明这样的道歉不够具体",
+      "pinyin": "Shuōmíng zhèyàng de dàoqiàn búgòu jùtǐ",
+      "ko": "이런 사과는 구체적이지 않다는 것을 보이려고"
+     },
+     {
+      "key": "C",
+      "zh": "建议公司多说这句话",
+      "pinyin": "Jiànyì gōngsī duō shuō zhè jù huà",
+      "ko": "회사에 이 말을 많이 하라고 권하려고"
+     },
+     {
+      "key": "D",
+      "zh": "证明顾客很容易原谅",
+      "pinyin": "Zhèngmíng gùkè hěn róngyì yuánliàng",
+      "ko": "고객이 쉽게 용서함을 증명하려고"
+     }
+    ],
+    "answer": "B",
+    "explanation": "둘째 조건인 具体를 설명하려고 든 나쁜 예입니다.",
+    "skill": "목적"
+   },
+   {
+    "question_id": "BCT-R1-G14-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "根据本文，道歉处理得好会怎么样？",
+     "pinyin": "Gēnjù běnwén, dàoqiàn chǔlǐ de hǎo huì zěnmeyàng?",
+     "ko": "글에 따르면 사과를 잘하면 어떻게 됩니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "可能增加顾客的信任",
+      "pinyin": "Kěnéng zēngjiā gùkè de xìnrèn",
+      "ko": "고객의 신뢰가 커질 수 있다"
+     },
+     {
+      "key": "B",
+      "zh": "公司不用解决问题了",
+      "pinyin": "Gōngsī búyòng jiějué wèntí le",
+      "ko": "회사가 문제를 풀지 않아도 된다"
+     },
+     {
+      "key": "C",
+      "zh": "产品会卖得更贵",
+      "pinyin": "Chǎnpǐn huì mài de gèng guì",
+      "ko": "제품을 더 비싸게 팔 수 있다"
+     },
+     {
+      "key": "D",
+      "zh": "顾客会要求更多赔偿",
+      "pinyin": "Gùkè huì yāoqiú gèng duō péicháng",
+      "ko": "고객이 더 많은 배상을 요구한다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "比以前更加信任을 增加信任으로 바꿔 말했습니다.",
+    "skill": "바꿔 말하기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G15",
+  "section": "reading",
+  "part": 1,
+  "title": "채용 공고",
+  "kind": "notice",
+  "paragraphs": [
+   {
+    "zh": "天成国际贸易公司招聘启事",
+    "pinyin": "Tiānchéng guójì màoyì gōngsī zhāopìn qǐshì",
+    "ko": "톈청 국제무역회사 채용 공고"
+   },
+   {
+    "zh": "职位：韩国市场销售代表（2名）　工作地点：青岛",
+    "pinyin": "Zhíwèi: Hánguó shìchǎng xiāoshòu dàibiǎo (2 míng) gōngzuò dìdiǎn: Qīngdǎo",
+    "ko": "직위: 한국 시장 영업 담당(2명) 근무지: 칭다오"
+   },
+   {
+    "zh": "要求：一、本科以上学历，专业不限；二、能用韩语和中文进行商务沟通；三、有两年以上销售经验，做过化妆品销售者优先；四、能适应每月一到两次短期出差。",
+    "pinyin": "Yāoqiú: yì, běnkē yǐshàng xuélì, zhuānyè búxiàn; èr, néng yòng Hányǔ hé Zhōngwén jìnxíng shāngwù gōutōng; sān, yǒu liǎngnián yǐshàng xiāoshòu jīngyàn, zuò guò huàzhuāngpǐn xiāoshòuzhě yōuxiān; sì, néng shìyìng měiyuè yí dào liǎngcì duǎnqī chūchāi.",
+    "ko": "조건: 1. 대졸 이상, 전공 무관 2. 한국어와 중국어로 비즈니스 소통 가능 3. 영업 경력 2년 이상, 화장품 판매 경험자 우대 4. 매달 한두 번 단기 출장 가능"
+   },
+   {
+    "zh": "待遇：试用期三个月，工资八千元；转正后一万元，另有销售奖金。公司提供免费午餐和住房补贴。",
+    "pinyin": "Dàiyù: shìyòngqī sāngè yuè, gōngzī bāqiānyuán; zhuǎnzhèng hòu yíwànyuán, lìng yǒu xiāoshòu jiǎngjīn. Gōngsī tígōng miǎnfèi wǔcān hé zhùfáng bǔtiē.",
+    "ko": "대우: 수습 3개월 월급 8,000위안, 정식 채용 후 10,000위안, 별도 판매 상여금. 무료 점심과 주거 보조금 제공."
+   },
+   {
+    "zh": "有意者请于十月十五日前将简历发至公司邮箱，合适者将在三个工作日内收到面试通知。请勿来电。",
+    "pinyin": "Yǒuyìzhě qǐngyú shíyuè shíwǔrì qián jiāng jiǎnlì fāzhì gōngsī yóuxiāng, héshì zhě jiāng zài sāngè gōngzuò rìnèi shōudào miànshì tōngzhī. Qǐngwù láidiàn.",
+    "ko": "관심 있는 분은 10월 15일 전까지 회사 메일로 이력서를 보내 주십시오. 적합한 분은 근무일 기준 3일 안에 면접 통지를 받습니다. 전화 문의는 받지 않습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G15-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "应聘者必须符合什么条件？",
+     "pinyin": "Yìngpìnzhě bìxū fúhé shénme tiáojiàn?",
+     "ko": "지원자가 꼭 갖춰야 할 조건은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "住在青岛",
+      "pinyin": "Zhù zài Qīngdǎo",
+      "ko": "칭다오에 살아야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "会说韩语",
+      "pinyin": "Huì shuō Hányǔ",
+      "ko": "한국어를 할 수 있어야 한다"
+     },
+     {
+      "key": "C",
+      "zh": "卖过化妆品",
+      "pinyin": "Mài guò huàzhuāngpǐn",
+      "ko": "화장품을 팔아 봤어야 한다"
+     },
+     {
+      "key": "D",
+      "zh": "学过国际贸易",
+      "pinyin": "Xué guò guójì màoyì",
+      "ko": "국제무역을 전공해야 한다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "优先은 ‘우대’일 뿐 필수가 아닙니다. 전공은 不限이므로 제한이 없습니다.",
+    "skill": "조건"
+   },
+   {
+    "question_id": "BCT-R1-G15-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "转正以后可以得到什么？",
+     "pinyin": "Zhuǎnzhèng yǐhòu kěyǐ dédào shénme?",
+     "ko": "정식 채용 후에는 무엇을 받을 수 있습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "一万元工资和奖金",
+      "pinyin": "Yíwànyuán gōngzī hé jiǎngjīn",
+      "ko": "월급 10,000위안과 상여금"
+     },
+     {
+      "key": "B",
+      "zh": "每月两次旅行",
+      "pinyin": "Měiyuè liǎngcì lǚxíng",
+      "ko": "매달 두 번의 여행"
+     },
+     {
+      "key": "C",
+      "zh": "三个月的假期",
+      "pinyin": "Sāngè yuè de jiàqī",
+      "ko": "석 달의 휴가"
+     },
+     {
+      "key": "D",
+      "zh": "八千元工资和住房",
+      "pinyin": "Bāqiānyuán gōngzī hé zhùfáng",
+      "ko": "월급 8,000위안과 집"
+     }
+    ],
+    "answer": "A",
+    "explanation": "转正은 수습을 마치고 정식 직원이 되는 것입니다. 8,000위안은 수습 기간의 월급입니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G15-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "想应聘的人应该怎么做？",
+     "pinyin": "Xiǎng yìngpìn de rén yīnggāi zěnme zuò?",
+     "ko": "지원하려는 사람은 어떻게 해야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "十月十五日去公司",
+      "pinyin": "Shíyuè shíwǔrì qù gōngsī",
+      "ko": "10월 15일에 회사로 간다"
+     },
+     {
+      "key": "B",
+      "zh": "直接打电话",
+      "pinyin": "Zhíjiē dǎ diànhuà",
+      "ko": "바로 전화한다"
+     },
+     {
+      "key": "C",
+      "zh": "用邮件发简历",
+      "pinyin": "Yòng yóujiàn fā jiǎnlì",
+      "ko": "메일로 이력서를 보낸다"
+     },
+     {
+      "key": "D",
+      "zh": "等三天再报名",
+      "pinyin": "Děng sāntiān zài bàomíng",
+      "ko": "사흘 뒤 신청한다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "请勿来电은 ‘전화하지 마십시오’입니다. 勿는 不要의 격식체입니다.",
+    "skill": "세부 내용"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G16",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 야간 경제",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "晚上九点，成都的一条老街依然灯火通明。小吃摊、书店、咖啡馆里坐满了刚下班的年轻人。这种从傍晚六点到第二天早上六点的消费活动，被称为“夜间经济”。",
+    "pinyin": "Wǎnshang jiǔdiǎn, Chéngdū de yìtiáo lǎojiē yīrán dēnghuǒ tōngmíng. Xiǎochītān, shūdiàn, kāfēiguǎn lǐ zuòmǎn le gāng xiàbān de niánqīngrén. Zhèzhǒng cóng bàngwǎn liùdiǎn dào dì'èrtiān zǎoshang liùdiǎn de xiāofèi huódòng, bèi chēngwéi “yèjiān jīngjì”.",
+    "ko": "밤 9시, 청두의 한 오래된 거리는 여전히 불빛이 환합니다. 노점, 서점, 카페에는 막 퇴근한 젊은이들이 가득합니다. 저녁 6시부터 다음 날 아침 6시까지의 이런 소비 활동을 ‘야간 경제’라고 합니다."
+   },
+   {
+    "zh": "有调查显示，在一些大城市，夜间消费已经占到全天消费的六成左右。为了支持夜间经济，不少城市延长了地铁的运营时间，并在热闹的地区增加了停车位和路灯。",
+    "pinyin": "Yǒu diàochá xiǎnshì, zài yìxiē dàchéngshì, yèjiān xiāofèi yǐjīng zhàn dào quántiān xiāofèi de liùchéng zuǒyòu. Wèile zhīchí yèjiān jīngjì, bùshǎo chéngshì yáncháng le dìtiě de yùnyíng shíjiān, bìng zài rènao de dìqū zēngjiā le tíngchēwèi hé lùdēng.",
+    "ko": "조사에 따르면 일부 대도시에서는 야간 소비가 하루 전체 소비의 60%가량을 차지합니다. 야간 경제를 지원하려고 많은 도시가 지하철 운행 시간을 늘리고, 번화한 지역에 주차 공간과 가로등을 늘렸습니다."
+   },
+   {
+    "zh": "但是，夜间经济也带来了噪音、垃圾等问题，附近居民对此意见很大。专家指出，发展夜间经济不能只追求热闹，还应该合理规划，把商业区和居民区分开。",
+    "pinyin": "Dànshì, yèjiān jīngjì yě dàilái le zàoyīn, lājī děng wèntí, fùjìn jūmín duìcǐ yìjiàn hěndà. Zhuānjiā zhǐchū, fāzhǎn yèjiān jīngjì bùnéng zhǐ zhuīqiú rènao, hái yīnggāi hélǐ guīhuà, bǎ shāngyèqū hé jūmínqū fēnkāi.",
+    "ko": "그러나 소음과 쓰레기 같은 문제도 생겨 근처 주민의 불만이 큽니다. 전문가들은 야간 경제를 키울 때 떠들썩함만 좇지 말고, 합리적으로 계획해 상업 지역과 주거 지역을 나누어야 한다고 지적합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G16-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "“夜间经济”指的是什么？",
+     "pinyin": "“Yèjiān jīngjì” zhǐ de shì shénme?",
+     "ko": "‘야간 경제’는 무엇을 가리킵니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "工厂夜里的生产",
+      "pinyin": "Gōngchǎng yèlǐ de shēngchǎn",
+      "ko": "공장의 야간 생산"
+     },
+     {
+      "key": "B",
+      "zh": "夜里工作的工资",
+      "pinyin": "Yèlǐ gōngzuò de gōngzī",
+      "ko": "야간 근무 수당"
+     },
+     {
+      "key": "C",
+      "zh": "晚上打折的商店",
+      "pinyin": "Wǎnshang dǎzhé de shāngdiàn",
+      "ko": "밤에 할인하는 가게"
+     },
+     {
+      "key": "D",
+      "zh": "晚上的消费活动",
+      "pinyin": "Wǎnshang de xiāofèi huódòng",
+      "ko": "밤의 소비 활동"
+     }
+    ],
+    "answer": "D",
+    "explanation": "被称为 바로 앞의 설명이 뜻입니다. 새 단어의 뜻은 대개 본문 안에 있습니다.",
+    "skill": "어휘 추론"
+   },
+   {
+    "question_id": "BCT-R1-G16-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "城市为支持夜间经济做了什么？",
+     "pinyin": "Chéngshì wèi zhīchí yèjiān jīngjì zuò le shénme?",
+     "ko": "도시는 야간 경제를 지원하려고 무엇을 했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "给年轻人发奖金",
+      "pinyin": "Gěi niánqīngrén fā jiǎngjīn",
+      "ko": "젊은이에게 상여금을 주었다"
+     },
+     {
+      "key": "B",
+      "zh": "延长地铁运营时间",
+      "pinyin": "Yáncháng dìtiě yùnyíng shíjiān",
+      "ko": "지하철 운행 시간을 늘렸다"
+     },
+     {
+      "key": "C",
+      "zh": "减少停车的地方",
+      "pinyin": "Jiǎnshǎo tíngchē de dìfang",
+      "ko": "주차 공간을 줄였다"
+     },
+     {
+      "key": "D",
+      "zh": "要求商店早关门",
+      "pinyin": "Yāoqiú shāngdiàn zǎo guānmén",
+      "ko": "가게를 일찍 닫게 했다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "둘째 단락의 不少城市 뒤에 두 가지 조치가 나옵니다. 주차 공간은 늘렸습니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G16-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "居民为什么有意见？",
+     "pinyin": "Jūmín wèishénme yǒu yìjiàn?",
+     "ko": "주민은 왜 불만이 있습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "路灯不够亮",
+      "pinyin": "Lùdēng búgòu liàng",
+      "ko": "가로등이 어두워서"
+     },
+     {
+      "key": "B",
+      "zh": "晚上又吵又脏",
+      "pinyin": "Wǎnshang yòu chǎo yòu zàng",
+      "ko": "밤에 시끄럽고 더러워서"
+     },
+     {
+      "key": "C",
+      "zh": "东西卖得太贵",
+      "pinyin": "Dōngxi mài de tàiguì",
+      "ko": "물건값이 너무 비싸서"
+     },
+     {
+      "key": "D",
+      "zh": "地铁人太多",
+      "pinyin": "Dìtiě rén tàiduō",
+      "ko": "지하철에 사람이 많아서"
+     }
+    ],
+    "answer": "B",
+    "explanation": "噪音(소음)과 垃圾(쓰레기)를 又吵又脏으로 쉽게 바꿔 말했습니다. 여기서 意见은 ‘불만’입니다.",
+    "skill": "바꿔 말하기"
+   },
+   {
+    "question_id": "BCT-R1-G16-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "专家有什么建议？",
+     "pinyin": "Zhuānjiā yǒu shénme jiànyì?",
+     "ko": "전문가는 무엇을 권합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "把商业区和居民区分开",
+      "pinyin": "Bǎ shāngyèqū hé jūmínqū fēnkāi",
+      "ko": "상업 지역과 주거 지역을 나눈다"
+     },
+     {
+      "key": "B",
+      "zh": "建更多的居民楼",
+      "pinyin": "Jiàn gèng duō de jūmínlóu",
+      "ko": "주택을 더 짓는다"
+     },
+     {
+      "key": "C",
+      "zh": "停止夜间营业",
+      "pinyin": "Tíngzhǐ yèjiān yíngyè",
+      "ko": "야간 영업을 중단한다"
+     },
+     {
+      "key": "D",
+      "zh": "提高夜间消费的价格",
+      "pinyin": "Tígāo yèjiān xiāofèi de jiàgé",
+      "ko": "야간 소비 가격을 올린다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "不能只…还应该… 뒤가 전문가의 핵심 의견입니다.",
+    "skill": "주제"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G17",
+  "section": "reading",
+  "part": 1,
+  "title": "표: 휴대폰 요금제",
+  "kind": "table",
+  "paragraphs": [
+   {
+    "zh": "超出流量的部分，每G收费五元。",
+    "pinyin": "Chāochū liúliàng de bùfen, měi G shōufèi wǔyuán.",
+    "ko": "초과한 데이터는 1G당 5위안을 받습니다."
+   },
+   {
+    "zh": "公司一次办理十个号码以上，月费打八折；合约期为一年，提前取消需付两百元。",
+    "pinyin": "Gōngsī yícì bànlǐ shígè hàomǎ yǐshàng, yuè fèi dǎ bāzhé; héyuē qī wéi yìnián, tíqián qǔxiāo xū fù liǎngbǎiyuán.",
+    "ko": "회사가 한 번에 10개 번호 이상 가입하면 월 요금이 20% 할인됩니다. 약정은 1년이고 중도 해지하면 200위안을 내야 합니다."
+   }
+  ],
+  "table": {
+   "caption": {
+    "zh": "办公手机套餐比较",
+    "pinyin": "Bàngōng shǒujī tàocān bǐjiào",
+    "ko": "업무용 휴대폰 요금제 비교"
+   },
+   "head": [
+    {
+     "zh": "套餐",
+     "pinyin": "Tàocān",
+     "ko": "요금제"
+    },
+    {
+     "zh": "月费",
+     "pinyin": "Yuè fèi",
+     "ko": "월 요금"
+    },
+    {
+     "zh": "流量",
+     "pinyin": "Liúliàng",
+     "ko": "데이터"
+    },
+    {
+     "zh": "通话",
+     "pinyin": "Tōnghuà",
+     "ko": "통화"
+    },
+    {
+     "zh": "国际漫游",
+     "pinyin": "Guójì mànyóu",
+     "ko": "국제 로밍"
+    }
+   ],
+   "rows": [
+    [
+     "标准版",
+     "59元",
+     "20G",
+     "300分钟",
+     "无"
+    ],
+    [
+     "商务版",
+     "99元",
+     "50G",
+     "800分钟",
+     "每月3天免费"
+    ],
+    [
+     "尊享版",
+     "169元",
+     "100G",
+     "不限",
+     "每月10天免费"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "question_id": "BCT-R1-G17-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "每个月去国外出差五天的员工，最适合哪种套餐？",
+     "pinyin": "Měigè yuè qù guówài chūchāi wǔtiān de yuángōng, zuì shìhé nǎzhǒng tàocān?",
+     "ko": "매달 5일 해외 출장을 가는 직원에게 가장 알맞은 요금제는 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "商务版",
+      "pinyin": "Shāngwù bǎn",
+      "ko": "비즈니스형"
+     },
+     {
+      "key": "B",
+      "zh": "都不合适",
+      "pinyin": "Dōu bù héshì",
+      "ko": "모두 맞지 않다"
+     },
+     {
+      "key": "C",
+      "zh": "尊享版",
+      "pinyin": "Zūn xiǎng bǎn",
+      "ko": "프리미엄형"
+     },
+     {
+      "key": "D",
+      "zh": "标准版",
+      "pinyin": "Biāozhǔnbǎn",
+      "ko": "표준형"
+     }
+    ],
+    "answer": "C",
+    "explanation": "해외 5일을 모두 무료로 쓰려면 매월 10일 무료인 尊享版이 필요합니다. 商务版은 3일뿐입니다.",
+    "skill": "표 읽기"
+   },
+   {
+    "question_id": "BCT-R1-G17-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "用标准版的人这个月用了23G流量，要付多少钱？",
+     "pinyin": "Yòng biāozhǔnbǎn de rén zhège yuè yòng le 23G liúliàng, yào fù duōshǎo qián?",
+     "ko": "표준형 이용자가 이번 달 데이터 23G를 썼다면 얼마를 냅니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "59元",
+      "pinyin": "59 yuán",
+      "ko": "59위안"
+     },
+     {
+      "key": "B",
+      "zh": "64元",
+      "pinyin": "64 yuán",
+      "ko": "64위안"
+     },
+     {
+      "key": "C",
+      "zh": "74元",
+      "pinyin": "74 yuán",
+      "ko": "74위안"
+     },
+     {
+      "key": "D",
+      "zh": "99元",
+      "pinyin": "99 yuán",
+      "ko": "99위안"
+     }
+    ],
+    "answer": "C",
+    "explanation": "기본 20G를 3G 넘었으므로 59 + 3 × 5 = 74위안입니다.",
+    "skill": "표 계산"
+   },
+   {
+    "question_id": "BCT-R1-G17-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "关于这些套餐，下列哪项正确？",
+     "pinyin": "Guānyú zhèxiē tàocān, xiàliè nǎxiàng zhèngquè?",
+     "ko": "요금제에 대해 맞는 것은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "不到一年取消要付钱",
+      "pinyin": "Búdào yìnián qǔxiāo yào fùqián",
+      "ko": "1년이 안 되어 해지하면 돈을 내야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "个人办理也打八折",
+      "pinyin": "Gèrén bànlǐ yě dǎ bāzhé",
+      "ko": "개인이 가입해도 20% 할인된다"
+     },
+     {
+      "key": "C",
+      "zh": "商务版通话不限时间",
+      "pinyin": "Shāngwù bǎn tōnghuà búxiàn shíjiān",
+      "ko": "비즈니스형은 통화가 무제한이다"
+     },
+     {
+      "key": "D",
+      "zh": "标准版可以免费漫游",
+      "pinyin": "Biāozhǔnbǎn kěyǐ miǎnfèi mànyóu",
+      "ko": "표준형은 무료 로밍이 된다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "提前取消需付两百元이 근거입니다. 할인은 10개 번호 이상일 때만 됩니다.",
+    "skill": "일치"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G18",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 농부와 온라인 판매",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "五年前，陈大山还在为卖不出去的橙子发愁。村子离城市远，来收水果的商人把价格压得很低，忙了一年，扣掉成本几乎不剩什么钱。",
+    "pinyin": "Wǔnián qián, Chén Dàshān hái zài wèi màibù chūqù de chéngzi fāchóu. Cūnzi lí chéngshì yuǎn, lái shōu shuǐguǒ de shāngrén bǎ jiàgé yāde hěn dī, máng le yìnián, kòudiào chéngběn jīhū búshèng shénme qián.",
+    "ko": "5년 전 천다산은 팔리지 않는 오렌지 때문에 걱정이 많았습니다. 마을이 도시에서 멀어 과일을 사러 오는 상인은 값을 크게 깎았고, 1년을 바쁘게 일해도 비용을 빼면 거의 남는 돈이 없었습니다."
+   },
+   {
+    "zh": "转机出现在女儿回家过年的时候。她用手机拍下父亲在果园里工作的样子，发到网上。没想到，视频一夜之间被看了几十万次，很多人留言问在哪儿可以买到橙子。",
+    "pinyin": "Zhuǎnjī chūxiàn zài nǚ'ér huíjiā guònián de shíhou. Tā yòng shǒujī pāixià fùqīn zài guǒyuán lǐ gōngzuò de yàngzi, fādào wǎngshàng. Méixiǎngdào, shìpín yíyè zhījiān bèi kàn le jǐshíwàn cì, hěnduō rén liúyán wèn zài nǎr kěyǐ mǎidào chéngzi.",
+    "ko": "전환점은 딸이 설을 쇠러 집에 왔을 때였습니다. 딸은 아버지가 과수원에서 일하는 모습을 휴대폰으로 찍어 인터넷에 올렸습니다. 뜻밖에도 영상은 하룻밤 사이 수십만 번 재생됐고, 오렌지를 어디서 살 수 있냐는 댓글이 많이 달렸습니다."
+   },
+   {
+    "zh": "从那以后，陈大山学会了直播。他不会说漂亮话，只是老老实实地介绍哪些橙子甜、哪些有点儿酸。正是这种真实，赢得了顾客的信任。如今，他不仅卖自己的橙子，还帮全村三十多户人家卖水果，去年的销售额超过了六百万元。",
+    "pinyin": "Cóngnà yǐhòu, Chén Dàshān xuéhuì le zhíbō. Tā búhuì shuō piàoliàng huà, zhǐshì lǎolǎo shíshí de jièshào nǎxiē chéngzi tián, nǎxiē yǒudiǎnr suān. Zhèngshì zhèzhǒng zhēnshí, yíngdé le gùkè de xìnrèn. Rújīn, tā bùjǐn mài zìjǐ de chéngzi, hái bāng quáncūn sānshí duōhù rénjiā mài shuǐguǒ, qùnián de xiāoshòu'é chāoguò le liùbǎi wànyuán.",
+    "ko": "그 뒤 천다산은 라이브 방송을 배웠습니다. 말을 번지르르하게 하지 못하고, 어떤 오렌지가 달고 어떤 것이 조금 신지 솔직하게 소개할 뿐이었습니다. 바로 이 진솔함이 고객의 신뢰를 얻었습니다. 지금은 자기 오렌지뿐 아니라 마을 30여 가구의 과일도 팔아 주며, 작년 매출은 600만 위안을 넘었습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G18-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "陈大山以前为什么赚不到钱？",
+     "pinyin": "Chén Dàshān yǐqián wèishénme zhuàn búdào qián?",
+     "ko": "천다산은 전에 왜 돈을 벌지 못했습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "橙子的质量不好",
+      "pinyin": "Chéngzi de zhìliàng bùhǎo",
+      "ko": "오렌지 품질이 나빠서"
+     },
+     {
+      "key": "B",
+      "zh": "他工作不努力",
+      "pinyin": "Tā gōngzuò bù nǔlì",
+      "ko": "열심히 일하지 않아서"
+     },
+     {
+      "key": "C",
+      "zh": "女儿花钱太多",
+      "pinyin": "Nǚ'ér huāqián tàiduō",
+      "ko": "딸이 돈을 많이 써서"
+     },
+     {
+      "key": "D",
+      "zh": "商人给的价格太低",
+      "pinyin": "Shāngrén gěi de jiàgé tài dī",
+      "ko": "상인이 주는 값이 너무 낮아서"
+     }
+    ],
+    "answer": "D",
+    "explanation": "把价格压得很低는 값을 크게 깎는다는 뜻입니다.",
+    "skill": "이유"
+   },
+   {
+    "question_id": "BCT-R1-G18-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "“转机”在文中最可能是什么意思？",
+     "pinyin": "“Zhuǎnjī” zài wénzhōng zuì kěnéng shì shénme yìsi?",
+     "ko": "글에서 “转机”는 어떤 뜻일까요?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "换乘另一架飞机",
+      "pinyin": "Huànchéng lìng yíjià fēijī",
+      "ko": "다른 비행기로 갈아타기"
+     },
+     {
+      "key": "B",
+      "zh": "回家的时间",
+      "pinyin": "Huíjiā de shíjiān",
+      "ko": "집에 오는 시간"
+     },
+     {
+      "key": "C",
+      "zh": "新买的机器",
+      "pinyin": "Xīn mǎi de jīqì",
+      "ko": "새로 산 기계"
+     },
+     {
+      "key": "D",
+      "zh": "情况变好的机会",
+      "pinyin": "Qíngkuàng biànhǎo de jīhuì",
+      "ko": "상황이 좋아질 기회"
+     }
+    ],
+    "answer": "D",
+    "explanation": "공항에서는 ‘환승’이지만 여기서는 ‘전환점’입니다. 뒤에 좋은 일이 이어지는 것이 단서입니다.",
+    "skill": "어휘 추론"
+   },
+   {
+    "question_id": "BCT-R1-G18-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "顾客为什么相信陈大山？",
+     "pinyin": "Gùkè wèishénme xiāngxìn Chén Dàshān?",
+     "ko": "고객은 왜 천다산을 믿습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "他的橙子最便宜",
+      "pinyin": "Tā de chéngzi zuì piányi",
+      "ko": "오렌지가 가장 싸서"
+     },
+     {
+      "key": "B",
+      "zh": "他说话很漂亮",
+      "pinyin": "Tā shuōhuà hěn piàoliang",
+      "ko": "말을 잘해서"
+     },
+     {
+      "key": "C",
+      "zh": "他介绍得很真实",
+      "pinyin": "Tā jièshào de hěn zhēnshí",
+      "ko": "솔직하게 소개해서"
+     },
+     {
+      "key": "D",
+      "zh": "他非常有名",
+      "pinyin": "Tā fēicháng yǒumíng",
+      "ko": "아주 유명해서"
+     }
+    ],
+    "answer": "C",
+    "explanation": "正是这种真实，赢得了信任가 근거입니다. 不会说漂亮话라고 했으므로 말솜씨는 아닙니다.",
+    "skill": "이유"
+   },
+   {
+    "question_id": "BCT-R1-G18-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "陈大山现在怎么样？",
+     "pinyin": "Chén Dàshān xiànzài zěnmeyàng?",
+     "ko": "천다산은 지금 어떻습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "开了一家旅行社",
+      "pinyin": "Kāi le yìjiā lǚxíngshè",
+      "ko": "여행사를 열었다"
+     },
+     {
+      "key": "B",
+      "zh": "帮助村民卖水果",
+      "pinyin": "Bāngzhù cūnmín mài shuǐguǒ",
+      "ko": "마을 사람들의 과일을 팔아 준다"
+     },
+     {
+      "key": "C",
+      "zh": "不再种橙子了",
+      "pinyin": "Búzài zhòngchéngzi le",
+      "ko": "더는 오렌지를 키우지 않는다"
+     },
+     {
+      "key": "D",
+      "zh": "搬到城市生活",
+      "pinyin": "Bāndào chéngshì shēnghuó",
+      "ko": "도시로 이사했다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "不仅…还…의 还 뒤가 답입니다.",
+    "skill": "세부 내용"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G19",
+  "section": "reading",
+  "part": 1,
+  "title": "절차 안내: 출장비 정산",
+  "kind": "process",
+  "paragraphs": [
+   {
+    "zh": "出差费用报销流程",
+    "pinyin": "Chūchāi fèiyòng bàoxiāo liúchéng",
+    "ko": "출장비 정산 절차"
+   },
+   {
+    "zh": "第一步：出差结束后七个工作日内，登录公司系统填写报销单。",
+    "pinyin": "Dìyībù: chūchāi jiéshù hòu qīgè gōngzuò rìnèi, dēnglù gōngsī xìtǒng tiánxiě bàoxiāo dān.",
+    "ko": "1단계: 출장이 끝난 뒤 근무일 기준 7일 안에 회사 시스템에 접속해 정산서를 작성합니다."
+   },
+   {
+    "zh": "第二步：上传发票照片。交通费和住宿费必须有发票；餐费每天补助一百元，不需要发票。",
+    "pinyin": "Dì'èrbù: shàngchuán fāpiào zhàopiān. Jiāotōngfèi hé zhùsùfèi bìxū yǒu fāpiào; cānfèi měitiān bǔzhù yìbǎiyuán, bù xūyào fāpiào.",
+    "ko": "2단계: 영수증 사진을 올립니다. 교통비와 숙박비는 영수증이 꼭 있어야 하며, 식비는 하루 100위안을 지원하고 영수증이 필요 없습니다."
+   },
+   {
+    "zh": "第三步：部门经理审批。总金额超过五千元的，还需要财务总监批准。",
+    "pinyin": "Dìsānbù: bùmén jīnglǐ shěnpī. Zǒngjīn'é chāoguò wǔqiānyuán de, hái xūyào cáiwù zǒngjiān pīzhǔn.",
+    "ko": "3단계: 부서장이 승인합니다. 총액이 5,000위안을 넘으면 재무 이사의 승인도 필요합니다."
+   },
+   {
+    "zh": "第四步：把发票原件交到财务部，三天内报销款会转到员工的工资账户。",
+    "pinyin": "Dìsìbù: bǎ fāpiào yuánjiàn jiāodào cáiwùbù, sāntiān nèi bàoxiāo kuǎn huì zhuǎndào yuángōng de gōngzī zhànghù.",
+    "ko": "4단계: 영수증 원본을 재무부에 내면 사흘 안에 정산금이 급여 계좌로 들어옵니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G19-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "报销哪种费用不需要发票？",
+     "pinyin": "Bàoxiāo nǎzhǒng fèiyòng bù xūyào fāpiào?",
+     "ko": "영수증 없이 정산할 수 있는 비용은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "机票",
+      "pinyin": "Jīpiào",
+      "ko": "비행기표"
+     },
+     {
+      "key": "B",
+      "zh": "房费",
+      "pinyin": "Fángfèi",
+      "ko": "방값"
+     },
+     {
+      "key": "C",
+      "zh": "出租车费",
+      "pinyin": "Chūzū chēfèi",
+      "ko": "택시비"
+     },
+     {
+      "key": "D",
+      "zh": "餐费",
+      "pinyin": "Cānfèi",
+      "ko": "식비"
+     }
+    ],
+    "answer": "D",
+    "explanation": "餐费…不需要发票가 근거입니다. 비행기표와 택시비는 交通费에 들어갑니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G19-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "小王这次出差花了六千元，需要谁批准？",
+     "pinyin": "Xiǎo Wáng zhècì chūchāi huā le liùqiānyuán, xūyào shéi pīzhǔn?",
+     "ko": "샤오왕이 이번 출장에 6,000위안을 썼다면 누구의 승인이 필요합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "只需要部门经理",
+      "pinyin": "Zhǐ xūyào bùmén jīnglǐ",
+      "ko": "부서장만"
+     },
+     {
+      "key": "B",
+      "zh": "公司总经理",
+      "pinyin": "Gōngsī zǒngjīnglǐ",
+      "ko": "회사 사장"
+     },
+     {
+      "key": "C",
+      "zh": "部门经理和财务总监",
+      "pinyin": "Bùmén jīnglǐ hé cáiwù zǒngjiān",
+      "ko": "부서장과 재무 이사"
+     },
+     {
+      "key": "D",
+      "zh": "只需要财务总监",
+      "pinyin": "Zhǐ xūyào cáiwù zǒngjiān",
+      "ko": "재무 이사만"
+     }
+    ],
+    "answer": "C",
+    "explanation": "5,000위안을 넘으면 还需要이므로 두 사람 모두의 승인이 필요합니다.",
+    "skill": "조건"
+   },
+   {
+    "question_id": "BCT-R1-G19-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "最后一步要做什么？",
+     "pinyin": "Zuìhòu yíbù yào zuò shénme?",
+     "ko": "마지막 단계에서 무엇을 해야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "交发票原件",
+      "pinyin": "Jiāo fāpiào yuánjiàn",
+      "ko": "영수증 원본 내기"
+     },
+     {
+      "key": "B",
+      "zh": "上传发票照片",
+      "pinyin": "Shàngchuán fāpiào zhàopiān",
+      "ko": "영수증 사진 올리기"
+     },
+     {
+      "key": "C",
+      "zh": "填写报销单",
+      "pinyin": "Tiánxiě bàoxiāo dān",
+      "ko": "정산서 쓰기"
+     },
+     {
+      "key": "D",
+      "zh": "去银行取钱",
+      "pinyin": "Qù yínháng qǔqián",
+      "ko": "은행에서 돈 찾기"
+     }
+    ],
+    "answer": "A",
+    "explanation": "사진(照片)은 2단계, 원본(原件)은 4단계입니다.",
+    "skill": "순서"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G20",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 직원의 휴식",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "一家软件公司做过一个有趣的实验：让一半员工按照平时的习惯工作，另一半员工每天下午可以睡二十分钟午觉。一个月以后，睡午觉的员工出错次数减少了三分之一，下午的工作速度也明显更快。",
+    "pinyin": "Yìjiā ruǎnjiàn gōngsī zuò guò yí gè yǒuqù de shíyàn: ràng yíbàn yuángōng ànzhào píngshí de xíguàn gōngzuò, lìngyíbàn yuángōng měitiān xiàwǔ kěyǐ shuì èrshí fēnzhōng wǔjiào. Yígèyuè yǐhòu, shuìwǔjiào de yuángōng chūcuò cìshù jiǎnshǎo le sānfēn zhīyí, xiàwǔ de gōngzuò sùdù yě míngxiǎn gèng kuài.",
+    "ko": "한 소프트웨어 회사가 재미있는 실험을 했습니다. 직원 절반은 평소대로 일하게 하고, 나머지 절반은 매일 오후 20분간 낮잠을 자게 했습니다. 한 달 뒤 낮잠을 잔 직원의 실수는 3분의 1 줄었고 오후 업무 속도도 눈에 띄게 빨라졌습니다."
+   },
+   {
+    "zh": "不过，午睡的时间并不是越长越好。如果超过四十分钟，人会进入深度睡眠，醒来以后反而觉得更累，需要很长时间才能恢复状态。",
+    "pinyin": "Búguò, wǔshuì de shíjiān bìng búshì yuèchángyuè hǎo. Rúguǒ chāoguò sìshí fēnzhōng, rén huì jìnrù shēndù shuìmián, xǐnglái yǐhòu fǎn'ér juéde gènglèi, xūyào hěn chángshíjiān cáinéng huīfù zhuàngtài.",
+    "ko": "하지만 낮잠은 길수록 좋은 것이 아닙니다. 40분을 넘으면 깊은 잠에 들어, 깨어난 뒤 오히려 더 피곤하고 회복하는 데 오래 걸립니다."
+   },
+   {
+    "zh": "公司老板说，刚开始他也担心员工会偷懒，但实验结果改变了他的看法。现在，公司专门布置了一间休息室，里面有躺椅和柔和的音乐。“二十分钟的休息换来一下午的好状态，这笔账怎么算都划算。”",
+    "pinyin": "Gōngsī lǎobǎn shuō, gāng kāishǐ tā yě dānxīn yuángōng huì tōulǎn, dàn shíyàn jiéguǒ gǎibiàn le tā de kànfǎ. Xiànzài, gōngsī zhuānmén bùzhì le yìjiān xiūxishì, lǐmiàn yǒu tǎngyǐ hé róuhé de yīnyuè. “èrshí fēnzhōng de xiūxi huànlái yí xiàwǔ de hǎo zhuàngtài, zhèbǐ zhàng zěnme suàn dōu huásuàn.”",
+    "ko": "회사 사장은 처음에는 직원이 게으름을 피울까 걱정했지만 실험 결과를 보고 생각이 바뀌었다고 합니다. 지금은 안락의자와 잔잔한 음악이 있는 휴게실을 따로 마련했습니다. “20분 휴식으로 오후 내내 좋은 상태를 얻으니, 어떻게 계산해도 이득입니다.”"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G20-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "实验的结果是什么？",
+     "pinyin": "Shíyàn de jiéguǒ shì shénme?",
+     "ko": "실험 결과는 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "两组员工没有区别",
+      "pinyin": "Liǎngzǔ yuángōng méiyǒu qūbié",
+      "ko": "두 집단에 차이가 없었다"
+     },
+     {
+      "key": "B",
+      "zh": "午睡让员工错误减少",
+      "pinyin": "Wǔshuì ràng yuángōng cuòwù jiǎnshǎo",
+      "ko": "낮잠으로 직원의 실수가 줄었다"
+     },
+     {
+      "key": "C",
+      "zh": "不午睡的员工速度更快",
+      "pinyin": "Bù wǔshuì de yuángōng sùdù gèng kuài",
+      "ko": "낮잠을 자지 않은 직원이 더 빨랐다"
+     },
+     {
+      "key": "D",
+      "zh": "午睡让员工更想休息",
+      "pinyin": "Wǔshuì ràng yuángōng gèng xiǎng xiūxi",
+      "ko": "낮잠으로 직원이 더 쉬고 싶어 했다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "出错次数减少了三分之一이 근거입니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G20-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "午睡时间太长会怎么样？",
+     "pinyin": "Wǔshuì shíjiān tài cháng huì zěnmeyàng?",
+     "ko": "낮잠을 너무 오래 자면 어떻게 됩니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "醒来以后更累",
+      "pinyin": "Xǐnglái yǐhòu gènglèi",
+      "ko": "깨어난 뒤 더 피곤하다"
+     },
+     {
+      "key": "B",
+      "zh": "晚上睡不着",
+      "pinyin": "Wǎnshang shuìbùzháo",
+      "ko": "밤에 잠이 오지 않는다"
+     },
+     {
+      "key": "C",
+      "zh": "工作速度提高",
+      "pinyin": "Gōngzuò sùdù tígāo",
+      "ko": "업무 속도가 빨라진다"
+     },
+     {
+      "key": "D",
+      "zh": "身体容易生病",
+      "pinyin": "Shēntǐ róngyì shēngbìng",
+      "ko": "몸이 쉽게 아프다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "反而는 기대와 반대되는 결과를 이끕니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G20-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "老板现在对午睡是什么态度？",
+     "pinyin": "Lǎobǎn xiànzài duì wǔshuì shì shénme tàidu?",
+     "ko": "사장은 지금 낮잠을 어떻게 생각합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "不关心",
+      "pinyin": "Bù guānxīn",
+      "ko": "관심 없다"
+     },
+     {
+      "key": "B",
+      "zh": "反对",
+      "pinyin": "Fǎnduì",
+      "ko": "반대한다"
+     },
+     {
+      "key": "C",
+      "zh": "支持",
+      "pinyin": "Zhīchí",
+      "ko": "지지한다"
+     },
+     {
+      "key": "D",
+      "zh": "怀疑",
+      "pinyin": "Huáiyí",
+      "ko": "의심한다"
+     }
+    ],
+    "answer": "C",
+    "explanation": "처음의 걱정은 바뀌었고, 划算(이득이다)이라고 했으므로 지지합니다.",
+    "skill": "태도"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G21",
+  "section": "reading",
+  "part": 1,
+  "title": "이메일: 방문 초대",
+  "kind": "email",
+  "paragraphs": [
+   {
+    "zh": "主题：邀请参观新工厂",
+    "pinyin": "Zhǔtí: yāoqǐng cānguān xīn gōngchǎng",
+    "ko": "제목: 새 공장 견학 초대"
+   },
+   {
+    "zh": "尊敬的李总：",
+    "pinyin": "Zūnjìng de Lǐ zǒng:",
+    "ko": "리 사장님께"
+   },
+   {
+    "zh": "经过两年的建设，我公司在苏州的新工厂将于九月十八日正式投入生产。为了感谢贵公司多年来的支持，我们诚挚地邀请您参加当天上午十点举行的开业仪式，并参观自动化生产线。",
+    "pinyin": "Jīngguò liǎngnián de jiànshè, wǒ gōngsī zài Sūzhōu de xīn gōngchǎng jiāng yú jiǔyuè shíbārì zhèngshì tóurù shēngchǎn. Wèile gǎnxiè guì gōngsī duōnián lái de zhīchí, wǒmen chéngzhì de yāoqǐng nín cānjiā dàngtiān shàngwǔ shídiǎn jǔxíng de kāiyè yíshì, bìng cānguān zìdònghuà shēngchǎnxiàn.",
+    "ko": "2년의 공사 끝에 저희 회사의 쑤저우 새 공장이 9월 18일 정식으로 가동합니다. 오랫동안 도와주신 데 감사드리는 뜻으로, 당일 오전 10시에 열리는 개업식에 참석하시고 자동화 생산 라인도 견학해 주시기를 정중히 청합니다."
+   },
+   {
+    "zh": "我们将安排专车于八点半在苏州火车站南门迎接各位来宾。如果您需要住宿，请在九月十日前告知人数，酒店费用由我公司承担。",
+    "pinyin": "Wǒmen jiāng ānpái zhuānchē yú bā diǎnbàn zài Sūzhōu huǒchēzhàn nánmén yíngjiē gèwèi láibīn. Rúguǒ nín xūyào zhùsù, qǐng zài jiǔyuè shí rìqián gàozhī rénshù, jiǔdiàn fèiyòng yóu wǒ gōngsī chéngdān.",
+    "ko": "8시 반에 쑤저우역 남문에서 전용 차량이 손님을 모시겠습니다. 숙소가 필요하시면 9월 10일 전까지 인원을 알려 주십시오. 호텔 비용은 저희가 부담합니다."
+   },
+   {
+    "zh": "随信附上工厂介绍和当天的日程表，请查收。盼复。",
+    "pinyin": "Suí xìn fùshàng gōngchǎng jièshào hé dàngtiān de rìchéngbiǎo, qǐng cháshōu. Pànfù.",
+    "ko": "공장 소개와 당일 일정표를 첨부하오니 확인해 주십시오. 답장 기다리겠습니다."
+   },
+   {
+    "zh": "恒远机械有限公司　吴建国",
+    "pinyin": "Héngyuǎn jīxiè yǒuxiàn gōngsī Wú Jiànguó",
+    "ko": "헝위안 기계 유한회사 우젠궈"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G21-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "写信人为什么邀请李总？",
+     "pinyin": "Xiěxìnrén wèishénme yāoqǐng Lǐ zǒng?",
+     "ko": "보낸 사람은 왜 리 사장을 초대합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "请他介绍生产技术",
+      "pinyin": "Qǐng tā jièshào shēngchǎn jìshù",
+      "ko": "생산 기술을 소개해 달라고"
+     },
+     {
+      "key": "B",
+      "zh": "和他讨论酒店费用",
+      "pinyin": "Hé tā tǎolùn jiǔdiàn fèiyòng",
+      "ko": "호텔 비용을 논의하려고"
+     },
+     {
+      "key": "C",
+      "zh": "希望他购买新机器",
+      "pinyin": "Xīwàng tā gòumǎi xīn jīqì",
+      "ko": "새 기계를 사 달라고"
+     },
+     {
+      "key": "D",
+      "zh": "感谢他的公司一直支持",
+      "pinyin": "Gǎnxiè tā de gōngsī yìzhí zhīchí",
+      "ko": "그 회사가 계속 도와준 것에 감사하려고"
+     }
+    ],
+    "answer": "D",
+    "explanation": "为了感谢贵公司多年来的支持가 이유입니다. 贵公司는 상대 회사를 높이는 말입니다.",
+    "skill": "목적"
+   },
+   {
+    "question_id": "BCT-R1-G21-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "需要住宿的客人应该怎么做？",
+     "pinyin": "Xūyào zhùsù de kèrén yīnggāi zěnme zuò?",
+     "ko": "숙소가 필요한 손님은 어떻게 해야 합니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "自己预订酒店",
+      "pinyin": "Zìjǐ yùdìng jiǔdiàn",
+      "ko": "직접 호텔을 예약한다"
+     },
+     {
+      "key": "B",
+      "zh": "九月十日前告诉人数",
+      "pinyin": "Jiǔyuè shí rìqián gàosu rénshù",
+      "ko": "9월 10일 전에 인원을 알린다"
+     },
+     {
+      "key": "C",
+      "zh": "在火车站等通知",
+      "pinyin": "Zài huǒchēzhàn děng tōngzhī",
+      "ko": "역에서 안내를 기다린다"
+     },
+     {
+      "key": "D",
+      "zh": "九月十八日付房费",
+      "pinyin": "Jiǔyuè shíbārì fù fángfèi",
+      "ko": "9월 18일에 방값을 낸다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "告知人数의 기한이 九月十日前입니다. 비용은 초대한 회사가 냅니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G21-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "这封邮件的附件是什么？",
+     "pinyin": "Zhè fēng yóujiàn de fùjiàn shì shénme?",
+     "ko": "이 메일의 첨부 파일은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "工厂介绍和日程表",
+      "pinyin": "Gōngchǎng jièshào hé rìchéngbiǎo",
+      "ko": "공장 소개와 일정표"
+     },
+     {
+      "key": "B",
+      "zh": "火车票",
+      "pinyin": "Huǒchēpiào",
+      "ko": "기차표"
+     },
+     {
+      "key": "C",
+      "zh": "合作合同",
+      "pinyin": "Hézuò hétóng",
+      "ko": "협력 계약서"
+     },
+     {
+      "key": "D",
+      "zh": "酒店的地址",
+      "pinyin": "Jiǔdiàn de dìzhǐ",
+      "ko": "호텔 주소"
+     }
+    ],
+    "answer": "A",
+    "explanation": "随信附上은 ‘함께 첨부합니다’입니다. 메일 문제에 자주 나오는 격식 표현입니다.",
+    "skill": "세부 내용"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R1-G22",
+  "section": "reading",
+  "part": 1,
+  "title": "기사: 고객의 선택",
+  "kind": "article",
+  "paragraphs": [
+   {
+    "zh": "心理学家在超市做过一个实验。第一天，他们在桌子上摆了二十四种果酱，请顾客免费品尝；第二天，只摆了六种。结果，第一天停下来的人更多，但只有百分之三的人最后买了；第二天停下来的人虽然少一些，却有百分之三十的人买了果酱。",
+    "pinyin": "Xīnlǐ xuéjiā zài chāoshì zuò guò yí gè shíyàn. Dìyītiān, tāmen zài zhuōzi shàng bǎi le èrshí sìzhǒng guǒjiàng, qǐng gùkè miǎnfèi pǐncháng; dì'èrtiān, zhǐ bǎi le liùzhǒng. Jiéguǒ, dìyītiān tíngxiàlái de rén gèng duō, dàn zhǐyǒu bǎifēnzhī sān de rén zuìhòu mǎi le; dì'èrtiān tíngxiàlái de rén suīrán shǎo yìxiē, què yǒu bǎifēnzhī sānshí de rén mǎi le guǒjiàng.",
+    "ko": "심리학자들이 슈퍼마켓에서 실험을 했습니다. 첫날은 탁자에 잼 24종을 놓고 무료로 맛보게 했고, 둘째 날은 6종만 놓았습니다. 첫날 멈춰 선 사람이 더 많았지만 산 사람은 3%뿐이었습니다. 둘째 날은 멈춰 선 사람은 조금 적었지만 30%가 잼을 샀습니다."
+   },
+   {
+    "zh": "这说明，选择太多会让人难以决定，最后干脆什么都不买。很多企业从中得到了启发。有一家日用品公司把洗发水从二十六种减少到十五种，销售额不但没有下降，反而增长了一成。",
+    "pinyin": "Zhè shuōmíng, xuǎnzé tàiduō huì ràng rén nányǐ juédìng, zuìhòu gāncuì shénme dōu bù mǎi. Hěnduō qǐyè cóngzhōng dédào le qǐfā. Yǒu yìjiā rìyòngpǐn gōngsī bǎ xǐfàshuǐ cóng èrshíliù zhǒng jiǎnshǎo dào shíwǔzhǒng, xiāoshòu'é búdàn méiyǒu xiàjiàng, fǎn'ér zēngzhǎng le yìchéng.",
+    "ko": "이것은 선택지가 너무 많으면 결정하기 어려워 아예 아무것도 사지 않게 된다는 것을 보여 줍니다. 많은 기업이 여기서 힌트를 얻었습니다. 한 생활용품 회사는 샴푸를 26종에서 15종으로 줄였는데, 매출이 줄기는커녕 10% 늘었습니다."
+   },
+   {
+    "zh": "当然，这并不意味着种类越少越好。关键在于帮助顾客更轻松地做出决定，比如清楚地分类，或者推荐最受欢迎的几种。",
+    "pinyin": "Dāngrán, zhè bìng bú yìwèizhe zhǒnglèi yuèshǎo yuèhǎo. Guānjiàn zàiyú bāngzhù gùkè gèng qīngsōng de zuòchū juédìng, bǐrú qīngchu de fēnlèi, huòzhě tuījiàn zuì shòuhuānyíng de jǐzhǒng.",
+    "ko": "물론 종류가 적을수록 좋다는 뜻은 아닙니다. 핵심은 고객이 더 쉽게 결정하도록 돕는 것입니다. 예를 들어 분명하게 분류하거나 가장 인기 있는 몇 가지를 추천하는 것입니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R1-G22-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "摆六种果酱时，情况怎么样？",
+     "pinyin": "Bǎi liùzhǒng guǒjiàng shí, qíngkuàng zěnmeyàng?",
+     "ko": "잼을 6종 놓았을 때는 어땠습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "购买的比例更高",
+      "pinyin": "Gòumǎi de bǐlì gèng gāo",
+      "ko": "산 비율이 더 높았다"
+     },
+     {
+      "key": "B",
+      "zh": "停下来的人更多",
+      "pinyin": "Tíngxiàlái de rén gèng duō",
+      "ko": "멈춰 선 사람이 더 많았다"
+     },
+     {
+      "key": "C",
+      "zh": "没有人愿意品尝",
+      "pinyin": "Méiyǒu rén yuànyì pǐncháng",
+      "ko": "맛보려는 사람이 없었다"
+     },
+     {
+      "key": "D",
+      "zh": "顾客觉得种类太少",
+      "pinyin": "Gùkè juéde zhǒnglèi tài shǎo",
+      "ko": "고객이 종류가 너무 적다고 느꼈다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "30%가 샀으므로 비율이 더 높습니다. 멈춰 선 사람은 24종일 때가 더 많았습니다.",
+    "skill": "세부 내용"
+   },
+   {
+    "question_id": "BCT-R1-G22-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "作者举洗发水的例子是为了说明什么？",
+     "pinyin": "Zuòzhě jǔ xǐfàshuǐ de lìzi shì wèile shuōmíng shénme?",
+     "ko": "글쓴이는 무엇을 설명하려고 샴푸를 예로 들었습니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "日用品公司竞争激烈",
+      "pinyin": "Rìyòngpǐn gōngsī jìngzhēng jīliè",
+      "ko": "생활용품 회사의 경쟁이 치열하다"
+     },
+     {
+      "key": "B",
+      "zh": "减少种类可能提高销量",
+      "pinyin": "Jiǎnshǎo zhǒnglèi kěnéng tígāo xiāoliàng",
+      "ko": "종류를 줄이면 판매가 늘 수 있다"
+     },
+     {
+      "key": "C",
+      "zh": "洗发水的利润很高",
+      "pinyin": "Xǐfàshuǐ de lìrùn hěn gāo",
+      "ko": "샴푸의 이윤이 높다"
+     },
+     {
+      "key": "D",
+      "zh": "顾客不喜欢新产品",
+      "pinyin": "Gùkè bù xǐhuan xīn chǎnpǐn",
+      "ko": "고객이 신제품을 싫어한다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "예시는 바로 앞의 주장(선택이 많으면 사지 않는다)을 뒷받침합니다.",
+    "skill": "목적"
+   },
+   {
+    "question_id": "BCT-R1-G22-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "作者的主要观点是什么？",
+     "pinyin": "Zuòzhě de zhǔyào guāndiǎn shì shénme?",
+     "ko": "글쓴이의 주된 생각은 무엇입니까?"
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "超市应该多做实验",
+      "pinyin": "Chāoshì yīnggāi duō zuò shíyàn",
+      "ko": "슈퍼는 실험을 많이 해야 한다"
+     },
+     {
+      "key": "B",
+      "zh": "商品种类越少越好",
+      "pinyin": "Shāngpǐn zhǒnglèi yuèshǎo yuèhǎo",
+      "ko": "상품 종류는 적을수록 좋다"
+     },
+     {
+      "key": "C",
+      "zh": "免费品尝没有作用",
+      "pinyin": "Miǎnfèi pǐncháng méiyǒu zuòyòng",
+      "ko": "무료 시식은 효과가 없다"
+     },
+     {
+      "key": "D",
+      "zh": "应该让顾客容易做决定",
+      "pinyin": "Yīnggāi ràng gùkè róngyì zuò juédìng",
+      "ko": "고객이 쉽게 결정하게 해야 한다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "关键在于 뒤가 핵심입니다. ‘적을수록 좋다’는 并不意味着로 부정했습니다.",
+    "skill": "주제"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G01",
+  "section": "reading",
+  "part": 2,
+  "title": "문장 넣기: 작은 서점",
+  "kind": "cloze",
+  "note": "‘원래 회사로 돌아갔다’는 두 번째 가게를 준비한다는 결말과 맞지 않습니다. ‘온라인 책의 품질’은 책이 안 팔린 이유와 이어지지 않습니다.",
+  "paragraphs": [
+   {
+    "zh": "王芳原来在一家外贸公司做会计，工作稳定，收入也不错，但是她一直想有一家自己的书店。三年前，[1]，用全部存款在大学旁边开了一家小书店。",
+    "pinyin": "Wáng Fāng yuánlái zài yìjiā wàimào gōngsī zuò kuàijì, gōngzuò wěndìng, shōurù yě búcuò, dànshì tā yìzhí xiǎng yǒu yìjiā zìjǐ de shūdiàn. Sānnián qián, [1], yòng quánbù cúnkuǎn zài dàxué pángbiān kāi le yìjiā xiǎo shūdiàn.",
+    "ko": "왕팡은 원래 무역 회사에서 회계를 맡았습니다. 일이 안정적이고 수입도 좋았지만, 늘 자기 서점을 갖고 싶어 했습니다. 3년 전 [1], 모은 돈을 모두 들여 대학 옆에 작은 서점을 열었습니다."
+   },
+   {
+    "zh": "刚开始，生意并不好。来店里的学生不少，[2]，因为网上的书更便宜。几个月以后，王芳发现，如果不改变经营方式，[3]。",
+    "pinyin": "Gāng kāishǐ, shēngyi bìng bùhǎo. Lái diànlǐ de xuésheng bùshǎo, [2], yīnwèi wǎngshàng de shū gèng piányi. Jǐgè yuè yǐhòu, Wáng Fāng fāxiàn, rúguǒ bù gǎibiàn jīngyíng fāngshì, [3].",
+    "ko": "처음에는 장사가 잘되지 않았습니다. 가게에 오는 학생은 적지 않았지만 [2]. 온라인 책이 더 쌌기 때문입니다. 몇 달 뒤 왕팡은 경영 방식을 바꾸지 않으면 [3] 것을 깨달았습니다."
+   },
+   {
+    "zh": "于是，她把书店的一半改成了咖啡区，[4]，还每周举办一次读书活动。学生们喜欢这里安静的环境，有的人一坐就是一个下午。慢慢地，书店有了名气，[5]。现在，王芳正准备开第二家店。",
+    "pinyin": "Yúshì, tā bǎ shūdiàn de yíbàn gǎichéng le kāfēi qū, [4], hái měi zhōu jǔbàn yícì dúshū huódòng. Xuésheng men xǐhuan zhèlǐ ānjìng de huánjìng, yǒu de rén yí zuò jiùshì yí gè xiàwǔ. Mànmàn de, shūdiàn yǒu le míngqi, [5]. Xiànzài, Wáng Fāng zhèng zhǔnbèi kāi dì'èrjiā diàn.",
+    "ko": "그래서 서점의 절반을 카페로 바꿔 [4], 매주 한 번 독서 모임도 열었습니다. 학생들은 이곳의 조용한 분위기를 좋아했고, 어떤 사람은 한번 앉으면 오후 내내 있었습니다. 서점은 점점 유명해져 [5]. 지금 왕팡은 두 번째 가게를 열 준비를 하고 있습니다."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "可是真正买书的人却很少",
+    "pinyin": "Kěshì zhēnzhèng mǎi shū de rén què hěnshǎo",
+    "ko": "그러나 정말 책을 사는 사람은 적었습니다"
+   },
+   {
+    "key": "B",
+    "zh": "所以她又回到了原来的公司",
+    "pinyin": "Suǒyǐ tā yòu huídào le yuánlái de gōngsī",
+    "ko": "그래서 그녀는 원래 회사로 다시 돌아갔습니다"
+   },
+   {
+    "key": "C",
+    "zh": "连外校的学生也常常过来",
+    "pinyin": "Lián wàixiào de xuésheng yě chángcháng guòlái",
+    "ko": "다른 학교 학생까지 자주 찾아왔습니다"
+   },
+   {
+    "key": "D",
+    "zh": "书店很快就会关门",
+    "pinyin": "Shūdiàn hěnkuài jiù huì guānmén",
+    "ko": "서점이 곧 문을 닫게 될"
+   },
+   {
+    "key": "E",
+    "zh": "而且网上的书质量更差",
+    "pinyin": "Érqiě wǎngshàng de shū zhìliàng gèng chà",
+    "ko": "게다가 온라인 책은 품질이 더 나쁩니다"
+   },
+   {
+    "key": "F",
+    "zh": "她终于下决心辞了职",
+    "pinyin": "Tā zhōngyú xià juéxīn cí le zhí",
+    "ko": "그녀는 마침내 결심하고 회사를 그만두고"
+   },
+   {
+    "key": "G",
+    "zh": "让顾客可以一边喝咖啡一边看书",
+    "pinyin": "Ràng gùkè kěyǐ yìbiān hē kāfēi yìbiān kàn shū",
+    "ko": "손님이 커피를 마시며 책을 볼 수 있게 했고"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G01-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "F",
+    "explanation": "뒤에 ‘모은 돈으로 서점을 열었다’가 나오므로 그 전에 회사를 그만둔 내용이 와야 합니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G01-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "A",
+    "explanation": "“来店里的学生不少”와 반대되는 내용이 필요합니다. 可是……却……가 전환을 나타냅니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G01-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "D",
+    "explanation": "“如果不改变”의 결과가 들어갈 자리입니다. 就会가 짝을 이룹니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G01-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "G",
+    "explanation": "카페로 바꾼 목적이 와야 합니다. 让은 앞 행동의 결과나 목적을 이어 줍니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G01-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "C",
+    "explanation": "有了名气(유명해짐)의 결과입니다. 连……也……는 ‘~조차도’로 정도를 강조합니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G02",
+  "section": "reading",
+  "part": 2,
+  "title": "문장 넣기: 회의 효율",
+  "kind": "cloze",
+  "note": "‘회의실 크기’와 ‘발언하지 않으려 한다’는 글의 흐름과 관계가 없습니다. 빈칸 앞뒤의 연결어를 먼저 보면 쉽게 제외할 수 있습니다.",
+  "paragraphs": [
+   {
+    "zh": "开会是工作中不可缺少的一部分，但是很多人都抱怨会议太多、太长。怎样才能提高会议的效率呢？",
+    "pinyin": "Kāihuì shì gōngzuò zhōng bùkě quēshǎo de yíbùfen, dànshì hěnduō rén dōu bàoyuàn huìyì tàiduō, tài cháng. Zěnyàng cáinéng tígāo huìyì de xiàolǜ ne?",
+    "ko": "회의는 일에서 빼놓을 수 없는 부분이지만, 회의가 너무 많고 길다고 불평하는 사람이 많습니다. 어떻게 하면 회의의 효율을 높일 수 있을까요?"
+   },
+   {
+    "zh": "首先，开会以前要明确目的。如果只是通知一件事情，[1]，没有必要把大家都叫来。其次，要提前把资料发给参加会议的人，[2]，而不是到了会场才开始看。",
+    "pinyin": "Shǒuxiān, kāihuì yǐqián yào míngquè mùdì. Rúguǒ zhǐshì tōngzhī yí jiàn shìqíng, [1], méiyǒu bìyào bǎ dàjiā dōu jiào lái. Qícì, yào tíqián bǎ zīliào fāgěi cānjiā huìyì de rén, [2], ér búshì dào le huìchǎng cái kāishǐ kàn.",
+    "ko": "먼저, 회의를 열기 전에 목적을 분명히 해야 합니다. 한 가지 일을 알리기만 한다면 [1], 모두를 부를 필요가 없습니다. 다음으로, 참석자에게 자료를 미리 보내 [2], 회의장에 와서야 보기 시작하는 일이 없게 해야 합니다."
+   },
+   {
+    "zh": "会议的时间也要控制好。人的注意力很难长时间集中，[3]，效果反而会越差。有的公司甚至让大家站着开会，[4]，会议时间果然缩短了不少。",
+    "pinyin": "Huìyì de shíjiān yě yào kòngzhì hǎo. Rén de zhùyìlì hěn nán chángshíjiān jízhōng, [3], xiàoguǒ fǎn'ér huì yuè chà. Yǒu de gōngsī shènzhì ràng dàjiā zhàn zhe kāihuì, [4], huìyì shíjiān guǒrán suōduǎn le bùshǎo.",
+    "ko": "회의 시간도 잘 조절해야 합니다. 사람의 주의력은 오래 집중하기 어려워서 [3], 효과는 오히려 더 떨어집니다. 어떤 회사는 모두 서서 회의를 하게 하는데, [4], 회의 시간이 정말로 많이 줄었습니다."
+   },
+   {
+    "zh": "最后，会议结束以后，应该写清楚谁在什么时候以前完成什么工作。[5]，讨论得再热烈也没有意义。",
+    "pinyin": "Zuìhòu, huìyì jiéshù yǐhòu, yīnggāi xiě qīngchu shéi zài shénme shíhou yǐqián wánchéng shénme gōngzuò. [5], tǎolùn de zài rèliè yě méiyǒu yìyì.",
+    "ko": "마지막으로, 회의가 끝나면 누가 언제까지 무슨 일을 마칠지 분명히 적어야 합니다. [5], 토론이 아무리 뜨거워도 의미가 없습니다."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "只要会议室足够大",
+    "pinyin": "Zhǐyào huìyìshì zúgòu dà",
+    "ko": "회의실이 충분히 크기만 하면"
+   },
+   {
+    "key": "B",
+    "zh": "会议开得越长",
+    "pinyin": "Huìyì kāide yuè cháng",
+    "ko": "회의가 길어질수록"
+   },
+   {
+    "key": "C",
+    "zh": "让他们有时间做准备",
+    "pinyin": "Ràng tāmen yǒu shíjiān zuò zhǔnbèi",
+    "ko": "준비할 시간을 주어야 하며"
+   },
+   {
+    "key": "D",
+    "zh": "如果没有人去执行",
+    "pinyin": "Rúguǒ méiyǒu rén qù zhíxíng",
+    "ko": "실행하는 사람이 없다면"
+   },
+   {
+    "key": "E",
+    "zh": "因为站久了谁都会觉得累",
+    "pinyin": "Yīnwèi zhàn jiǔ le shéi dōu huì juéde lèi",
+    "ko": "오래 서 있으면 누구나 피곤해지기 때문에"
+   },
+   {
+    "key": "F",
+    "zh": "发一封邮件就够了",
+    "pinyin": "Fā yìfēng yóujiàn jiù gòu le",
+    "ko": "메일 한 통이면 충분하고"
+   },
+   {
+    "key": "G",
+    "zh": "虽然大家都不愿意发言",
+    "pinyin": "Suīrán dàjiā dōu bú yuànyì fāyán",
+    "ko": "모두 발언하기를 원하지 않지만"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G02-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "F",
+    "explanation": "如果只是……에 이어지는 해결책입니다. ‘모두를 부를 필요가 없다’와도 자연스럽게 이어집니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G02-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "C",
+    "explanation": "자료를 미리 보내는 목적입니다. 뒤의 “而不是到了会场才开始看”과 대비됩니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G02-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "B",
+    "explanation": "뒤에 “越差”가 있으므로 越……越…… 구조의 앞부분이 필요합니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G02-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "E",
+    "explanation": "서서 회의하면 짧아지는 이유가 와야 합니다. 果然(과연)은 예상대로 된 결과를 나타냅니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G02-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "D",
+    "explanation": "“再热烈也没有意义”의 조건입니다. 할 일을 정하는 앞 문장과 执行(실행하다)이 연결됩니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G03",
+  "section": "reading",
+  "part": 2,
+  "title": "이야기: 할인하지 않는 우산 가게",
+  "kind": "cloze",
+  "note": "남는 두 문장은 앞뒤와 맞지 않습니다. 왼쪽 가게가 닫았다는 말은 없고, 비는 글에 나오지 않습니다.",
+  "paragraphs": [
+   {
+    "zh": "一条商业街上有两家卖伞的店。左边的店天天打折，右边的店却从来不降价，可奇怪的是，[1]。",
+    "pinyin": "Yìtiáo shāngyèjiē shàng yǒu liǎngjiā mài sǎn de diàn. Zuǒbiān de diàn tiāntiān dǎzhé, yòubiān de diàn què cóngláibú jiàngjià, kě qíguài deshì, [1].",
+    "ko": "한 상점가에 우산 가게가 두 곳 있습니다. 왼쪽 가게는 매일 할인하고 오른쪽 가게는 한 번도 값을 내리지 않는데, 이상하게도 [1]."
+   },
+   {
+    "zh": "有位记者很好奇，就走进右边的店看了看。原来，这家店不只卖伞，还提供免费修伞的服务。[2]，只要伞坏了，都可以拿来修。店主说，刚开始很多人笑他傻，因为修好了旧伞，[3]。",
+    "pinyin": "Yǒu wèi jìzhě hěn hàoqí, jiù zǒujìn yòubiān de diàn kàn le kàn. Yuánlái, zhèjiā diàn bù zhǐ mài sǎn, hái tígōng miǎnfèi xiū sǎn de fúwù. [2], zhǐyào sǎn huài le, dōu kěyǐ nálái xiū. Diànzhǔ shuō, gāng kāishǐ hěnduō rén xiào tā shǎ, yīnwèi xiūhǎo le jiù sǎn, [3].",
+    "ko": "한 기자가 궁금해서 오른쪽 가게에 들어가 보았습니다. 알고 보니 이 가게는 우산만 파는 것이 아니라 무료로 고쳐 주기도 했습니다. [2], 우산이 망가지기만 하면 가져와 고칠 수 있습니다. 주인은 처음에 많은 사람이 그를 바보라고 비웃었다고 합니다. 헌 우산을 고쳐 주면 [3]."
+   },
+   {
+    "zh": "“可是我发现，”他笑着说，“[4]，常常会顺便看看新伞。而且他们下次想买伞的时候，第一个想到的就是我。”记者这才明白，[5]，而是顾客的信任。",
+    "pinyin": "“Kěshì wǒ fāxiàn,” tā xiào zhe shuō, “ [4], chángcháng huì shùnbiàn kànkan xīn sǎn. Érqiě tāmen xiàcì xiǎngmǎi sǎn de shíhou, dìyīgè xiǎngdào de jiùshì wǒ.” jìzhě zhè cái míngbai, [5], érshì gùkè de xìnrèn.",
+    "ko": "“그런데 제가 알게 된 것은” 그가 웃으며 말했습니다. “[4], 새 우산도 함께 둘러본다는 겁니다. 게다가 다음에 우산을 사고 싶을 때 가장 먼저 저를 떠올리죠.” 기자는 그제야 깨달았습니다. [5] 고객의 신뢰라는 것을."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "来修伞的人",
+    "pinyin": "Lái xiū sǎn de rén",
+    "ko": "우산을 고치러 온 사람은"
+   },
+   {
+    "key": "B",
+    "zh": "他卖的不是伞",
+    "pinyin": "Tā mài de búshì sǎn",
+    "ko": "그가 파는 것은 우산이 아니라"
+   },
+   {
+    "key": "C",
+    "zh": "因为最近一直下雨",
+    "pinyin": "Yīnwèi zuìjìn yìzhí xiàyǔ",
+    "ko": "요즘 계속 비가 와서"
+   },
+   {
+    "key": "D",
+    "zh": "不管是不是在这里买的",
+    "pinyin": "Bùguǎn shìbúshì zài zhèlǐ mǎi de",
+    "ko": "여기서 산 것이든 아니든"
+   },
+   {
+    "key": "E",
+    "zh": "左边的店已经关门了",
+    "pinyin": "Zuǒbiān de diàn yǐjīng guānmén le",
+    "ko": "왼쪽 가게는 이미 문을 닫았습니다"
+   },
+   {
+    "key": "F",
+    "zh": "就没有人买新伞了",
+    "pinyin": "Jiù méiyǒu rén mǎi xīn sǎn le",
+    "ko": "새 우산을 살 사람이 없어지기 때문입니다"
+   },
+   {
+    "key": "G",
+    "zh": "右边的客人总是更多",
+    "pinyin": "Yòubiān de kèrén zǒngshì gèng duō",
+    "ko": "오른쪽 가게에 늘 손님이 더 많습니다"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G03-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "G",
+    "explanation": "奇怪的是는 예상과 다른 사실을 이끕니다. 할인하지 않는데도 손님이 많다는 내용이 맞습니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G03-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "D",
+    "explanation": "不管…都…(…든 상관없이 모두)의 짝입니다. 뒤의 都可以가 단서입니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G03-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "F",
+    "explanation": "因为 뒤에서 바보라고 비웃은 이유를 설명합니다. 헌 우산을 고치면 새것이 팔리지 않는다는 뜻입니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G03-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "A",
+    "explanation": "常常会顺便看看新伞의 주어가 필요합니다. 고치러 온 사람이 새 우산도 봅니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G03-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "B",
+    "explanation": "뒤에 而是가 있으므로 不是가 들어간 문장을 찾습니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G04",
+  "section": "reading",
+  "part": 2,
+  "title": "기사: 첫 직장 고르기",
+  "kind": "cloze",
+  "note": "남는 두 문장은 짝이 되는 표현이 없거나 글의 흐름과 반대됩니다.",
+  "paragraphs": [
+   {
+    "zh": "大学生找第一份工作时，常常只比较工资。工资当然重要，[1]。对刚毕业的人来说，能不能学到东西，往往更影响以后的发展。",
+    "pinyin": "Dàxuéshēng zhǎo dìyīfèn gōngzuò shí, chángcháng zhǐ bǐjiào gōngzī. Gōngzī dāngrán zhòngyào, [1]. Duì gāng bìyè de rén láishuō, néng bùnéng xuédào dōngxi, wǎngwǎng gèng yǐngxiǎng yǐhòu de fāzhǎn.",
+    "ko": "대학생은 첫 직장을 구할 때 흔히 월급만 비교합니다. 월급은 물론 중요하지만, [1]. 막 졸업한 사람에게는 배울 수 있는지가 이후 성장에 더 큰 영향을 줄 때가 많습니다."
+   },
+   {
+    "zh": "那么，怎样判断一家公司能不能让人成长呢？首先，可以看看公司有没有培训制度。[2]，说明它愿意在员工身上投资。其次，面试的时候可以问一问：[3]？如果对方回答不出来，就要小心了。",
+    "pinyin": "Nàme, zěnyàng pànduàn yìjiā gōngsī néng bùnéng ràng rén chéngzhǎng ne? Shǒuxiān, kěyǐ kànkan gōngsī yǒu méiyǒu péixùn zhìdù. [2], shuōmíng tā yuànyì zài yuángōng shēnshàng tóuzī. Qícì, miànshì de shíhou kěyǐ wènyíwèn: [3] ? Rúguǒ duìfāng huídá bù chūlái, jiùyào xiǎoxīn le.",
+    "ko": "그렇다면 회사가 사람을 성장시키는지 어떻게 판단할까요? 먼저 교육 제도가 있는지 볼 수 있습니다. [2], 직원에게 투자할 뜻이 있다는 것입니다. 다음으로 면접 때 물어볼 수 있습니다. [3]? 상대가 대답하지 못하면 조심해야 합니다."
+   },
+   {
+    "zh": "另外，不要害怕小公司。[4]，一个人常常要做几个人的事，虽然辛苦，却能很快了解整个公司是怎么运行的。",
+    "pinyin": "Lìngwài, búyào hàipà xiǎo gōngsī. [4], yí gèrén chángcháng yào zuò jǐgè rén de shì, suīrán xīnkǔ, què néng hěnkuài liǎojiě zhěnggè gōngsī shì zěnme yùnxíng de.",
+    "ko": "또 작은 회사를 두려워하지 마세요. [4], 한 사람이 여러 몫을 해야 할 때가 많아 힘들지만, 회사 전체가 어떻게 돌아가는지 금방 알 수 있습니다."
+   },
+   {
+    "zh": "总之，第一份工作不一定是最后一份工作。[5]，不如把它当作学习的开始。",
+    "pinyin": "Zǒngzhī, dìyīfèn gōngzuò bù yídìng shì zuìhòu yífèn gōngzuò. [5], bùrú bǎ tā dàngzuò xuéxí de kāishǐ.",
+    "ko": "요컨대 첫 직장이 꼭 마지막 직장은 아닙니다. [5], 배움의 시작으로 여기는 것이 낫습니다."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "一家重视培训的公司",
+    "pinyin": "Yìjiā zhòngshì péixùn de gōngsī",
+    "ko": "교육을 중시하는 회사라면"
+   },
+   {
+    "key": "B",
+    "zh": "除非公司提供免费午餐",
+    "pinyin": "Chúfēi gōngsī tígōng miǎnfèi wǔcān",
+    "ko": "회사가 무료 점심을 주지 않는 한"
+   },
+   {
+    "key": "C",
+    "zh": "在人数不多的公司里",
+    "pinyin": "Zài rénshù bù duō de gōngsī lǐ",
+    "ko": "사람이 적은 회사에서는"
+   },
+   {
+    "key": "D",
+    "zh": "但不应该是唯一的标准",
+    "pinyin": "Dàn bù yīnggāi shì wéiyī de biāozhǔn",
+    "ko": "유일한 기준이 되어서는 안 됩니다"
+   },
+   {
+    "key": "E",
+    "zh": "三年以后，员工一般能做什么",
+    "pinyin": "Sānnián yǐhòu, yuángōng yìbān néng zuò shénme",
+    "ko": "3년 뒤 직원은 보통 어떤 일을 할 수 있습니까"
+   },
+   {
+    "key": "F",
+    "zh": "因为大公司的工资更高",
+    "pinyin": "Yīnwèi dà gōngsī de gōngzī gèng gāo",
+    "ko": "대기업의 월급이 더 높기 때문입니다"
+   },
+   {
+    "key": "G",
+    "zh": "与其要求它十全十美",
+    "pinyin": "Yǔqí yāoqiú tā shíquán shíměi",
+    "ko": "완벽하기를 바라기보다"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G04-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "D",
+    "explanation": "当然…但…은 인정한 뒤 다른 점을 강조하는 짝입니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G04-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "A",
+    "explanation": "说明它愿意…의 它가 가리키는 회사가 필요합니다. 교육 제도 이야기와도 이어집니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G04-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "E",
+    "explanation": "콜론과 물음표 사이이므로 질문 문장이 들어갑니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G04-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "C",
+    "explanation": "앞의 小公司를 人数不多的公司로 바꿔 말했습니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G04-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "G",
+    "explanation": "与其A不如B의 짝입니다. 뒤의 不如가 단서입니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G05",
+  "section": "reading",
+  "part": 2,
+  "title": "이야기: 두 명의 나무꾼",
+  "kind": "cloze",
+  "note": "이야기 글은 마지막 단락이 교훈입니다. 남는 두 문장은 교훈과 관계가 없습니다.",
+  "paragraphs": [
+   {
+    "zh": "两个工人一起在山上砍树。第一个人非常努力，从早到晚几乎不休息；第二个人[1]，还常常坐下来喝水。",
+    "pinyin": "Liǎnggè gōngrén yìqǐ zài shānshàng kǎnshù. Dìyīgè rén fēicháng nǔlì, cóngzǎo dàowǎn jīhū bù xiūxi; dì'èrgè rén [1], hái chángcháng zuòxià lái hēshuǐ.",
+    "ko": "일꾼 두 명이 함께 산에서 나무를 베었습니다. 첫 번째 사람은 매우 열심이라 아침부터 저녁까지 거의 쉬지 않았고, 두 번째 사람은 [1], 자주 앉아 물도 마셨습니다."
+   },
+   {
+    "zh": "一天结束的时候，第一个人以为自己一定砍得更多，[2]，第二个人砍的树比他多了三分之一。他很不服气，问道：“[3]，为什么反而比我砍得多呢？”",
+    "pinyin": "Yìtiān jiéshù de shíhou, dìyīgè rén yǐwéi zìjǐ yídìng kǎn de gèng duō, [2], dì'èrgè rén kǎn de shù bǐ tā duō le sānfēn zhīyì. Tā hěn bùfúqì, wèndào: “ [3], wèishénme fǎn'ér bǐ wǒ kǎn de duō ne?”",
+    "ko": "하루가 끝났을 때 첫 번째 사람은 자신이 분명 더 많이 베었다고 생각했습니다. [2], 두 번째 사람이 3분의 1을 더 베었습니다. 그는 납득할 수 없어 물었습니다. “[3], 왜 오히려 나보다 많이 벤 거요?”"
+   },
+   {
+    "zh": "第二个人笑着回答：“我坐下来的时候，不只是休息，[4]。”",
+    "pinyin": "Dì'èrgè rén xiào zhe huídá: “Wǒ zuòxià lái de shíhou, bù zhǐshì xiūxi, [4].”",
+    "ko": "두 번째 사람이 웃으며 대답했습니다. “앉아 있을 때 쉬기만 한 게 아니라 [4].”"
+   },
+   {
+    "zh": "工作也是这样。如果只知道埋头苦干，[5]，时间花得再多，效果也不会好。",
+    "pinyin": "Gōngzuò yě shì zhèyàng. Rúguǒ zhǐ zhīdào máitóu kǔgàn, [5], shíjiān huā de zài duō, xiàoguǒ yě búhuì hǎo.",
+    "ko": "일도 마찬가지입니다. 머리를 숙이고 일만 할 뿐 [5], 아무리 시간을 많이 들여도 효과가 좋지 않습니다."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "没想到数了数以后",
+    "pinyin": "Méixiǎngdào shǔleshǔ yǐhòu",
+    "ko": "뜻밖에도 세어 보니"
+   },
+   {
+    "key": "B",
+    "zh": "你休息的时间那么长",
+    "pinyin": "Nǐ xiūxi de shíjiān nàmecháng",
+    "ko": "당신은 그렇게 오래 쉬었는데"
+   },
+   {
+    "key": "C",
+    "zh": "还在磨我的斧头",
+    "pinyin": "Hái zài mó wǒ de fǔtóu",
+    "ko": "도끼도 갈고 있었소"
+   },
+   {
+    "key": "D",
+    "zh": "所以两个人成了好朋友",
+    "pinyin": "Suǒyǐ liǎnggè rén chéng le hǎo péngyou",
+    "ko": "그래서 두 사람은 좋은 친구가 되었고"
+   },
+   {
+    "key": "E",
+    "zh": "因为他的身体不太好",
+    "pinyin": "Yīnwèi tā de shēntǐ bútàihǎo",
+    "ko": "그의 몸이 좋지 않아서"
+   },
+   {
+    "key": "F",
+    "zh": "每工作一个小时就停下来一会儿",
+    "pinyin": "Měi gōngzuò yí gè xiǎoshí jiù tíngxiàlái yíhuì'er",
+    "ko": "한 시간 일할 때마다 잠시 멈추고"
+   },
+   {
+    "key": "G",
+    "zh": "而不改进自己的方法和工具",
+    "pinyin": "Ér bù gǎijìn zìjǐ de fāngfǎ hé gōngjù",
+    "ko": "자신의 방법과 도구를 개선하지 않으면"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G05-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "F",
+    "explanation": "还常常坐下来와 나란히 이어지는, 자주 쉬는 모습이 필요합니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G05-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "A",
+    "explanation": "以为(잘못 생각하다) 뒤에는 没想到처럼 반전이 옵니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G05-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "B",
+    "explanation": "뒤의 反而와 어울리려면 많이 쉬었다는 사실이 앞에 와야 합니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G05-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "C",
+    "explanation": "不只是A，还B의 짝입니다. 还가 단서입니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G05-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "G",
+    "explanation": "只知道…而不…로 이어지며, 도끼를 간 이야기의 교훈인 도구와 방법이 나옵니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G06",
+  "section": "reading",
+  "part": 2,
+  "title": "기사: 종이 없는 사무실",
+  "kind": "cloze",
+  "note": "문서가 사라졌다는 것은 직원의 걱정일 뿐 실제로 일어난 일이 아닙니다.",
+  "paragraphs": [
+   {
+    "zh": "三年前，一家保险公司决定不再使用纸质文件。消息公布以后，[1]。年纪大的员工担心自己学不会新系统，年轻员工则担心电脑出问题时文件会全部丢失。",
+    "pinyin": "Sānnián qián, yìjiā bǎoxiǎn gōngsī juédìng búzài shǐyòng zhǐzhì wénjiàn. Xiāoxī gōngbù yǐhòu, [1]. Niánjì dà de yuángōng dānxīn zìjǐ xué búhuì xīn xìtǒng, niánqīng yuángōng zé dānxīn diànnǎo chū wèntí shí wénjiàn huì quánbù diūshī.",
+    "ko": "3년 전 한 보험 회사가 종이 문서를 더는 쓰지 않기로 했습니다. 소식이 알려지자 [1]. 나이 든 직원은 새 시스템을 배우지 못할까 걱정했고, 젊은 직원은 컴퓨터에 문제가 생기면 문서가 다 사라질까 걱정했습니다."
+   },
+   {
+    "zh": "公司没有强迫大家马上改变，[2]。第一个月，只有请假条不用纸；第二个月，增加了报销单；半年以后，[3]。公司还让年轻员工和年纪大的员工组成小组，[4]。",
+    "pinyin": "Gōngsī méiyǒu qiǎngpò dàjiā mǎshàng gǎibiàn, [2]. Dìyīgè yuè, zhǐyǒu qǐngjiàtiáo búyòng zhǐ; dì'èrgè yuè, zēngjiā le bàoxiāo dān; bànnián yǐhòu, [3]. Gōngsī hái ràng niánqīng yuángōng hé niánjì dà de yuángōng zǔchéng xiǎozǔ, [4].",
+    "ko": "회사는 바로 바꾸라고 강요하지 않고 [2]. 첫 달에는 휴가 신청서만 종이를 쓰지 않았고, 둘째 달에는 정산서를 더했으며, 반년 뒤에는 [3]. 또 젊은 직원과 나이 든 직원이 조를 이루어 [4]."
+   },
+   {
+    "zh": "现在，这家公司每年可以节省二十多吨纸，找一份文件的时间也从十分钟缩短到了几秒钟。经理说，改变并不可怕，[5]，大家自然会接受。",
+    "pinyin": "Xiànzài, zhèjiā gōngsī měinián kěyǐ jiéshěng èrshíduō dūn zhǐ, zhǎo yífèn wénjiàn de shíjiān yě cóng shífēnzhōng suōduǎn dào le jǐmiǎozhōng. Jīnglǐ shuō, gǎibiàn bìng bù kěpà, [5], dàjiā zìrán huì jiēshòu.",
+    "ko": "지금 이 회사는 해마다 종이 20여 톤을 아끼고, 문서 하나를 찾는 시간도 10분에서 몇 초로 줄었습니다. 매니저는 변화는 두려운 것이 아니며, [5] 모두 자연스럽게 받아들인다고 말합니다."
+   }
+  ],
+  "shared_options": [
+   {
+    "key": "A",
+    "zh": "纸的价格突然上涨了",
+    "pinyin": "Zhǐ de jiàgé tūrán shàngzhǎng le",
+    "ko": "종이 가격이 갑자기 올랐습니다"
+   },
+   {
+    "key": "B",
+    "zh": "只要给大家足够的时间",
+    "pinyin": "Zhǐyào gěi dàjiā zúgòu de shíjiān",
+    "ko": "충분한 시간만 주면"
+   },
+   {
+    "key": "C",
+    "zh": "反对的声音不少",
+    "pinyin": "Fǎnduì de shēngyīn bùshǎo",
+    "ko": "반대하는 목소리가 적지 않았습니다"
+   },
+   {
+    "key": "D",
+    "zh": "尽管文件全部丢失了",
+    "pinyin": "Jǐnguǎn wénjiàn quánbù diūshī le",
+    "ko": "문서가 모두 사라졌지만"
+   },
+   {
+    "key": "E",
+    "zh": "互相帮助、共同学习",
+    "pinyin": "Hùxiāng bāngzhù, gòngtóng xuéxí",
+    "ko": "서로 돕고 함께 배우게 했습니다"
+   },
+   {
+    "key": "F",
+    "zh": "连合同也都在网上签了",
+    "pinyin": "Lián hétóng yě dōu zài wǎngshàng qiān le",
+    "ko": "계약까지 모두 온라인으로 하게 되었습니다"
+   },
+   {
+    "key": "G",
+    "zh": "而是一步一步地进行",
+    "pinyin": "Érshì yíbù yíbù de jìnxíng",
+    "ko": "한 단계씩 진행했습니다"
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G06-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合第1空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 1 kòng de jùzi.",
+     "ko": "1번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "C",
+    "explanation": "뒤에 두 집단의 걱정이 나오므로 반대가 많았다는 말이 먼저 와야 합니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G06-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择适合第2空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 2 kòng de jùzi.",
+     "ko": "2번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "G",
+    "explanation": "没有A，而是B의 짝입니다. 뒤에 달마다 늘린 내용이 이어집니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G06-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "选择适合第3空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 3 kòng de jùzi.",
+     "ko": "3번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "F",
+    "explanation": "请假条 → 报销单 → 合同으로 점점 넓어집니다. 连…也…가 가장 큰 단계를 나타냅니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G06-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "选择适合第4空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 4 kòng de jùzi.",
+     "ko": "4번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "E",
+    "explanation": "组成小组의 목적이므로 서로 돕는다는 내용이 맞습니다.",
+    "skill": "문장 넣기"
+   },
+   {
+    "question_id": "BCT-R2-G06-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "选择适合第5空的句子。",
+     "pinyin": "Xuǎnzé shìhé dì 5 kòng de jùzi.",
+     "ko": "5번 빈칸에 알맞은 문장을 고르세요."
+    },
+    "answer": "B",
+    "explanation": "只要…自然会…는 ‘…하기만 하면 자연히 …’입니다.",
+    "skill": "문장 넣기"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G07",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "新员工刚到公司时，往往不好意思提问题。其实，[1]，才会给以后的工作带来更大的麻烦。",
+    "pinyin": "Xīn yuángōng gāng dào gōngsī shí, wǎngwǎng bùhǎo yìsi tí wèntí. Qíshí, [1], cái huì gěi yǐhòu de gōngzuò dàilái gèng dà de máfan.",
+    "ko": "신입 사원은 회사에 막 왔을 때 질문하기를 어려워합니다. 사실 [1], 그래야말로 이후 업무에 더 큰 문제가 됩니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G07-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "问得越多越好",
+      "pinyin": "Wèn de yuèduō yuèhǎo",
+      "ko": "많이 물을수록 좋으면"
+     },
+     {
+      "key": "B",
+      "zh": "只要认真学习",
+      "pinyin": "Zhǐyào rènzhēn xuéxí",
+      "ko": "열심히 배우기만 하면"
+     },
+     {
+      "key": "C",
+      "zh": "同事都很热情",
+      "pinyin": "Tóngshì dōu hěn rèqíng",
+      "ko": "동료가 모두 친절하면"
+     },
+     {
+      "key": "D",
+      "zh": "不懂却装懂",
+      "pinyin": "Bù dǒng què zhuāngdǒng",
+      "ko": "모르면서 아는 척하면"
+     }
+    ],
+    "answer": "D",
+    "explanation": "才会带来更大的麻烦 앞에는 나쁜 행동이 와야 합니다. 却는 앞뒤가 어긋남을 나타냅니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G08",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "这家餐厅的菜并不便宜，[1]，周末要提前三天才能订到位子。",
+    "pinyin": "Zhèjiā cāntīng de cài bìng bú biànyí, [1], zhōumò yào tíqián sāntiān cáinéng dìngdào wèizi.",
+    "ko": "이 식당 음식은 싸지 않습니다. [1], 주말에는 사흘 전에 예약해야 자리를 잡을 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G08-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "所以很少有人来",
+      "pinyin": "Suǒyǐ hěnshǎo yǒurén lái",
+      "ko": "그래서 오는 사람이 적어서"
+     },
+     {
+      "key": "B",
+      "zh": "因为厨师请假了",
+      "pinyin": "Yīnwèi chúshī qǐngjià le",
+      "ko": "요리사가 휴가를 내서"
+     },
+     {
+      "key": "C",
+      "zh": "可是客人总是很多",
+      "pinyin": "Kěshì kèrén zǒngshì hěnduō",
+      "ko": "하지만 손님이 늘 많아서"
+     },
+     {
+      "key": "D",
+      "zh": "而且味道很一般",
+      "pinyin": "Érqiě wèidào hěn yìbān",
+      "ko": "게다가 맛도 평범해서"
+     }
+    ],
+    "answer": "C",
+    "explanation": "비싸다는 말과 예약이 어렵다는 말은 반대되므로 可是로 이어야 합니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G09",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "做决定以前，应该多听听不同的意见。[1]，等出了问题再改，代价就太大了。",
+    "pinyin": "Zuò juédìng yǐqián, yīnggāi duō tīngting bùtóng de yìjiàn. [1], děng chū le wèntí zài gǎi, dàijià jiù tàidà le.",
+    "ko": "결정하기 전에 다른 의견을 많이 들어야 합니다. [1], 문제가 생긴 뒤 고치려면 대가가 너무 큽니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G09-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "既然大家都同意",
+      "pinyin": "Jìrán dàjiā dōu tóngyì",
+      "ko": "모두 동의했으니"
+     },
+     {
+      "key": "B",
+      "zh": "除了领导以外",
+      "pinyin": "Chúle lǐngdǎo yǐwài",
+      "ko": "상사를 빼고는"
+     },
+     {
+      "key": "C",
+      "zh": "如果只相信自己",
+      "pinyin": "Rúguǒ zhǐ xiāngxìn zìjǐ",
+      "ko": "자기만 믿다가는"
+     },
+     {
+      "key": "D",
+      "zh": "虽然时间很紧",
+      "pinyin": "Suīrán shíjiān hěnjǐn",
+      "ko": "시간이 촉박하지만"
+     }
+    ],
+    "answer": "C",
+    "explanation": "뒤에 나쁜 결과가 나오므로 그 조건이 필요합니다. 如果只…가 앞 문장의 多听과도 맞섭니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G10",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "很多人以为，工作时间越长，完成的工作就越多。[1]：过度加班会让人疲劳，出错的可能性也会增加。",
+    "pinyin": "Hěnduō rén yǐwéi, gōngzuò shíjiān yuè cháng, wánchéng de gōngzuò jiù yuèduō. [1]: guòdù jiābān huì ràng rén píláo, chūcuò de kěnéngxìng yě huì zēngjiā.",
+    "ko": "많은 사람이 오래 일할수록 더 많이 해낸다고 생각합니다. [1]: 지나친 야근은 피로를 부르고 실수할 가능성도 높입니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G10-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "这种看法非常正确",
+      "pinyin": "Zhèzhǒng kànfǎ fēicháng zhèngquè",
+      "ko": "이 생각은 매우 옳습니다"
+     },
+     {
+      "key": "B",
+      "zh": "公司因此提高了工资",
+      "pinyin": "Gōngsī yīncǐ tígāo le gōngzī",
+      "ko": "회사는 그래서 월급을 올렸습니다"
+     },
+     {
+      "key": "C",
+      "zh": "我也有同样的经历",
+      "pinyin": "Wǒ yě yǒu tóngyàng de jīnglì",
+      "ko": "저도 같은 경험이 있습니다"
+     },
+     {
+      "key": "D",
+      "zh": "事实却并非如此",
+      "pinyin": "Shìshí què bìngfēi rúcǐ",
+      "ko": "사실은 그렇지 않습니다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "以为는 잘못된 생각에 쓰는 말입니다. 콜론 뒤가 그 생각을 반박하므로 并非如此가 맞습니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G11",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "为了吸引更多年轻顾客，老品牌也在不断改变。有的设计了可爱的包装，[1]，还有的开始在短视频平台上做宣传。",
+    "pinyin": "Wèile xīyǐn gèng duō niánqīng gùkè, lǎo pǐnpái yě zài búduàn gǎibiàn. Yǒu de shèjì le kě'ài de bāozhuāng, [1], háiyǒu de kāishǐ zài duǎn shìpín píngtái shàng zuò xuānchuán.",
+    "ko": "젊은 고객을 더 끌어들이려고 오래된 브랜드도 계속 변하고 있습니다. 어떤 곳은 귀여운 포장을 만들고, [1], 또 어떤 곳은 짧은 영상 플랫폼에서 홍보를 시작했습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G11-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "有的年轻人很忙",
+      "pinyin": "Yǒu de niánqīngrén hěnmáng",
+      "ko": "어떤 젊은이는 바쁘고"
+     },
+     {
+      "key": "B",
+      "zh": "但是顾客不能退货",
+      "pinyin": "Dànshì gùkè bùnéng tuìhuò",
+      "ko": "하지만 고객은 반품할 수 없고"
+     },
+     {
+      "key": "C",
+      "zh": "有的推出了低糖产品",
+      "pinyin": "Yǒu de tuīchū le dītáng chǎnpǐn",
+      "ko": "어떤 곳은 저당 제품을 내놓았고"
+     },
+     {
+      "key": "D",
+      "zh": "所以销量一直下降",
+      "pinyin": "Suǒyǐ xiāoliàng yìzhí xiàjiàng",
+      "ko": "그래서 판매량이 계속 줄었고"
+     }
+    ],
+    "answer": "C",
+    "explanation": "有的…，有的…，还有的…로 이어지는 나열입니다. 주어는 오래된 브랜드여야 합니다.",
+    "skill": "나열 구조"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G12",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "签合同时，不要只看价格。交货时间、付款方式和违约责任，[1]，任何一项没写清楚都可能带来损失。",
+    "pinyin": "Qiān hétóng shí, búyào zhǐ kàn jiàgé. Jiāohuò shíjiān, fùkuǎn fāngshì hé wéiyuē zérèn, [1], rènhé yíxiàng méixiě qīngchu dōu kěnéng dàilái sǔnshī.",
+    "ko": "계약할 때 가격만 보지 마세요. 납품 시기, 결제 방식, 위약 책임은 [1], 하나라도 분명히 쓰지 않으면 손해를 볼 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G12-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "都可以以后再商量",
+      "pinyin": "Dōu kěyǐ yǐhòu zài shāngliang",
+      "ko": "모두 나중에 상의해도 되고"
+     },
+     {
+      "key": "B",
+      "zh": "都不会影响合作",
+      "pinyin": "Dōu búhuì yǐngxiǎng hézuò",
+      "ko": "모두 협력에 영향을 주지 않고"
+     },
+     {
+      "key": "C",
+      "zh": "都是同样重要的内容",
+      "pinyin": "Dōu shì tóngyàng zhòngyào de nèiróng",
+      "ko": "모두 똑같이 중요한 내용이며"
+     },
+     {
+      "key": "D",
+      "zh": "都由对方来决定",
+      "pinyin": "Dōu yóu duìfāng lái juédìng",
+      "ko": "모두 상대방이 정하고"
+     }
+    ],
+    "answer": "C",
+    "explanation": "뒤에서 하나라도 빠지면 손해라고 했으므로 중요하다는 내용이 와야 합니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G13",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "小城市的房租和人工都比较便宜，[1]。因此，不少企业把客服中心从大城市搬到了那里。",
+    "pinyin": "Xiǎo chéngshì de fángzū hé réngōng dōu bǐjiào piányi, [1]. Yīncǐ, bùshǎo qǐyè bǎ kèfú zhōngxīn cóng dàchéngshì bāndào le nàlǐ.",
+    "ko": "작은 도시는 임대료와 인건비가 싼 편이라 [1]. 그래서 많은 기업이 고객 센터를 대도시에서 그곳으로 옮겼습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G13-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "人口也越来越少",
+      "pinyin": "Rénkǒu yě yuèlái yuèshǎo",
+      "ko": "인구도 점점 줄고 있습니다"
+     },
+     {
+      "key": "B",
+      "zh": "可以大大降低成本",
+      "pinyin": "Kěyǐ dàdà jiàngdī chéngběn",
+      "ko": "비용을 크게 줄일 수 있습니다"
+     },
+     {
+      "key": "C",
+      "zh": "交通却不太方便",
+      "pinyin": "Jiāotōng què bú tài fāngbiàn",
+      "ko": "교통은 그다지 편하지 않습니다"
+     },
+     {
+      "key": "D",
+      "zh": "人才更愿意离开",
+      "pinyin": "Réncái gèng yuànyì líkāi",
+      "ko": "인재가 더 떠나고 싶어 합니다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "因此 뒤가 이전한 결과이므로, 빈칸에는 옮길 만한 장점이 와야 합니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G14",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "他原来只是一名普通的司机，[1]，利用晚上的时间学完了会计课程，现在已经是一家公司的财务经理了。",
+    "pinyin": "Tā yuánlái zhǐshì yìmíng pǔtōng de sījī, [1], lìyòng wǎnshang de shíjiān xué wán le kuàijì kèchéng, xiànzài yǐjīng shì yìjiā gōngsī de cáiwù jīnglǐ le.",
+    "ko": "그는 원래 평범한 기사였지만 [1], 밤 시간에 회계 과정을 마쳤고, 지금은 한 회사의 재무 매니저가 되었습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G14-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "因为不喜欢读书",
+      "pinyin": "Yīnwèi bù xǐhuan dúshū",
+      "ko": "책 읽기를 싫어해서"
+     },
+     {
+      "key": "B",
+      "zh": "但是从来没有放弃学习",
+      "pinyin": "Dànshì cónglái méiyǒu fàngqì xuéxí",
+      "ko": "한 번도 공부를 포기하지 않았고"
+     },
+     {
+      "key": "C",
+      "zh": "甚至常常迟到",
+      "pinyin": "Shènzhì chángcháng chídào",
+      "ko": "심지어 자주 지각하고"
+     },
+     {
+      "key": "D",
+      "zh": "所以每天很早睡觉",
+      "pinyin": "Suǒyǐ měitiān hěnzǎo shuìjiào",
+      "ko": "그래서 매일 일찍 자고"
+     }
+    ],
+    "answer": "B",
+    "explanation": "原来只是…뒤에 변화의 원인이 필요합니다. 从来没有放弃가 뒤의 야간 학습과 이어집니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G15",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "顾客投诉的时候，最重要的不是马上解释原因，[1]。等对方说完，心情平静下来，再一起商量解决的办法。",
+    "pinyin": "Gùkè tóusù de shíhou, zuì zhòngyào de búshì mǎshàng jiěshì yuányīn, [1]. Děng duìfāng shuōwán, xīnqíng píngjìng xiàlái, zài yìqǐ shāngliang jiějué de bànfǎ.",
+    "ko": "고객이 불만을 말할 때 가장 중요한 것은 바로 이유를 설명하는 것이 아니라 [1]. 상대가 말을 마치고 마음이 가라앉으면 함께 해결 방법을 상의합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G15-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "而是耐心地听他说完",
+      "pinyin": "Érshì nàixīnde tīng tā shuōwán",
+      "ko": "끝까지 참을성 있게 듣는 것입니다"
+     },
+     {
+      "key": "B",
+      "zh": "而是告诉他公司的规定",
+      "pinyin": "Érshì gàosu tā gōngsī de guīdìng",
+      "ko": "회사 규정을 알려 주는 것입니다"
+     },
+     {
+      "key": "C",
+      "zh": "而是把责任推给别人",
+      "pinyin": "Érshì bǎ zérèn tuīgěi biérén",
+      "ko": "책임을 남에게 미루는 것입니다"
+     },
+     {
+      "key": "D",
+      "zh": "而是请他明天再来",
+      "pinyin": "Érshì qǐng tā míngtiān zài lái",
+      "ko": "내일 다시 오라고 하는 것입니다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "不是…而是… 구조입니다. 보기가 모두 而是로 시작하므로 다음 문장의 等对方说完으로 판단합니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G16",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "网上开会确实节省了时间和路费，[1]。例如，第一次见重要的客户时，面对面的交流更容易建立信任。",
+    "pinyin": "Wǎngshàng kāihuì quèshí jiéshěng le shíjiān hé lùfèi, [1]. Lìrú, dìyīcì jiàn zhòngyào de kèhù shí, miànduìmiàn de jiāoliú gèng róngyì jiànlì xìnrèn.",
+    "ko": "온라인 회의는 확실히 시간과 교통비를 아껴 주지만, [1]. 예를 들어 중요한 고객을 처음 만날 때는 얼굴을 보고 이야기해야 신뢰를 쌓기 쉽습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G16-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "因此不需要会议室了",
+      "pinyin": "Yīncǐ bù xūyào huìyìshì le",
+      "ko": "그래서 회의실이 필요 없어졌습니다"
+     },
+     {
+      "key": "B",
+      "zh": "所以大家都不愿意出差",
+      "pinyin": "Suǒyǐ dàjiā dōu bú yuànyì chūchāi",
+      "ko": "그래서 모두 출장을 싫어합니다"
+     },
+     {
+      "key": "C",
+      "zh": "而且声音比见面更清楚",
+      "pinyin": "Érqiě shēngyīn bǐ jiànmiàn gèng qīngchu",
+      "ko": "게다가 만나는 것보다 소리가 또렷합니다"
+     },
+     {
+      "key": "D",
+      "zh": "但并不能完全代替见面",
+      "pinyin": "Dàn bìng bùnéng wánquán dàitì jiànmiàn",
+      "ko": "직접 만나는 것을 완전히 대신할 수는 없습니다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "确实는 뒤에 但을 데리고 오는 경우가 많습니다. 예시가 대면의 장점이므로 대신할 수 없다가 맞습니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G17",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "一个人的时间和精力是有限的。[1]，不如先把最重要的一件事做好。",
+    "pinyin": "Yí gèrén de shíjiān hé jīnglì shì yǒuxiàn de. [1], bùrú xiān bǎ zuì zhòngyào de yí jiàn shì zuòhǎo.",
+    "ko": "한 사람의 시간과 힘은 한정되어 있습니다. [1], 먼저 가장 중요한 일 하나를 잘하는 것이 낫습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G17-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "与其同时做很多事",
+      "pinyin": "Yǔqí tóngshí zuò hěnduō shì",
+      "ko": "여러 일을 한꺼번에 하느니"
+     },
+     {
+      "key": "B",
+      "zh": "不管有没有时间",
+      "pinyin": "Bùguǎn yǒu méiyǒu shíjiān",
+      "ko": "시간이 있든 없든"
+     },
+     {
+      "key": "C",
+      "zh": "自从换了工作以后",
+      "pinyin": "Zìcóng huàn le gōngzuò yǐhòu",
+      "ko": "직장을 바꾼 뒤로"
+     },
+     {
+      "key": "D",
+      "zh": "即使工作非常多",
+      "pinyin": "Jíshǐ gōngzuò fēicháng duō",
+      "ko": "일이 아주 많더라도"
+     }
+    ],
+    "answer": "A",
+    "explanation": "与其A不如B(A하느니 B하는 게 낫다)는 짝으로 쓰는 표현입니다. 不如를 보고 바로 찾을 수 있습니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G18",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "这款手表的质量没有问题，设计也很漂亮，[1]，原来是说明书只有英文，很多老人看不懂。",
+    "pinyin": "Zhèkuǎn shǒubiǎo de zhìliàng méiyǒu wèntí, shèjì yě hěn piàoliang, [1], yuánlái shì shuōmíngshū zhǐyǒu Yīngwén, hěnduō lǎorén kànbùdǒng.",
+    "ko": "이 시계는 품질에 문제가 없고 디자인도 예쁩니다. [1], 알고 보니 설명서가 영어뿐이라 많은 어르신이 읽지 못했던 것입니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G18-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "价格也比别的牌子低",
+      "pinyin": "Jiàgé yě bǐ biéde páizi dī",
+      "ko": "가격도 다른 브랜드보다 쌉니다"
+     },
+     {
+      "key": "B",
+      "zh": "我们应该马上停止生产",
+      "pinyin": "Wǒmen yīnggāi mǎshàng tíngzhǐ shēngchǎn",
+      "ko": "우리는 바로 생산을 멈춰야 합니다"
+     },
+     {
+      "key": "C",
+      "zh": "老人都喜欢买这款手表",
+      "pinyin": "Lǎorén dōu xǐhuan mǎi zhèkuǎn shǒubiǎo",
+      "ko": "어르신들이 모두 이 시계를 좋아합니다"
+     },
+     {
+      "key": "D",
+      "zh": "为什么退货的人这么多呢",
+      "pinyin": "Wèishénme tuìhuò de rén zhème duō ne",
+      "ko": "왜 반품하는 사람이 이렇게 많을까요"
+     }
+    ],
+    "answer": "D",
+    "explanation": "原来是(알고 보니)는 궁금하던 일의 답을 말할 때 씁니다. 앞에 의문이 와야 합니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G19",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "出差以前，最好把护照、机票和重要合同都拍照保存。[1]，也能很快找到需要的信息。",
+    "pinyin": "Chūchāi yǐqián, zuìhǎo bǎ hùzhào, jīpiào hé zhòngyào hétóng dōu pāizhào bǎocún. [1], yě néng hěnkuài zhǎodào xūyào de xìnxī.",
+    "ko": "출장 전에 여권, 비행기표, 중요한 계약서를 모두 사진으로 저장해 두는 것이 좋습니다. [1], 필요한 정보를 금방 찾을 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G19-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "即使原件丢了",
+      "pinyin": "Jíshǐ yuánjiàn diūle",
+      "ko": "원본을 잃어버리더라도"
+     },
+     {
+      "key": "B",
+      "zh": "因为飞机晚点",
+      "pinyin": "Yīnwèi fēijī wǎndiǎn",
+      "ko": "비행기가 연착해서"
+     },
+     {
+      "key": "C",
+      "zh": "只有带上现金",
+      "pinyin": "Zhǐyǒu dàishàng xiànjīn",
+      "ko": "현금을 가져가야만"
+     },
+     {
+      "key": "D",
+      "zh": "为了节省时间",
+      "pinyin": "Wèile jiéshěng shíjiān",
+      "ko": "시간을 아끼려고"
+     }
+    ],
+    "answer": "A",
+    "explanation": "即使…也…(…하더라도)는 짝으로 쓰입니다. 뒤의 也能을 단서로 삼으세요.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G20",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "招聘时，学历当然重要，[1]。一个人能不能和团队好好合作，很多时候比他毕业于哪所大学更关键。",
+    "pinyin": "Zhāopìn shí, xuélì dāngrán zhòngyào, [1]. Yí gèrén néng bùnéng hé tuánduì hǎohǎo hézuò, hěnduō shíhou bǐ tā bìyè yú nǎ suǒ dàxué gèng guānjiàn.",
+    "ko": "채용할 때 학력은 물론 중요하지만 [1]. 팀과 잘 협력할 수 있는지가 어느 대학을 나왔는지보다 더 중요할 때가 많습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G20-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "而且决定了工资高低",
+      "pinyin": "Érqiě juédìng le gōngzī gāodī",
+      "ko": "게다가 월급을 결정합니다"
+     },
+     {
+      "key": "B",
+      "zh": "但它不是唯一的标准",
+      "pinyin": "Dàn tā búshì wéiyī de biāozhǔn",
+      "ko": "그것이 유일한 기준은 아닙니다"
+     },
+     {
+      "key": "C",
+      "zh": "所以只看毕业证书",
+      "pinyin": "Suǒyǐ zhǐ kàn bìyè zhèngshū",
+      "ko": "그래서 졸업장만 봅니다"
+     },
+     {
+      "key": "D",
+      "zh": "因为大学越来越多",
+      "pinyin": "Yīnwèi dàxué yuèláiyuè duō",
+      "ko": "대학이 점점 많아지기 때문입니다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "当然…但…은 인정한 뒤 다른 점을 강조하는 구조입니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G21",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "上个月，公司把办公室的灯全部换成了节能灯，还规定下班后必须关电脑。[1]，这个月的电费就少了将近三成。",
+    "pinyin": "Shàng gè yuè, gōngsī bǎ bàngōngshì de dēng quánbù huànchéng le jiénéngdēng, hái guīdìng xiàbān hòu bìxū guān diànnǎo. [1], zhège yuè de diànfèi jiù shǎo le jiāng jìnsānchéng.",
+    "ko": "지난달 회사는 사무실 전등을 모두 절전등으로 바꾸고, 퇴근 후 컴퓨터를 끄도록 했습니다. [1], 이번 달 전기료가 거의 30% 줄었습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G21-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "天气突然变得很冷",
+      "pinyin": "Tiānqì tūrán biànde hěn lěng",
+      "ko": "날씨가 갑자기 추워져"
+     },
+     {
+      "key": "B",
+      "zh": "可是大家都不愿意遵守",
+      "pinyin": "Kěshì dàjiā dōu bú yuànyì zūnshǒu",
+      "ko": "하지만 모두 지키려 하지 않아"
+     },
+     {
+      "key": "C",
+      "zh": "这些办法很快有了效果",
+      "pinyin": "Zhèxiē bànfǎ hěnkuài yǒu le xiàoguǒ",
+      "ko": "이 방법들은 곧 효과가 나타나"
+     },
+     {
+      "key": "D",
+      "zh": "电的价格又上涨了",
+      "pinyin": "Diàn de jiàgé yòu shàngzhǎng le",
+      "ko": "전기 가격이 또 올라"
+     }
+    ],
+    "answer": "C",
+    "explanation": "뒤에 좋은 결과가 나오므로 효과가 있었다는 말이 어울립니다. 这些办法는 앞의 두 조치를 가리킵니다.",
+    "skill": "가리키는 말"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G22",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "无论做什么生意，[1]。一次欺骗也许能赚到一点儿钱，失去的却是顾客长期的信任。",
+    "pinyin": "Wúlùn zuò shénme shēngyi, [1]. Yícì qīpiàn yěxǔ néng zhuàndào yìdiǎnr qián, shīqù de quèshì gùkè chángqī de xìnrèn.",
+    "ko": "어떤 장사를 하든 [1]. 한 번 속이면 돈을 조금 벌 수 있을지 몰라도, 잃는 것은 고객의 오랜 신뢰입니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G22-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "都应该把诚信放在第一位",
+      "pinyin": "Dōu yīnggāi bǎ chéngxìn fàngzài dìyīwèi",
+      "ko": "늘 신용을 첫째로 삼아야 합니다"
+     },
+     {
+      "key": "B",
+      "zh": "才能找到合适的地方",
+      "pinyin": "Cáinéng zhǎodào héshì de dìfang",
+      "ko": "그래야 알맞은 곳을 찾습니다"
+     },
+     {
+      "key": "C",
+      "zh": "也不一定需要很多钱",
+      "pinyin": "Yě bù yídìng xūyào hěnduō qián",
+      "ko": "꼭 돈이 많이 필요한 것은 아닙니다"
+     },
+     {
+      "key": "D",
+      "zh": "只要价格低就能成功",
+      "pinyin": "Zhǐyào jiàgédī jiù néng chénggōng",
+      "ko": "싸기만 하면 성공할 수 있습니다"
+     }
+    ],
+    "answer": "A",
+    "explanation": "无论…都…는 짝으로 쓰입니다. 뒤 문장의 欺骗(속임)과 반대되는 诚信이 주제입니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G23",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "会议室的投影仪坏了，经理没有取消会议，[1]，大家一边看一边讨论，效果反而比平时更好。",
+    "pinyin": "Huìyìshì de tóuyǐngyí huài le, jīnglǐ méiyǒu qǔxiāo huìyì, [1], dàjiā yìbiān kàn yìbiān tǎolùn, xiàoguǒ fǎn'ér bǐ píngshí gènghǎo.",
+    "ko": "회의실 빔프로젝터가 고장 났지만 매니저는 회의를 취소하지 않고 [1], 모두 보면서 토론하니 오히려 평소보다 효과가 좋았습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G23-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "因为修理费用实在太高",
+      "pinyin": "Yīnwèi xiūlǐ fèiyòng shízàitài gāo",
+      "ko": "수리비가 너무 비싸서"
+     },
+     {
+      "key": "B",
+      "zh": "于是改到下个星期再开",
+      "pinyin": "Yúshì gǎidào xiàgè xīngqī zài kāi",
+      "ko": "그래서 다음 주로 바꾸었고"
+     },
+     {
+      "key": "C",
+      "zh": "而是把材料打印出来发给大家",
+      "pinyin": "Érshì bǎ cáiliào dǎyìn chūlái fāgěi dàjiā",
+      "ko": "자료를 출력해 모두에게 나눠 주었고"
+     },
+     {
+      "key": "D",
+      "zh": "所以大家都提前下班了",
+      "pinyin": "Suǒyǐ dàjiā dōu tíqián xiàbān le",
+      "ko": "그래서 모두 일찍 퇴근했고"
+     }
+    ],
+    "answer": "C",
+    "explanation": "没有A而是B(A하지 않고 B하다)입니다. 一边看의 볼 것이 필요하므로 자료를 나눠 준 내용이 맞습니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G24",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "选择合作伙伴就像选择朋友，[1]。只有经过几次小项目的合作，才能真正了解对方是不是可靠。",
+    "pinyin": "Xuǎnzé hézuò huǒbàn jiù xiàng xuǎnzé péngyou, [1]. Zhǐyǒu jīngguò jǐcì xiǎoxiàng mùdì hézuò, cáinéng zhēnzhèng liǎojiě duìfāng shìbúshì kěkào.",
+    "ko": "협력사를 고르는 것은 친구를 고르는 것과 같아서 [1]. 작은 프로젝트를 몇 번 함께해 봐야 상대가 믿을 만한지 제대로 알 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G24-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "越多越能赚钱",
+      "pinyin": "Yuèduōyuè néng zhuànqián",
+      "ko": "많을수록 돈을 법니다"
+     },
+     {
+      "key": "B",
+      "zh": "一定要年龄差不多",
+      "pinyin": "Yídìng yào niánlíng chàbuduō",
+      "ko": "꼭 나이가 비슷해야 합니다"
+     },
+     {
+      "key": "C",
+      "zh": "见一次面就够了",
+      "pinyin": "Jiàn yícì miàn jiù gòu le",
+      "ko": "한 번 만나면 충분합니다"
+     },
+     {
+      "key": "D",
+      "zh": "不能只看第一印象",
+      "pinyin": "Bùnéng zhǐ kàn dìyī yìnxiàng",
+      "ko": "첫인상만 봐서는 안 됩니다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "只有经过…才能…은 시간이 필요하다는 뜻이므로 첫인상만 보면 안 된다와 이어집니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G25",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "随着老年人口的增加，[1]。老年旅行团、上门护理、适合老人使用的手机，都成了受欢迎的产品和服务。",
+    "pinyin": "Suízhe lǎoniánrén kǒu de zēngjiā, [1]. Lǎonián lǚxíngtuán, shàngmén hùlǐ, shìhé lǎorén shǐyòng de shǒujī, dōu chéng le shòuhuānyíng de chǎnpǐn hé fúwù.",
+    "ko": "노인 인구가 늘면서 [1]. 노인 여행단, 방문 간호, 노인용 휴대폰이 모두 인기 있는 상품과 서비스가 되었습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G25-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "很多企业都停止了招聘",
+      "pinyin": "Hěnduō qǐyè dōu tíngzhǐ le zhāopìn",
+      "ko": "많은 기업이 채용을 멈췄습니다"
+     },
+     {
+      "key": "B",
+      "zh": "相关的市场也越来越大",
+      "pinyin": "Xiāngguān de shìchǎng yě yuèláiyuè dà",
+      "ko": "관련 시장도 점점 커지고 있습니다"
+     },
+     {
+      "key": "C",
+      "zh": "医院的数量开始减少",
+      "pinyin": "Yīyuàn de shùliàng kāishǐ jiǎnshǎo",
+      "ko": "병원 수가 줄기 시작했습니다"
+     },
+     {
+      "key": "D",
+      "zh": "年轻人的工作更难找",
+      "pinyin": "Niánqīngrén de gōngzuò gèng nán zhǎo",
+      "ko": "젊은이의 취업이 더 어려워졌습니다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "随着A的增加,B也…처럼 함께 변하는 내용이 필요합니다. 뒤의 예시는 모두 노인 대상 상품입니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G26",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "我建议你先别急着辞职。[1]，还是先跟领导谈一谈，看看能不能换一个部门。",
+    "pinyin": "Wǒ jiànyì nǐ xiān biéjí zhe cízhí. [1], háishì xiān gēn lǐngdǎo tányìtán, kànkan néng bùnéng huàn yí gè bùmén.",
+    "ko": "너무 급하게 그만두지 마세요. [1], 먼저 상사와 이야기해서 부서를 옮길 수 있는지 알아보는 게 좋겠습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G26-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "由于找到了新工作",
+      "pinyin": "Yóuyú zhǎodào le xīn gōngzuò",
+      "ko": "새 직장을 찾았으니"
+     },
+     {
+      "key": "B",
+      "zh": "既然你喜欢这家公司",
+      "pinyin": "Jìrán nǐ xǐhuan zhèjiā gōngsī",
+      "ko": "이 회사가 마음에 드니"
+     },
+     {
+      "key": "C",
+      "zh": "哪怕领导同意了",
+      "pinyin": "Nǎpà lǐngdǎo tóngyì le",
+      "ko": "상사가 동의했더라도"
+     },
+     {
+      "key": "D",
+      "zh": "尽管工资已经涨了",
+      "pinyin": "Jǐnguǎn gōngzī yǐjīng zhǎng le",
+      "ko": "월급이 이미 올랐지만"
+     }
+    ],
+    "answer": "B",
+    "explanation": "부서를 옮겨 남으라는 조언이므로 회사를 좋아한다는 전제가 맞습니다. 既然…还是…는 ‘기왕 …하니 …하는 게 낫다’입니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G27",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "数据可以告诉我们顾客买了什么，[1]。想知道原因，还得走到顾客身边，听听他们的真实想法。",
+    "pinyin": "Shùjù kěyǐ gàosu wǒmen gùkè mǎi le shénme, [1]. Xiǎng zhīdào yuányīn, hái děi zǒu dào gùkè shēnbiān, tīngting tāmen de zhēnshí xiǎngfǎ.",
+    "ko": "데이터는 고객이 무엇을 샀는지 알려 주지만, [1]. 이유를 알려면 고객 곁으로 가서 진짜 생각을 들어야 합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G27-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "甚至比顾客自己更清楚",
+      "pinyin": "Shènzhì bǐ gùkè zìjǐ gèng qīngchu",
+      "ko": "심지어 고객 자신보다 더 잘 압니다"
+     },
+     {
+      "key": "B",
+      "zh": "也能预测他们什么时候来",
+      "pinyin": "Yě néng yùcè tāmen shénme shíhou lái",
+      "ko": "언제 올지도 예측할 수 있습니다"
+     },
+     {
+      "key": "C",
+      "zh": "因此不需要做市场调查",
+      "pinyin": "Yīncǐ bù xūyào zuò shìchǎng diàochá",
+      "ko": "그래서 시장 조사가 필요 없습니다"
+     },
+     {
+      "key": "D",
+      "zh": "却很难说明他们为什么买",
+      "pinyin": "Què hěnnánshuō míng tāmen wèishénme mǎi",
+      "ko": "왜 샀는지는 설명하기 어렵습니다"
+     }
+    ],
+    "answer": "D",
+    "explanation": "다음 문장의 想知道原因이 단서입니다. 데이터로는 ‘왜’를 알 수 없다는 말이 와야 합니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G28",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "小店没有钱做电视广告，[1]：每位顾客带一个朋友来，两个人都可以免费喝一杯咖啡。不到半年，店里天天坐满了人。",
+    "pinyin": "Xiǎodiàn méiyǒu qián zuò diànshì guǎnggào, [1]: měiwèi gùkè dài yí gè péngyou lái, liǎnggè rén dōu kěyǐ miǎnfèi hēyìbēi kāfēi. Búdào bànnián, diànlǐ tiāntiān zuòmǎn le rén.",
+    "ko": "작은 가게는 TV 광고를 할 돈이 없어서 [1]: 손님이 친구 한 명을 데려오면 두 사람 모두 커피 한 잔을 무료로 마실 수 있습니다. 반년도 안 되어 가게는 날마다 만석이 되었습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G28-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "顾客们都觉得很可惜",
+      "pinyin": "Gùkè men dōu juéde hěn kěxī",
+      "ko": "손님들은 모두 아쉬워했습니다"
+     },
+     {
+      "key": "B",
+      "zh": "老板就想了一个办法",
+      "pinyin": "Lǎobǎn jiù xiǎng le yí gè bànfǎ",
+      "ko": "사장이 방법을 하나 생각해 냈습니다"
+     },
+     {
+      "key": "C",
+      "zh": "只好把店卖给了别人",
+      "pinyin": "Zhǐhǎo bǎ diàn mài gěi le biérén",
+      "ko": "가게를 남에게 팔 수밖에 없었습니다"
+     },
+     {
+      "key": "D",
+      "zh": "咖啡的价格越来越高",
+      "pinyin": "Kāfēi de jiàgé yuèláiyuè gāo",
+      "ko": "커피 가격이 점점 올랐습니다"
+     }
+    ],
+    "answer": "B",
+    "explanation": "콜론 뒤가 구체적인 방법이므로 想了一个办法가 그것을 소개합니다.",
+    "skill": "문장 부호"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G29",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "有的领导什么事都要自己做，结果每天忙到半夜，员工却没有成长的机会。[1]，不但能减轻自己的压力，也能让团队变得更强。",
+    "pinyin": "Yǒu de lǐngdǎo shénme shì dōu yào zìjǐ zuò, jiéguǒ měitiān máng dào bànyè, yuángōng què méiyǒu chéngzhǎng de jīhuì. [1], búdàn néng jiǎnqīng zìjǐ de yālì, yě néng ràng tuánduì biànde gèng qiáng.",
+    "ko": "어떤 상사는 모든 일을 직접 하려다 매일 한밤중까지 바쁘고, 직원은 성장할 기회가 없습니다. [1], 자신의 부담을 덜 뿐 아니라 팀도 더 강하게 만들 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G29-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "减少公司的员工人数",
+      "pinyin": "Jiǎnshǎo gōngsī de yuángōng rénshù",
+      "ko": "회사 직원 수를 줄이면"
+     },
+     {
+      "key": "B",
+      "zh": "要求员工每天加班",
+      "pinyin": "Yāoqiú yuángōng měitiān jiābān",
+      "ko": "직원에게 매일 야근하게 하면"
+     },
+     {
+      "key": "C",
+      "zh": "学会把工作交给别人",
+      "pinyin": "Xuéhuì bǎ gōngzuò jiāogěi biérén",
+      "ko": "일을 남에게 맡기는 법을 배우면"
+     },
+     {
+      "key": "D",
+      "zh": "亲自检查每一个细节",
+      "pinyin": "Qīnzì jiǎnchá měi yí gè xìjié",
+      "ko": "세부 사항을 하나하나 직접 확인하면"
+     }
+    ],
+    "answer": "C",
+    "explanation": "앞의 문제(모든 일을 혼자 함)를 푸는 방법이 필요합니다. 不但…也… 뒤는 좋은 결과입니다.",
+    "skill": "앞뒤 논리"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R2-G30",
+  "section": "reading",
+  "part": 2,
+  "title": "짧은 빈칸",
+  "kind": "short",
+  "paragraphs": [
+   {
+    "zh": "这次谈判进行得并不顺利，双方在价格上争论了很久。[1]，最后还是找到了一个大家都能接受的方案。",
+    "pinyin": "Zhècì tánpàn jìnxíng de bìng bú shùnlì, shuāngfāng zài jiàgé shàng zhēnglùn le hěnjiǔ. [1], zuìhòu háishì zhǎodào le yí gè dàjiā dōu néng jiēshòu de fāng'àn.",
+    "ko": "이번 협상은 순조롭지 않아서 양쪽이 가격을 두고 오래 다투었습니다. [1], 결국 모두가 받아들일 수 있는 안을 찾았습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R2-G30-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "选择适合填空的句子。",
+     "pinyin": "Xuǎnzé shìhé tiánkòng de jùzi.",
+     "ko": "빈칸에 알맞은 말을 고르세요."
+    },
+    "options": [
+     {
+      "key": "A",
+      "zh": "好在双方都很有诚意",
+      "pinyin": "Hǎo zài shuāngfāng dōu hěn yǒu chéngyì",
+      "ko": "다행히 양쪽 모두 성의가 있어서"
+     },
+     {
+      "key": "B",
+      "zh": "难怪大家都很高兴",
+      "pinyin": "Nánguài dàjiā dōu hěn gāoxìng",
+      "ko": "어쩐지 모두 기뻐해서"
+     },
+     {
+      "key": "C",
+      "zh": "于是谈判就取消了",
+      "pinyin": "Yúshì tánpàn jiù qǔxiāo le",
+      "ko": "그래서 협상이 취소되어"
+     },
+     {
+      "key": "D",
+      "zh": "可见价格并不重要",
+      "pinyin": "Kějiàn jiàgé bìng bú zhòngyào",
+      "ko": "가격이 중요하지 않음을 알 수 있어서"
+     }
+    ],
+    "answer": "A",
+    "explanation": "好在는 ‘다행히’입니다. 어려움과 좋은 결말 사이를 이어 줍니다.",
+    "skill": "연결어"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G01",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 물류 회사 고르기",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "你的公司要给国外客户寄货。请根据四家物流公司的介绍，回答问题。",
+    "pinyin": "Nǐ de gōngsī yào gěi guówài kèhù jì huò. Qǐng gēnjù sìjiā wùliú gōngsī de jièshào, huídá wèntí.",
+    "ko": "회사에서 해외 고객에게 물건을 보내려고 합니다. 물류 회사 네 곳의 소개를 보고 답하세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "速达国际",
+    "zh": "专门做航空运输，寄到日本、韩国等亚洲国家一般只要两天。价格较高，每公斤九十元。可以上门取件，但是周日休息。",
+    "pinyin": "Zhuānmén zuò hángkōng yùnshū, jìdào Rìběn, Hánguó děng Yàzhōu guójiā yìbān zhǐyào liǎngtiān. Jiàgé jiào gāo, měi gōngjīn jiǔshíyuán. Kěyǐ shàngmén qǔ jiàn, dànshì zhōurì xiūxi.",
+    "ko": "항공 운송 전문입니다. 일본, 한국 등 아시아 국가까지 보통 이틀이면 됩니다. 가격은 비교적 높아 1kg에 90위안입니다. 방문 수거를 하지만 일요일은 쉽니다."
+   },
+   {
+    "key": "B",
+    "name": "海通物流",
+    "zh": "以海运为主，适合运送大件、大批货物。运到欧洲大约需要三十五天。价格便宜，还可以帮客户办理报关手续。",
+    "pinyin": "Yǐ hǎiyùn wéizhǔ, shìhé yùnsòng dàjiàn, dàpī huòwù. Yùndào Ōuzhōu dàyuē xūyào sānshíwǔ tiān. Jiàgé piányi, hái kěyǐ bāng kèhù bànlǐ bàoguān shǒuxù.",
+    "ko": "해상 운송이 중심이며, 크거나 양이 많은 화물에 알맞습니다. 유럽까지 약 35일이 걸립니다. 가격이 싸고 통관 절차도 대신해 줍니다."
+   },
+   {
+    "key": "C",
+    "name": "万里快运",
+    "zh": "成立三十年，在六十多个国家有自己的办事处。全年不休息，每天二十四小时都有人接听客服电话。不收容易破损的物品。",
+    "pinyin": "Chénglì sānshínián, zài liùshíduō gè guójiā yǒu zìjǐ de bànshìchù. Quánnián bù xiūxi, měitiān èrshísì xiǎoshí dōu yǒurén jiētīng kèfú diànhuà. Bùshōu róngyì pòsǔn de wùpǐn.",
+    "ko": "설립 30년으로, 60여 개국에 사무소가 있습니다. 연중무휴이며 하루 24시간 고객 센터 전화를 받습니다. 깨지기 쉬운 물건은 받지 않습니다."
+   },
+   {
+    "key": "D",
+    "name": "安心物流",
+    "zh": "专门运送玻璃、陶瓷等容易破损的物品。每件货物都免费包装，并且赠送保险。如果损坏，按原价赔偿。",
+    "pinyin": "Zhuānmén yùnsòng bōlí, táocí děng róngyì pòsǔn de wùpǐn. Měi jiàn huòwù dōu miǎnfèi bāozhuāng, bìngqiě zèngsòng bǎoxiǎn. Rúguǒ sǔnhuài, àn yuánjià péicháng.",
+    "ko": "유리, 도자기 등 깨지기 쉬운 물건을 전문으로 운송합니다. 화물마다 무료로 포장하고 보험도 들어 줍니다. 파손되면 원래 가격대로 배상합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G01-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "客户急着要样品，三天内必须送到韩国。",
+     "pinyin": "Kèhù jí zhe yào yàngpǐn, sāntiān nèi bìxū sòngdào Hánguó.",
+     "ko": "고객이 샘플을 급히 필요로 해서 사흘 안에 한국에 도착해야 한다."
+    },
+    "answer": "A",
+    "explanation": "三天内와 “一般只要两天”을 연결합니다. 시간이 급하면 航空(항공)입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G01-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "要把两百台大型机器运到德国，时间不着急。",
+     "pinyin": "Yào bǎ liǎngbǎi tái dàxíng jīqì yùndào Déguó, shíjiān bù zháojí.",
+     "ko": "대형 기계 200대를 독일로 보내야 하고, 시간은 급하지 않다."
+    },
+    "answer": "B",
+    "explanation": "大型机器는 大件、大批货物에 해당합니다. 급하지 않으므로 해상 운송이 알맞습니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G01-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "要寄一批陶瓷杯子，担心路上会坏。",
+     "pinyin": "Yào jì yìpī táocí bēizi, dānxīn lùshàng huì huài.",
+     "ko": "도자기 컵을 보내야 하는데, 가는 길에 깨질까 걱정이다."
+    },
+    "answer": "D",
+    "explanation": "陶瓷(도자기)가 그대로 나오고, 포장과 보험으로 걱정을 해결합니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G01-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "半夜也想打电话了解货物的情况。",
+     "pinyin": "Bànyè yě xiǎng dǎ diànhuà liǎojiě huòwù de qíngkuàng.",
+     "ko": "한밤중에도 전화로 화물 상황을 알고 싶다."
+    },
+    "answer": "C",
+    "explanation": "半夜(한밤중)를 “二十四小时都有人接听”과 연결합니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G01-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "希望物流公司帮忙办理海关手续。",
+     "pinyin": "Xīwàng wùliú gōngsī bāngmáng bànlǐ hǎiguān shǒuxù.",
+     "ko": "물류 회사가 세관 절차를 대신해 주기를 바란다."
+    },
+    "answer": "B",
+    "explanation": "海关手续는 报关手续의 다른 표현입니다. 한 자료가 두 번 답이 될 수 있습니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G02",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 비즈니스 예절",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "请确定哪个句子和哪段文字有关系。",
+    "pinyin": "Qǐng quèdìng nǎge jùzi hé nǎ duàn wénzì yǒu guānxì.",
+    "ko": "각 문장이 어느 글과 관계있는지 고르세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "",
+    "zh": "交换名片时，应该站起来，用双手递给对方，让名片上的文字正对着对方。收到名片以后，要认真看一看，不要马上放进口袋，更不能在上面随便写字。",
+    "pinyin": "Jiāohuàn míngpiàn shí, yīnggāi zhàn qǐlái, yòng shuāngshǒu dìgěi duìfāng, ràng míngpiàn shàng de wénzì zhèngduìzhe duìfāng. Shōudào míngpiàn yǐhòu, yào rènzhēn kàn yikàn, búyào mǎshàng fàngjìn kǒudài, gèng bùnéng zài shàngmian suíbiàn xiězì.",
+    "ko": "명함을 주고받을 때는 일어나서 두 손으로 건네고, 명함의 글자가 상대방 쪽을 향하게 해야 합니다. 명함을 받으면 자세히 보고, 바로 주머니에 넣거나 그 위에 함부로 글씨를 쓰면 안 됩니다."
+   },
+   {
+    "key": "B",
+    "name": "",
+    "zh": "参加商务宴请，应该等主人安排座位。一般来说，面对门的座位是最重要的客人坐的。敬酒时，自己的酒杯最好比对方的低一点儿，表示尊重。",
+    "pinyin": "Cānjiā shāngwù yànqǐng, yīnggāi děng zhǔrén ānpái zuòwèi. Yìbān láishuō, miànduì mén de zuòwèi shì zuì zhòngyào de kèrén zuò de. Jìngjiǔ shí, zìjǐ de jiǔbēi zuìhǎo bǐ duìfāng de dī yìdiǎnr, biǎoshì zūnzhòng.",
+    "ko": "비즈니스 식사에 참석하면 주최자가 자리를 정해 줄 때까지 기다려야 합니다. 보통 문을 마주 보는 자리에는 가장 중요한 손님이 앉습니다. 건배할 때는 자기 잔을 상대방보다 조금 낮게 들어 존중을 나타내는 것이 좋습니다."
+   },
+   {
+    "key": "C",
+    "name": "",
+    "zh": "送礼物要考虑对方的文化习惯。例如，在中国最好不要送钟，因为“送钟”和“送终”的发音一样。礼物也不要太贵重，否则会让对方感到有压力。",
+    "pinyin": "Sòng lǐwù yào kǎolǜ duìfāng de wénhuà xíguàn. Lìrú, zài Zhōngguó zuìhǎo búyào sòng zhōng, yīnwèi “sòng zhōng” hé “sòngzhōng” de fāyīn yíyàng. Lǐwù yě búyào tài guìzhòng, fǒuzé huì ràng duìfāng gǎndào yǒu yālì.",
+    "ko": "선물할 때는 상대방의 문화 습관을 고려해야 합니다. 예를 들어 중국에서는 시계(钟)를 선물하지 않는 것이 좋습니다. ‘시계를 선물하다’와 ‘임종을 지키다’의 발음이 같기 때문입니다. 선물이 너무 비싸도 상대방이 부담을 느낍니다."
+   },
+   {
+    "key": "D",
+    "name": "",
+    "zh": "写商务邮件，主题要清楚，让对方一看就知道内容。正文要简短，一封邮件最好只谈一件事。发送以前，要检查附件和收件人是否正确。",
+    "pinyin": "Xiě shāngwù yóujiàn, zhǔtí yào qīngchu, ràng duìfāng yíkàn jiù zhīdào nèiróng. Zhèngwén yào jiǎnduǎn, yìfēng yóujiàn zuìhǎo zhǐ tán yí jiàn shì. Fāsòng yǐqián, yào jiǎnchá fùjiàn hé shōujiànrén shìfǒu zhèngquè.",
+    "ko": "업무 메일은 제목이 분명해서 상대방이 보자마자 내용을 알 수 있어야 합니다. 본문은 짧게 쓰고, 메일 한 통에는 한 가지 일만 다루는 것이 좋습니다. 보내기 전에 첨부 파일과 받는 사람이 맞는지 확인해야 합니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G02-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "不要随便坐在正对着门的位置。",
+     "pinyin": "Búyào suíbiàn zuò zài zhèngduìzhe mén de wèizhì.",
+     "ko": "문을 마주 보는 자리에 함부로 앉지 마세요."
+    },
+    "answer": "B",
+    "explanation": "正对着门은 面对门의 다른 표현입니다. 중요한 손님의 자리이므로 함부로 앉으면 안 됩니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G02-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "选择价格合适的东西，对方才不会觉得不好意思。",
+     "pinyin": "Xuǎnzé jiàgé héshì de dōngxi, duìfāng cái búhuì juéde bùhǎo yìsi.",
+     "ko": "가격이 알맞은 것을 골라야 상대방이 부담스러워하지 않습니다."
+    },
+    "answer": "C",
+    "explanation": "“不要太贵重，否则会让对方感到有压力”를 바꿔 말한 문장입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G02-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "别忘了确认一下文件有没有加上。",
+     "pinyin": "Bié wàng le quèrèn yí xià wénjiàn yǒu méiyǒu jiāshàng.",
+     "ko": "파일을 첨부했는지 확인하는 것을 잊지 마세요."
+    },
+    "answer": "D",
+    "explanation": "文件有没有加上은 附件(첨부 파일) 확인을 뜻합니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G02-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "接过来以后，应该仔细看看上面的内容。",
+     "pinyin": "Jiē guòlái yǐhòu, yīnggāi zǐxì kànkan shàngmian de nèiróng.",
+     "ko": "받은 뒤에는 위에 적힌 내용을 자세히 보아야 합니다."
+    },
+    "answer": "A",
+    "explanation": "接过来(건네받다)와 仔细看이 名片을 받는 상황과 맞습니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G02-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "有些词听起来一样，可能会让人不高兴。",
+     "pinyin": "Yǒuxiē cí tīng qǐlái yíyàng, kěnéng huì ràng rén bù gāoxìng.",
+     "ko": "어떤 단어는 똑같이 들려서 기분을 상하게 할 수 있습니다."
+    },
+    "answer": "C",
+    "explanation": "听起来一样은 发音一样입니다. 送钟과 送终의 예를 가리킵니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G03",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 출장 숙소 고르기",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "下面是四家酒店的介绍。请根据要求选择合适的酒店。",
+    "pinyin": "Xiàmiàn shì sìjiā jiǔdiàn de jièshào. Qǐng gēnjù yāoqiú xuǎnzé héshì de jiǔdiàn.",
+    "ko": "다음은 호텔 네 곳의 소개입니다. 요구에 맞는 호텔을 고르세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "会展酒店",
+    "zh": "就在国际会展中心对面，走路三分钟。每间客房都有办公桌和高速网络，一层有二十四小时商务中心。展会期间价格会上涨一倍。",
+    "pinyin": "Jiù zài guójì huìzhǎn zhōngxīn duìmiàn, zǒulù sānfēnzhōng. Měijiān kèfáng dōu yǒu bàngōngzhuō hé gāosù wǎngluò, yìcéng yǒu èrshísì xiǎoshí shāngwù zhōngxīn. Zhǎnhuì qījiān jiàgé huì shàngzhǎng yíbèi.",
+    "ko": "국제 전시장 바로 맞은편, 걸어서 3분입니다. 객실마다 책상과 고속 인터넷이 있고 1층에는 24시간 비즈니스 센터가 있습니다. 전시회 기간에는 가격이 두 배로 오릅니다."
+   },
+   {
+    "key": "B",
+    "name": "机场快捷酒店",
+    "zh": "离机场只有五分钟，每半小时有一班免费接送车，凌晨也可以办理入住。房间不大，没有餐厅。",
+    "pinyin": "Lí jīchǎng zhǐyǒu wǔfēnzhōng, měi bàn xiǎoshí yǒu yìbān miǎnfèi jiēsòngchē, língchén yě kěyǐ bànlǐ rùzhù. Fángjiān búdà, méiyǒu cāntīng.",
+    "ko": "공항에서 5분 거리로 30분마다 무료 셔틀이 있고 새벽에도 체크인할 수 있습니다. 방이 크지 않고 식당이 없습니다."
+   },
+   {
+    "key": "C",
+    "name": "湖边度假酒店",
+    "zh": "环境安静优美，有大型宴会厅和户外草坪，适合举办公司年会和团队活动。离市区较远，需要开车一个小时。",
+    "pinyin": "Huánjìng ānjìng yōuměi, yǒu dàxíng yànhuìtīng hé hùwài cǎopíng, shìhé jǔbàn gōngsī nián huì hé tuánduì huódòng. Lí shìqū jiàoyuǎn, xūyào kāichē yí gè xiǎoshí.",
+    "ko": "조용하고 아름다운 환경에 큰 연회장과 야외 잔디밭이 있어 회사 송년회와 단체 활동에 알맞습니다. 시내에서 멀어 차로 한 시간 걸립니다."
+   },
+   {
+    "key": "D",
+    "name": "长安公寓",
+    "zh": "提供厨房和洗衣机，按月出租，住得越久越便宜。位于居民区，周围有菜市场和医院。不提供每日打扫服务。",
+    "pinyin": "Tígōng chúfáng hé xǐyījī, àn yuè chūzū, zhù de yuèjiǔyuè piányi. Wèiyú jūmínqū, zhōuwéi yǒu càishìchǎng hé yīyuàn. Bù tígōng měirì dǎsǎo fúwù.",
+    "ko": "주방과 세탁기가 있고 월 단위로 빌려주며 오래 묵을수록 쌉니다. 주택가에 있고 주변에 시장과 병원이 있습니다. 매일 청소해 주지는 않습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G03-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "飞机凌晨两点到，早上还要转机。",
+     "pinyin": "Fēijī língchén liǎngdiǎn dào, zǎoshang háiyào zhuǎnjī.",
+     "ko": "비행기가 새벽 2시에 도착하고 아침에 갈아타야 한다."
+    },
+    "answer": "B",
+    "explanation": "凌晨也可以办理入住와 공항 5분 거리가 조건에 맞습니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G03-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "公司派我来这里工作三个月，希望能自己做饭。",
+     "pinyin": "Gōngsī pài wǒ lái zhèlǐ gōngzuò sāngè yuè, xīwàng néng zìjǐ zuòfàn.",
+     "ko": "회사에서 석 달 파견됐고 직접 밥을 해 먹고 싶다."
+    },
+    "answer": "D",
+    "explanation": "厨房(주방)과 按月出租(월세)가 단서입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G03-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "想找个地方开年会，顺便组织户外活动。",
+     "pinyin": "Xiǎng zhǎo gè dìfang kāi nián huì, shùnbiàn zǔzhī hùwài huódòng.",
+     "ko": "송년회를 열고 야외 활동도 함께 하고 싶다."
+    },
+    "answer": "C",
+    "explanation": "宴会厅과 户外草坪이 모두 있는 곳입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G03-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "参加展会，希望每天少花时间在路上。",
+     "pinyin": "Cānjiā zhǎnhuì, xīwàng měitiān shǎo huā shíjiān zài lùshàng.",
+     "ko": "전시회에 참가하는데 이동 시간을 줄이고 싶다."
+    },
+    "answer": "A",
+    "explanation": "전시장까지 걸어서 3분입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G03-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "晚上经常需要打印和发送文件。",
+     "pinyin": "Wǎnshang jīngcháng xūyào dǎyìn hé fāsòng wénjiàn.",
+     "ko": "밤에 자주 문서를 출력하고 보내야 한다."
+    },
+    "answer": "A",
+    "explanation": "二十四小时商务中心에서 밤에도 처리할 수 있습니다. 같은 자료가 두 번 답이 될 수 있습니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G04",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 전화 예절",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "以下是关于商务电话的礼仪，请确定哪个句子和哪段文字有关系。",
+    "pinyin": "Yǐxià shì guānyú shāngwù diànhuà de lǐyí, qǐng quèdìng nǎge jùzi hé nǎ duàn wénzì yǒu guānxì.",
+    "ko": "다음은 비즈니스 전화 예절입니다. 각 문장이 어느 글과 관계있는지 고르세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "",
+    "zh": "打电话要选择合适的时间。一般来说，早上八点以前、晚上九点以后以及吃饭时间都不适合。给国外的客户打电话，还要考虑时差。",
+    "pinyin": "Dǎ diànhuà yào xuǎnzé héshì de shíjiān. Yìbān láishuō, zǎoshang bādiǎn yǐqián, wǎnshang jiǔdiǎn yǐhòu yǐjí chīfàn shíjiān dōu bú shìhé. Gěi guówài de kèhù dǎ diànhuà, háiyào kǎolǜ shíchā.",
+    "ko": "전화할 때는 알맞은 시간을 골라야 합니다. 보통 오전 8시 전, 밤 9시 이후, 식사 시간은 알맞지 않습니다. 외국 고객에게 걸 때는 시차도 생각해야 합니다."
+   },
+   {
+    "key": "B",
+    "name": "",
+    "zh": "接电话最好在铃响三声以内。拿起电话后，先说“您好”，再说公司或部门的名称，让对方知道没有打错。如果让对方等久了，应该先道歉。",
+    "pinyin": "Jiēdiànhuà zuìhǎo zài língxiǎng sānshēng yǐnèi. Náqǐ diànhuà hòu, xiān shuō “nínhǎo”, zàishuō gōngsī huò bùmén de míngchēng, ràng duìfāng zhīdào méiyǒu dǎcuò. Rúguǒ ràng duìfāng děng jiǔ le, yīnggāi xiān dàoqiàn.",
+    "ko": "전화는 벨이 세 번 울리기 전에 받는 것이 좋습니다. 받으면 먼저 “안녕하세요”라고 하고 회사나 부서 이름을 말해 잘못 건 것이 아님을 알려 줍니다. 오래 기다리게 했다면 먼저 사과해야 합니다."
+   },
+   {
+    "key": "C",
+    "name": "",
+    "zh": "替同事接电话时，要记下对方的姓名、电话和主要内容，并重复一遍，确认没有错误。同事回来后，应该马上告诉他。",
+    "pinyin": "Tì tóngshì jiēdiànhuà shí, yào jìxià duìfāng de xìngmíng, diànhuà hé zhǔyào nèiróng, bìng zhòngfù yíbiàn, quèrèn méiyǒu cuòwù. Tóngshì huílái hòu, yīnggāi mǎshàng gàosu tā.",
+    "ko": "동료 대신 전화를 받을 때는 상대의 이름, 번호, 주요 내용을 적고 한 번 더 말해 틀림없는지 확인합니다. 동료가 돌아오면 바로 전해야 합니다."
+   },
+   {
+    "key": "D",
+    "name": "",
+    "zh": "通话时声音要清楚，速度不要太快。不要一边吃东西一边说话，也不要同时和身边的人聊天。结束时，一般由打电话的一方先挂。",
+    "pinyin": "Tōnghuà shí shēngyīn yào qīngchu, sùdù búyào tài kuài. Búyào yìbiān chī dōngxi yìbiān shuōhuà, yě búyào tóngshí hé shēnbiān de rén liáotiān. Jiéshù shí, yìbān yóu dǎ diànhuà de yìfāng xiān guà.",
+    "ko": "통화할 때는 또렷하게, 너무 빠르지 않게 말합니다. 음식을 먹으면서 말하거나 옆 사람과 동시에 이야기하지 않습니다. 끝낼 때는 보통 건 쪽이 먼저 끊습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G04-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "别忘了再念一遍号码，看看对不对。",
+     "pinyin": "Bié wàng le zài niàn yíbiàn hàomǎ, kànkan duì búduì.",
+     "ko": "번호를 한 번 더 읽어 맞는지 확인하세요."
+    },
+    "answer": "C",
+    "explanation": "重复一遍，确认没有错误를 쉽게 바꿔 말했습니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G04-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "首尔和巴黎差八个小时，现在他可能在睡觉。",
+     "pinyin": "Shǒu'ěr hé Bālí chà bāgè xiǎoshí, xiànzài tā kěnéng zài shuìjiào.",
+     "ko": "서울과 파리는 8시간 차이라 지금 자고 있을 수도 있다."
+    },
+    "answer": "A",
+    "explanation": "时差(시차)를 구체적인 예로 풀어 쓴 문장입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G04-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "铃声响了很久才接，应该说声对不起。",
+     "pinyin": "Língshēng xiǎng le hěnjiǔ cái jiē, yīnggāi shuō shēng duìbùqǐ.",
+     "ko": "한참 울린 뒤에 받았다면 미안하다고 해야 한다."
+    },
+    "answer": "B",
+    "explanation": "让对方等久了，应该先道歉와 같은 내용입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G04-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "嘴里有东西的时候不要说话。",
+     "pinyin": "Zuǐlǐ yǒu dōngxi de shíhou búyào shuōhuà.",
+     "ko": "입에 음식이 있을 때는 말하지 마세요."
+    },
+    "answer": "D",
+    "explanation": "不要一边吃东西一边说话와 이어집니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G04-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "中午十二点最好不要打扰客户。",
+     "pinyin": "Zhōngwǔ shí'èrdiǎn zuìhǎo búyào dǎrǎo kèhù.",
+     "ko": "낮 12시에는 고객을 방해하지 않는 것이 좋다."
+    },
+    "answer": "A",
+    "explanation": "吃饭时间都不适合에 해당합니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G05",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 광고 방법 고르기",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "你的公司想做广告。请根据四种广告方式的介绍，回答问题。",
+    "pinyin": "Nǐ de gōngsī xiǎng zuò guǎnggào. Qǐng gēnjù sìzhǒng guǎnggào fāngshì de jièshào, huídá wèntí.",
+    "ko": "당신의 회사가 광고를 하려고 합니다. 네 가지 광고 방식의 소개를 보고 답하세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "电视广告",
+    "zh": "影响范围大，各个年龄的人都能看到，容易提高品牌的知名度。但制作和播出费用很高，小企业往往负担不起。",
+    "pinyin": "Yǐngxiǎng fànwéi dà, gègè niánlíng de rén dōu néng kàndào, róngyì tígāo pǐnpái de zhīmíngdù. Dàn zhìzuò hé bōchū fèiyòng hěn gāo, xiǎoqǐyè wǎngwǎng fùdān bù qǐ.",
+    "ko": "영향 범위가 넓어 모든 연령이 볼 수 있고 브랜드 인지도를 높이기 쉽습니다. 다만 제작비와 방송비가 비싸 작은 기업은 감당하기 어려울 때가 많습니다."
+   },
+   {
+    "key": "B",
+    "name": "短视频广告",
+    "zh": "制作简单、传播速度快，很受年轻人喜爱。可以根据用户的兴趣推送，效果当天就能看到。缺点是用户很容易划走。",
+    "pinyin": "Zhìzuò jiǎndān, chuánbō sùdù kuài, hěn shòu niánqīngrén xǐ'ài. Kěyǐ gēnjù yònghù de xìngqù tuīsòng, xiàoguǒ dàngtiān jiù néng kàndào. Quēdiǎn shì yònghù hěn róngyì huàzǒu.",
+    "ko": "만들기 쉽고 빨리 퍼지며 젊은 층에게 인기입니다. 이용자의 관심에 맞춰 보여 줄 수 있고 효과를 당일에 확인할 수 있습니다. 단점은 이용자가 쉽게 넘겨 버린다는 것입니다."
+   },
+   {
+    "key": "C",
+    "name": "地铁广告",
+    "zh": "每天有大量上班族经过，同一个人会反复看到，印象深刻。一般至少要租一个月，内容不能随时更换。",
+    "pinyin": "Měitiān yǒu dàliàng shàngbānzú jīngguò, tóngyígè rén huì fǎnfù kàndào, yìnxiàng shēnkè. Yìbān zhìshǎo yào zū yígèyuè, nèiróng bùnéng suíshí gēnghuàn.",
+    "ko": "매일 많은 직장인이 지나가고 같은 사람이 반복해서 보아 인상이 깊게 남습니다. 보통 최소 한 달을 빌려야 하고 내용을 수시로 바꿀 수 없습니다."
+   },
+   {
+    "key": "D",
+    "name": "传单",
+    "zh": "成本最低，适合在商店附近发给路过的人，常常附有优惠券。但很多人看都不看就扔掉，也不够环保。",
+    "pinyin": "Chéngběn zuìdī, shìhé zài shāngdiàn fùjìn fāgěi lùguò de rén, chángcháng fùyǒu yōuhuìquàn. Dàn hěnduō rén kàn dōu bú kàn jiù rēngdiào, yě búgòu huánbǎo.",
+    "ko": "비용이 가장 낮고 가게 근처에서 지나가는 사람에게 나눠 주기 좋으며, 할인권을 붙이는 경우가 많습니다. 하지만 보지도 않고 버리는 사람이 많고 환경에도 좋지 않습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G05-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "小吃店刚开业，只想吸引附近的居民，预算很少。",
+     "pinyin": "Xiǎochīdiàn gāng kāiyè, zhǐ xiǎng xīyǐn fùjìn de jūmín, yùsuàn hěnshǎo.",
+     "ko": "간식 가게가 막 문을 열었고 근처 주민만 끌어들이려 하며 예산이 적다."
+    },
+    "answer": "D",
+    "explanation": "成本最低와 商店附近이 두 조건에 모두 맞습니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G05-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "希望老人和孩子都知道我们的品牌。",
+     "pinyin": "Xīwàng lǎorén hé háizi dōu zhīdào wǒmen de pǐnpái.",
+     "ko": "노인과 아이 모두 우리 브랜드를 알면 좋겠다."
+    },
+    "answer": "A",
+    "explanation": "各个年龄的人都能看到가 단서입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G05-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "想马上知道广告有没有效果。",
+     "pinyin": "Xiǎng mǎshàng zhīdào guǎnggào yǒu méiyǒu xiàoguǒ.",
+     "ko": "광고 효과가 있는지 바로 알고 싶다."
+    },
+    "answer": "B",
+    "explanation": "效果当天就能看到와 이어집니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G05-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "每天上班都看见它，已经记住了。",
+     "pinyin": "Měitiān shàngbān dōu kànjiàn tā, yǐjīng jìzhù le.",
+     "ko": "매일 출근하며 봐서 이미 외웠다."
+    },
+    "answer": "C",
+    "explanation": "同一个人会反复看到，印象深刻를 경험으로 풀어 쓴 문장입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G05-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "内容印好以后，一个月之内不能改。",
+     "pinyin": "Nèiróng yìn hǎo yǐhòu, yígèyuè zhīnèi bùnéng gǎi.",
+     "ko": "내용을 인쇄하면 한 달 안에는 바꿀 수 없다."
+    },
+    "answer": "C",
+    "explanation": "至少要租一个月，内容不能随时更换이 근거입니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ },
+ {
+  "group_id": "BCT-R3-G06",
+  "section": "reading",
+  "part": 3,
+  "title": "자료 연결: 협상 요령",
+  "kind": "match",
+  "paragraphs": [
+   {
+    "zh": "以下是四位经理谈判的经验，请确定哪个句子和哪段文字有关系。",
+    "pinyin": "Yǐxià shì sìwèi jīnglǐ tánpàn de jīngyàn, qǐng quèdìng nǎge jùzi hé nǎ duàn wénzì yǒu guānxì.",
+    "ko": "다음은 매니저 네 명의 협상 경험입니다. 각 문장이 어느 글과 관계있는지 고르세요."
+   }
+  ],
+  "materials": [
+   {
+    "key": "A",
+    "name": "",
+    "zh": "谈判以前，我会花很多时间收集资料：对方的规模、过去的合作伙伴，甚至谈判代表的性格。了解得越多，谈的时候就越有信心。",
+    "pinyin": "Tánpàn yǐqián, wǒhuì huā hěnduō shíjiān shōují zīliào: duìfāng de guīmó, guòqù de hézuò huǒbàn, shènzhì tánpàn dàibiǎo de xìnggé. Liǎojiě de yuèduō, tán de shíhou jiù yuè yǒu xìnxīn.",
+    "ko": "협상 전에 저는 자료를 모으는 데 많은 시간을 씁니다. 상대의 규모, 과거 협력사, 심지어 협상 대표의 성격까지요. 많이 알수록 협상할 때 자신감이 생깁니다."
+   },
+   {
+    "key": "B",
+    "name": "",
+    "zh": "我从来不会先说出自己的最低价格。先听对方的想法，再慢慢调整。如果一开始就把底线告诉别人，后面就没有商量的空间了。",
+    "pinyin": "Wǒ cóngláibú huì xiān shuōchū zìjǐ de zuìdī jiàgé. Xiān tīng duìfāng de xiǎngfǎ, zài mànmàn tiáozhěng. Rúguǒ yì kāishǐ jiù bǎ dǐxiàn gàosu biérén, hòumiàn jiù méiyǒu shāngliang de kōngjiān le.",
+    "ko": "저는 절대 제 최저가를 먼저 말하지 않습니다. 상대의 생각을 듣고 천천히 조정합니다. 처음부터 마지노선을 알려 주면 나중에 협상할 여지가 없습니다."
+   },
+   {
+    "key": "C",
+    "name": "",
+    "zh": "谈不下去的时候，不如先休息一下，喝杯茶，聊聊别的话题。气氛轻松了，双方往往能想出新的办法。",
+    "pinyin": "Tán bú xiàqù de shíhou, bùrú xiān xiūxi yí xià, hēbēi chá, liáoliáo biéde huàtí. Qìfēn qīngsōng le, shuāngfāng wǎngwǎng néng xiǎng chūxīn de bànfǎ.",
+    "ko": "협상이 막히면 잠시 쉬면서 차를 마시고 다른 이야기를 하는 것이 낫습니다. 분위기가 풀리면 양쪽이 새로운 방법을 떠올릴 때가 많습니다."
+   },
+   {
+    "key": "D",
+    "name": "",
+    "zh": "口头上说好的事情，一定要写下来。每次谈判结束，我都会当场整理会议记录，请双方签字，这样可以避免以后的误会。",
+    "pinyin": "Kǒutóushàng shuōhǎo de shìqíng, yídìng yào xiě xiàlái. Měicì tánpàn jiéshù, wǒ dū huì dāngchǎng zhěnglǐ huìyì jìlù, qǐng shuāngfāng qiānzì, zhèyàng kěyǐ bìmiǎn yǐhòu de wùhuì.",
+    "ko": "말로 정한 일은 꼭 적어 두어야 합니다. 저는 협상이 끝날 때마다 그 자리에서 회의록을 정리해 양쪽의 서명을 받습니다. 그래야 나중에 오해를 피할 수 있습니다."
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "BCT-R3-G06-Q1",
+    "number": 1,
+    "prompt": {
+     "zh": "没有文字的约定，很容易说不清楚。",
+     "pinyin": "Méiyǒu wénzì de yuēdìng, hěn róngyì shuōbù qīngchǔ.",
+     "ko": "글로 남기지 않은 약속은 나중에 분명히 하기 어렵다."
+    },
+    "answer": "D",
+    "explanation": "一定要写下来와 같은 생각입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G06-Q2",
+    "number": 2,
+    "prompt": {
+     "zh": "换个话题，问题也许就解决了。",
+     "pinyin": "Huàn gè huàtí, wèntí yěxǔ jiù jiějué le.",
+     "ko": "화제를 바꾸면 문제가 풀릴지도 모른다."
+    },
+    "answer": "C",
+    "explanation": "聊聊别的话题와 이어집니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G06-Q3",
+    "number": 3,
+    "prompt": {
+     "zh": "不要太早让对方知道你能接受的价格。",
+     "pinyin": "Búyào tài zǎo ràng duìfāng zhīdào nǐ néng jiēshòu de jiàgé.",
+     "ko": "받아들일 수 있는 가격을 상대에게 너무 일찍 알리지 마라."
+    },
+    "answer": "B",
+    "explanation": "底线(마지노선)을 풀어 쓴 문장입니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G06-Q4",
+    "number": 4,
+    "prompt": {
+     "zh": "知己知彼，才能谈好生意。",
+     "pinyin": "Zhījǐ zhībǐ, cáinéng tán hǎoshēngyì.",
+     "ko": "자신과 상대를 알아야 거래를 잘할 수 있다."
+    },
+    "answer": "A",
+    "explanation": "知己知彼는 상대를 잘 안다는 뜻으로, 자료 수집과 연결됩니다.",
+    "skill": "자료 연결"
+   },
+   {
+    "question_id": "BCT-R3-G06-Q5",
+    "number": 5,
+    "prompt": {
+     "zh": "双方都同意的内容，要请大家当场确认。",
+     "pinyin": "Shuāngfāng dōu tóngyì de nèiróng, yào qǐng dàjiā dāngchǎng quèrèn.",
+     "ko": "양쪽이 동의한 내용은 그 자리에서 확인받아야 한다."
+    },
+    "answer": "D",
+    "explanation": "当场整理…请双方签字와 같은 행동입니다.",
+    "skill": "자료 연결"
+   }
+  ]
+ }
+]

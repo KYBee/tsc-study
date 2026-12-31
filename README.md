@@ -159,6 +159,9 @@ npm run check:data
 - `/my-answers`: 교정 완료 답변과 연습 초안
 - `/review`: 텍스트 214개(원본 fixture 193개 + [강의 보강](data/working/lecture-review-v1/README.md) 21개), Part 2 시각 질문 48개와 Part 7 스토리 12세트의 필터 복습
 - `/mistakes`: 저장된 개인 실수
+- `/today`: TSC·BCT 하루 4문제(`/session`, `/mistakes`, `/record`, `/settings`, `/speak/:id`), TSC 고르기 문제는 [tsc-daily-v1](data/working/tsc-daily-v1/README.md)
+- `/bct`: BCT B형 골라 풀기(`/practice/L1~R3`, `/words`, `/guide`), 자료는 [bct-b-v1](data/working/bct-b-v1/README.md)
+- `android/`: 같은 화면을 담은 안드로이드 앱과 홈 화면 위젯. `./android/build.sh`로 APK를 만듭니다(Android SDK 필요). `PERSONAL_QUESTIONS=파일`을 붙이면 개인 문제가 들어간 본인용 APK가 되며, 이 APK는 공개하지 않습니다.
 - `/data-review/part4`: 개발 환경의 로컬 Part 4 데이터 검수
 
 `VITE_TSC_CORRECTION_API_URL`에 최소 교정 JSON 계약을 구현한 same-origin

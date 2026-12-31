@@ -40,3 +40,10 @@ export function createNavigationContext(
 ): NavigationContextState {
   return { returnTo }
 }
+
+export type AppSection = 'today' | 'tsc' | 'bct'
+
+export function sectionOfPath(pathname: string): AppSection {
+  const first = pathname.split('/')[1]
+  return first === 'today' || first === 'bct' ? first : 'tsc'
+}

@@ -1,0 +1,6 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+# Made by build.sh. personal.json holds questions that must not be published.
+app/src/main/assets/

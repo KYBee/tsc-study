@@ -440,13 +440,13 @@
     "target_type": "question",
     "target_id": "P5-101",
     "part": 5,
-    "answer_zh": "我觉得兄弟姐妹多有利有弊，根据每个家庭的情况不一样。好处是可以互相帮助、互相照顾。比如，去年我妈妈住院的时候，我和姐姐、弟弟每天换着去医院，谁都没有太累。过节的时候大家聚在一起，也特别热闹。坏处是父母的经济压力比较大。孩子越多，生活费和教育费就越多，父母能陪每个孩子的时间也会变少。不过对我来说，还是好处更多，因为遇到困难的时候，家人是最大的力量。",
-    "answer_pinyin": "wǒ jué de xiōng dì jiě mèi duō yǒu lì yǒu bì ， gēn jù měi gè jiā tíng de qíng kuàng bù yí yàng 。 hǎo chù shì kě yǐ hù xiāng bāng zhù 、 hù xiāng zhào gù 。 bǐ rú ， qù nián wǒ mā ma zhù yuàn de shí hou ， wǒ hé jiě jie 、 dì di měi tiān huàn zhe qù yī yuàn ， shéi dōu méi yǒu tài lèi 。 guò jié de shí hou dà jiā jù zài yì qǐ ， yě tè bié rè nào 。 huài chù shì fù mǔ de jīng jì yā lì bǐ jiào dà 。 hái zi yuè duō ， shēng huó fèi hé jiào yù fèi jiù yuè duō ， fù mǔ néng péi měi gè hái zi de shí jiān yě huì biàn shǎo 。 bú guò duì wǒ lái shuō ， hái shi hǎo chù gèng duō ， yīn wèi yù dào kùn nán de shí hou ， jiā rén shì zuì dà de lì liàng 。",
+    "answer_zh": "我觉得兄弟姐妹多有利有弊，每个家庭的情况也不一样。好处是可以互相帮助、互相照顾。比如，去年我妈妈住院的时候，我和姐姐、弟弟每天换着去医院，谁都没有太累。过节的时候大家聚在一起，也特别热闹。坏处是父母的经济压力比较大。孩子越多，生活费和教育费就越多，父母能陪每个孩子的时间也会变少。不过对我来说，还是好处更多，因为遇到困难的时候，家人是最大的力量。",
+    "answer_pinyin": "wǒ jué de xiōng dì jiě mèi duō yǒu lì yǒu bì ， měi gè jiā tíng de qíng kuàng yě bù yí yàng 。 hǎo chù shì kě yǐ hù xiāng bāng zhù 、 hù xiāng zhào gù 。 bǐ rú ， qù nián wǒ mā ma zhù yuàn de shí hou ， wǒ hé jiě jie 、 dì di měi tiān huàn zhe qù yī yuàn ， shéi dōu méi yǒu tài lèi 。 guò jié de shí hou dà jiā jù zài yì qǐ ， yě tè bié rè nào 。 huài chù shì fù mǔ de jīng jì yā lì bǐ jiào dà 。 hái zi yuè duō ， shēng huó fèi hé jiào yù fèi jiù yuè duō ， fù mǔ néng péi měi gè hái zi de shí jiān yě huì biàn shǎo 。 bú guò duì wǒ lái shuō ， hái shi hǎo chù gèng duō ， yīn wèi yù dào kùn nán de shí hou ， jiā rén shì zuì dà de lì liàng 。",
     "answer_ko": "저는 형제자매가 많은 것은 장단점이 있고, 집집마다 상황에 따라 다르다고 생각합니다. 장점은 서로 돕고 보살필 수 있다는 것입니다. 예를 들어 작년에 어머니가 입원하셨을 때 저와 누나, 남동생이 매일 번갈아 병원에 가서 누구도 크게 지치지 않았습니다. 명절에 다 같이 모이면 아주 떠들썩하기도 합니다. 단점은 부모의 경제적 부담이 비교적 크다는 것입니다. 아이가 많을수록 생활비와 교육비가 늘고, 부모가 아이 한 명 한 명과 함께할 시간도 줄어듭니다. 그래도 저에게는 장점이 더 많습니다. 어려움을 만났을 때 가족이 가장 큰 힘이기 때문입니다.",
     "structure_segments": [
       {
         "label": "입장",
-        "content": "我觉得兄弟姐妹多有利有弊，根据每个家庭的情况不一样。"
+        "content": "我觉得兄弟姐妹多有利有弊，每个家庭的情况也不一样。"
       },
       {
         "label": "근거 1",
