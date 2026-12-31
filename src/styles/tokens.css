@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   --background: #f3f4f9;
   --card: #ffffff;
   --secondary-background: #f0f1f7;
@@ -9,6 +9,9 @@
   --border: #e7e9f1;
   --accent: #4a55c7;
   --accent-background: #edeffb;
+  --on-accent: #ffffff;
+  --warning: #7a5b12;
+  --warning-background: #fff7df;
   --error: #b33d2a;
   --error-background: #fceeeb;
   --success: #1f6b4a;
@@ -16,4 +19,27 @@
   --radius: 16px;
   --shadow: 0 1px 3px rgba(30, 33, 48, 0.05);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* The same dark colors as the Android widget (android/app/src/main/res/values-night). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1c26;
+    --card: #262936;
+    --secondary-background: #323646;
+    --primary-text: #ecedf5;
+    --secondary-text: #a9adc2;
+    --faint-text: #a9adc2;
+    --border: #424658;
+    --accent: #9aa4ff;
+    --on-accent: #14162b;
+    --accent-background: #31365c;
+    --warning: #f0d38a;
+    --warning-background: #40371f;
+    --error: #ff9c90;
+    --error-background: #452522;
+    --success: #6fd3a2;
+    --success-background: #1d3a2d;
+    --shadow: none;
+  }
 }

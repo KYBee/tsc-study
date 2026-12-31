@@ -1,5 +1,7 @@
+import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes, useParams } from 'react-router-dom'
 
+import { LoadingState } from '../components/LoadingState'
 import { AnswerEditorScreen } from '../features/answer/AnswerEditorScreen'
 import { CorrectionResultScreen } from '../features/correction/CorrectionResultScreen'
 import { HomeScreen } from '../features/home/HomeScreen'
@@ -20,6 +22,9 @@ import { Part7StoryAnswerScreen } from '../features/part7/Part7StoryAnswerScreen
 import { Part2ExamScreen } from '../features/exam/Part2ExamScreen'
 import { Part7ExamScreen } from '../features/exam/Part7ExamScreen'
 import { QuestionExamScreen } from '../features/exam/QuestionExamScreen'
+
+const TodayRoutes = lazy(() => import('../features/today/TodayRoutes'))
+const BctRoutes = lazy(() => import('../features/bct/BctRoutes'))
 
 function VisualQuestionRecallRoute() {
   const { visualQuestionId = '' } = useParams()
@@ -76,6 +81,22 @@ export function AppRouter() {
       <Route path="/review" element={<ReviewScreen />} />
       <Route path="/mistakes" element={<MistakesScreen />} />
       <Route path="/data-review/part4" element={<Part4DataReviewScreen />} />
+      <Route
+        path="/today/*"
+        element={
+          <Suspense fallback={<LoadingState />}>
+            <TodayRoutes />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/bct/*"
+        element={
+          <Suspense fallback={<LoadingState />}>
+            <BctRoutes />
+          </Suspense>
+        }
+      />
       <Route path="*" element={<NotFoundScreen />} />
     </Routes>
   )

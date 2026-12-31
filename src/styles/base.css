@@ -36,7 +36,7 @@ button:focus-visible,
 a:focus-visible,
 textarea:focus-visible,
 input:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent) 55%, white);
+  outline: 3px solid color-mix(in srgb, var(--accent) 55%, var(--card));
   outline-offset: 3px;
 }
 
