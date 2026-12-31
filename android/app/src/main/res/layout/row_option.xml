@@ -20,6 +20,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:lineSpacingMultiplier="1.2"
             android:textColor="@color/text"
             android:textLocale="zh-CN"
             android:textSize="18sp" />

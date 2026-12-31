@@ -27,7 +27,7 @@ export function AppShell({ children }: PropsWithChildren) {
       <main
         ref={mainRef}
         id="main-content"
-        className="app-content"
+        className={sessionRoute ? 'app-content app-content--session' : 'app-content'}
         tabIndex={-1}
       >
         {children}

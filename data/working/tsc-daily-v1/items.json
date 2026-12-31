@@ -322,9 +322,9 @@
    },
    {
     "key": "B",
-    "zh": "太好了，谢谢你！",
-    "pinyin": "tài hǎo le， xiè xie nǐ！",
-    "ko": "정말 좋아요, 고마워요!"
+    "zh": "太好了，谢谢你！我要一杯冰咖啡。",
+    "pinyin": "tài hǎo le， xiè xie nǐ！ wǒ yào yì bēi bīng kā fēi。",
+    "ko": "정말 좋아요, 고마워요! 저는 아이스커피 한 잔 할게요."
    },
    {
     "key": "C",
@@ -1030,9 +1030,9 @@
   "options": [
    {
     "key": "A",
-    "zh": "对不起，让你找了这么久。",
-    "pinyin": "duì bu qǐ， ràng nǐ zhǎo le zhè me jiǔ。",
-    "ko": "미안해요. 이렇게 오래 찾게 했네요."
+    "zh": "对不起，我刚才去三楼开会了。",
+    "pinyin": "duì bu qǐ， wǒ gāng cái qù sān lóu kāi huì le。",
+    "ko": "미안해요. 방금 삼 층에 회의하러 갔었어요."
    },
    {
     "key": "B",
@@ -1540,9 +1540,9 @@
    },
    {
     "key": "B",
-    "zh": "谢谢你的关心。",
-    "pinyin": "xiè xie nǐ de guān xīn。",
-    "ko": "신경 써 주셔서 감사합니다."
+    "zh": "谢谢你的关心，我都已经准备好了。",
+    "pinyin": "xiè xie nǐ de guān xīn， wǒ dōu yǐ jīng zhǔn bèi hǎo le。",
+    "ko": "신경 써 주셔서 감사합니다. 이미 다 준비했어요."
    },
    {
     "key": "C",
@@ -2914,7 +2914,7 @@
   "text": {
    "zh": "你来这儿上课多长时间了？",
    "pinyin": "nǐ lái zhè ér shàng kè duō zhǎng shí jiān le？",
-   "ko": "여기에서 수업한 지 얼마나 되었습니까?"
+   "ko": "여기에서 수업을 들은 지 얼마나 되었습니까?"
   },
   "explanation": "말을 듣고 바로 이어지는 대답인지 봅니다. 나머지는 다른 상황에서 쓰는 말입니다.",
   "options": [
@@ -3298,9 +3298,9 @@
   "options": [
    {
     "key": "A",
-    "zh": "没关系，别担心。",
-    "pinyin": "méi guān xi， bié dān xīn。",
-    "ko": "괜찮아요. 걱정하지 마세요."
+    "zh": "别担心，我们两个人一起用我的雨伞吧。",
+    "pinyin": "bié dān xīn， wǒ men liǎng gè rén yì qǐ yòng wǒ de yǔ sǎn ba。",
+    "ko": "걱정하지 마세요. 우리 둘이 제 우산을 같이 써요."
    },
    {
     "key": "B",
@@ -3430,9 +3430,9 @@
    },
    {
     "key": "B",
-    "zh": "我在看一本汉语语法书。",
-    "pinyin": "wǒ zài kàn yì běn hàn yǔ yǔ fǎ shū。",
-    "ko": "저는 중국어 문법책 한 권을 보고 있습니다."
+    "zh": "我在看一本汉语语法书，当然可以借给你。",
+    "pinyin": "wǒ zài kàn yì běn hàn yǔ yǔ fǎ shū， dāng rán kě yǐ jiè gěi nǐ。",
+    "ko": "저는 중국어 문법책을 보고 있어요. 물론 빌려드릴 수 있어요."
    },
    {
     "key": "C",
@@ -4166,7 +4166,7 @@
   "text": {
    "zh": "",
    "pinyin": "",
-   "ko": "저는 이천일 년에 입사했습니다."
+   "ko": "저는 2001년에 입사했습니다."
   },
   "explanation": "이미 일어난 일의 시간·장소·방법을 강조할 때는 是…的를 씁니다.",
   "options": [
@@ -4180,7 +4180,7 @@
     "key": "B",
     "zh": "我是二零零一年进公司的。",
     "pinyin": "wǒ shì èr líng líng yī nián jìn gōng sī de。",
-    "ko": "저는 이천일 년에 입사했습니다."
+    "ko": "저는 2001년에 입사했습니다."
    }
   ],
   "answer": "B"
@@ -7085,7 +7085,7 @@
    "pinyin": "dāng rán， rú guǒ jiā lǐ rén duō， dà chē huì gèng hé shì， bú guò wǒ yì bān shì yí gè rén kāi chē shàng xià bān， xiǎo chē jiù gòu yòng le。",
    "ko": "물론 식구가 많다면 큰 차가 더 알맞겠지만, 저는 보통 혼자 운전해서 출퇴근하기 때문에 작은 차로도 충분합니다."
   },
-  "explanation": "如果…就…는 ‘만약 ~하면 ~하다’입니다.",
+  "explanation": "如果…会…는 ‘만약 ~하면 ~할 것이다’입니다. 식구가 많은 경우를 가정했습니다.",
   "options": [
    {
     "key": "A",

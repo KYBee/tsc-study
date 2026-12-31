@@ -1,12 +1,9 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 
 import {
   BCT_SECTIONS,
   findQuestion,
   findWord,
-  sectionName,
-  sectionOf,
 } from '../bct/bctContent'
 import {
   READING_TARGET_SECONDS,
@@ -18,8 +15,10 @@ import {
   type LogEntry,
   type StudyState,
 } from '../bct/bctStudy'
-import { TSC_KINDS, findTscItem, type TscItem } from './tscDaily'
+import { AnswerDetails } from './AnswerDetails'
+import { itemInfo, titleOf } from './itemInfo'
 import { ProgressCard } from './ProgressCard'
+import { findTscItem } from './tscDaily'
 import { useStudy } from './useStudy'
 
 function paceOf(state: StudyState, lastDay: string) {
@@ -29,52 +28,18 @@ function paceOf(state: StudyState, lastDay: string) {
   return questions >= 3 ? Math.round(seconds / questions) : null
 }
 
-function QuestionLink({ id, detail }: { id: string; detail: string }) {
-  const tsc = findTscItem(id)
-  if (tsc) return <TscReview item={tsc} detail={detail} />
-  const found = findQuestion(id)
-  if (!found) return null
-  const { group, question } = found
-  const opening = (group.lines ?? group.paragraphs)?.[0]?.zh.slice(0, 24)
-  return (
-    <li className="part-card">
-      <Link
-        className="part-card__link"
-        to={`/bct/practice/${sectionOf(group)}?group=${group.group_id}`}
-      >
-        <span className="part-card__body">
-          <strong lang="zh-CN">{question.prompt.zh}</strong>
-          <small lang="zh-CN">{opening}…</small>
-          <small>
-            {sectionName(sectionOf(group))} · {detail}
-          </small>
-        </span>
-        <span aria-hidden="true">›</span>
-      </Link>
-    </li>
-  )
-}
-
-function TscReview({ item, detail }: { item: TscItem; detail: string }) {
-  const right = item.options.find((option) => option.key === item.answer)
+function QuestionReview({ entry }: { entry: LogEntry }) {
+  const title = titleOf(entry.id)
   return (
     <li className="card">
       <details>
         <summary>
-          {item.text.zh ? <span lang="zh-CN">{item.text.zh}</span> : item.text.ko}
+          <span lang={title.lang}>{title.text}</span>
           <small className="today-detail">
-            TSC {TSC_KINDS[item.kind].name} · {detail}
+            {itemInfo(entry.id)?.name} · {describe(entry)}
           </small>
         </summary>
-        {item.text.zh && <p>{item.text.ko}</p>}
-        <p>
-          정답 {item.answer}. <span lang="zh-CN">{right?.zh}</span>
-          {right?.pinyin && ` (${right.pinyin})`}
-        </p>
-        <p>{item.explanation}</p>
-        <Link className="text-link" to={`/today/speak/${item.item_id}`}>
-          말해 보기
-        </Link>
+        <AnswerDetails id={entry.id} picked={entry.ok ? '' : entry.picked} />
       </details>
     </li>
   )
@@ -131,7 +96,7 @@ export function RecordScreen() {
         {questions.length === 0 && <p className="card">이날 푼 문제가 없습니다.</p>}
         <ul className="card-list">
           {questions.map((entry, index) => (
-            <QuestionLink key={index} id={entry.id} detail={describe(entry)} />
+            <QuestionReview key={index} entry={entry} />
           ))}
         </ul>
         {words.length > 0 && (

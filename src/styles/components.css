@@ -10,6 +10,11 @@
   padding-bottom: calc(6.75rem + var(--safe-bottom));
 }
 
+/* No menu below, so no room is kept for it. */
+.app-content--session {
+  padding-bottom: 0;
+}
+
 .app-shell--data-review .app-content {
   max-width: 1180px;
   padding-bottom: 2rem;
@@ -1794,7 +1799,25 @@
 }
 
 .bct-material p {
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.1rem;
+  line-height: 1.75;
+}
+
+.bct-material p > [lang="zh-CN"] {
+  font-size: 1.08rem;
+}
+
+.sentence {
+  display: block;
+}
+
+.sentence + .sentence {
+  margin-top: 0.45rem;
+}
+
+small:has(> .sentence),
+.bct-gloss:has(> .sentence) {
+  margin-top: 0.7rem;
 }
 
 .bct-material__caption {
@@ -1906,6 +1929,11 @@
   text-align: center;
 }
 
+small.block {
+  display: block;
+  margin-top: 0.25rem;
+}
+
 .bct-word p {
   margin-bottom: 0.5rem;
 }
@@ -1918,6 +1946,55 @@
 .bct-word__example {
   border-left: 3px solid var(--border);
   padding-left: 0.75rem;
+}
+
+/* The word being studied: large and centred, with its buttons at the thumb. */
+.word-card {
+  text-align: center;
+}
+
+.word-card--flip {
+  flex: 1;
+  max-height: 32rem;
+  align-content: start;
+  cursor: pointer;
+}
+
+.word-card p {
+  margin-bottom: 0.4rem;
+}
+
+.word-card__zh.word-card__zh[lang] {
+  margin-top: 2.5rem;
+  font-size: 3.4rem;
+  font-weight: 750;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.word-card__sentence.word-card__sentence[lang] {
+  font-size: 1.45rem;
+  font-weight: 750;
+}
+
+.word-card__pinyin {
+  color: var(--secondary-text);
+  font-size: 1.15rem;
+}
+
+.word-card__meaning {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.word-card__example {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.word-card .word-card__example [lang='zh-CN'] {
+  font-size: 1.2rem;
 }
 
 .bct-facts {
@@ -2083,12 +2160,29 @@
   font-size: 1.15rem;
 }
 
-.bct-session__next {
-  position: sticky;
-  bottom: calc(0.75rem + var(--safe-bottom));
+/* Short questions leave the button at the bottom of the screen too. */
+.bct-session {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  padding-bottom: 0;
 }
 
-.bct-word__kind {
+.bct-session__undo {
+  margin-left: auto;
+}
+
+/* A solid bar, so that the text under it does not show around the button. */
+.bct-session__next {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  margin: auto -1rem 0;
+  padding: 0.75rem 1rem calc(0.75rem + var(--safe-bottom));
+  background: var(--background);
+}
+
+.word-card__kind {
   justify-self: start;
 }
 
@@ -2229,8 +2323,10 @@
   height: 1rem;
 }
 
+/* As high as a button, so that nothing moves when one appears. */
 .bct-session__title {
   display: flex;
+  min-height: 44px;
   align-items: center;
   gap: 0.6rem;
 }
@@ -2390,24 +2486,31 @@ summary.today-row::-webkit-details-marker {
 }
 
 .wrong-notes {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.25rem;
+}
+
+.wrong-notes ul {
   display: grid;
   gap: 0.5rem;
-  margin: 0.75rem 0 0;
-  border-top: 1px solid var(--border);
-  padding: 0.75rem 0 0;
+  margin: 0;
+  padding: 0.25rem 0;
   list-style: none;
 }
 
-.wrong-notes li {
+.wrong-notes li,
+.picked-note {
   display: flex;
   gap: 0.6rem;
 }
 
-.wrong-notes strong {
+.wrong-notes strong,
+.picked-note strong {
   flex: none;
 }
 
-.wrong-notes__picked strong {
+.picked-note strong {
   color: var(--error);
 }
 
@@ -2440,4 +2543,45 @@ summary.today-row::-webkit-details-marker {
   margin-left: auto;
   color: var(--secondary-text);
   font-weight: 700;
+}
+
+.solving {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.85rem;
+}
+
+.bct-explanation .solving {
+  margin-top: 0.9rem;
+}
+
+.solving h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+}
+
+.solving__clue {
+  margin: 0 0 0.6rem;
+}
+
+.solving__clue [lang='zh-CN'] {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.solving__clue small {
+  display: block;
+}
+
+.solving ol {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.65;
+}
+
+.fold > summary {
+  min-height: 44px;
+  align-content: center;
+  cursor: pointer;
 }

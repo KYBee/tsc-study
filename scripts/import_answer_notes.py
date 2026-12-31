@@ -1,6 +1,7 @@
 """Merges reviewed note files into data/working/answer-notes-v1.
 
-Usage: import_answer_notes.py <folder> [personal question file]
+Usage: import_answer_notes.py [--how] <folder> [personal question file]
+With --how the folder holds how-*.json (how to solve a question) and only those are merged.
 The folder holds out-*.json (why an option is wrong) and words-*.json (words of a question).
 Files named *-P.json belong to the personal question file, which never enters the repository.
 """
@@ -50,6 +51,58 @@ def check(groups, wrong, words):
             assert all([word['pinyin'], word['ko'], word['example']['pinyin'], word['example']['ko']]), key
 
 
+HOW_FILE = DATA / 'answer-notes-v1' / 'how.json'
+
+
+def strings(value):
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [text for key, item in value.items() if key != 'ko' for text in strings(item)]
+    if isinstance(value, list):
+        return [text for item in value for text in strings(item)]
+    return []
+
+
+def check_how(how, sources):
+    """Every question has its steps, and the quoted words are really in that question."""
+    assert set(how) == set(sources), set(how) ^ set(sources)
+    for key, value in how.items():
+        assert set(value) == {'clue', 'clue_ko', 'steps'}, key
+        assert value['clue'] and any(value['clue'] in text for text in sources[key]), key
+        assert value['clue_ko'] and 2 <= len(value['steps']) <= 3 and all(value['steps']), key
+
+
+def question_sources(groups):
+    return {
+        question['question_id']: strings({**group, 'questions': question})
+        for group in groups
+        for question in group['questions']
+    }
+
+
+def import_how(folder, personal=None):
+    """The folder holds how-*.json; how-P.json belongs to the personal question file."""
+    how = {}
+    for path in sorted(Path(folder).glob('how-*.json')):
+        if path.stem != 'how-P':
+            how.update(read(path))
+    groups = groups_of(read(DATA / 'bct-b-v1' / 'listening.json')) + groups_of(read(DATA / 'bct-b-v1' / 'reading.json'))
+    items = read(DATA / 'tsc-daily-v1' / 'items.json')
+    check_how(how, question_sources(groups) | {item['item_id']: strings(item) for item in items})
+    write(HOW_FILE, dict(sorted(how.items())))
+    print(len(how), 'questions with steps')
+    if personal:
+        value = read(personal)
+        own = read(Path(folder) / 'how-P.json')
+        check_how(own, question_sources(value['groups']))
+        for group in value['groups']:
+            for question in group['questions']:
+                question['how'] = own[question['question_id']]
+        write(personal, value)
+        print('personal:', len(own), 'questions with steps')
+
+
 def main(folder, personal=None):
     folder = Path(folder)
     notes, words = {}, {}
@@ -90,4 +143,7 @@ def main(folder, personal=None):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:])
+    if sys.argv[1] == '--how':
+        import_how(*sys.argv[2:])
+    else:
+        main(*sys.argv[1:])

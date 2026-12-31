@@ -205,6 +205,13 @@ export function mistakesOf(state: StudyState): string[] {
     .sort((first, second) => (last.get(second) ?? -1) - (last.get(first) ?? -1))
 }
 
+/** Questions whose latest answer was right, the latest first. */
+export function solvedOf(state: StudyState): string[] {
+  const missed = new Set(mistakesOf(state))
+  const ids = state.log.map((entry) => entry.id).reverse()
+  return [...new Set(ids)].filter((id) => slotOf(id) !== null && !missed.has(id))
+}
+
 export interface Accuracy {
   right: number
   total: number

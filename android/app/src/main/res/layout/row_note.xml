@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal"
-    android:paddingVertical="5dp">
+    android:paddingVertical="7dp">
 
     <TextView
         android:id="@+id/note_name"
@@ -18,8 +18,8 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
-        android:lineSpacingMultiplier="1.15"
+        android:lineSpacingMultiplier="1.25"
         android:textColor="@color/text"
         android:textLocale="zh-CN"
-        android:textSize="15sp" />
+        android:textSize="16sp" />
 </LinearLayout>

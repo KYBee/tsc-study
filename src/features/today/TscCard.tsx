@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react'
 
 import { Gloss } from '../bct/BctMaterial'
 import type { ItemResult } from '../bct/bctStudy'
+import { SolvingSteps } from './SolvingSteps'
 import { SpeakPractice } from './SpeakPractice'
 import { TSC_KINDS, type TscItem } from './tscDaily'
-import { WrongNotes } from './WrongNotes'
+import { OtherNotes, PickedNote } from './WrongNotes'
 
 const secondsSince = (start: number) => (Date.now() - start) / 1000
 
@@ -84,8 +85,10 @@ export function TscCard({
             <p>
               <strong>{correct ? '맞았습니다' : `틀렸습니다 · 정답 ${item.answer}`}</strong>
             </p>
+            <PickedNote id={item.item_id} picked={correct ? '' : selected} />
             <p>{item.explanation}</p>
-            <WrongNotes
+            <SolvingSteps id={item.item_id} />
+            <OtherNotes
               id={item.item_id}
               keys={item.options.map((option) => option.key)}
               picked={selected}
