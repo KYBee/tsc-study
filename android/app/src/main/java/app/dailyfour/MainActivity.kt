@@ -215,6 +215,9 @@ class MainActivity : Activity() {
         }
 
         @JavascriptInterface
+        fun version(): String = packageManager.getPackageInfo(packageName, 0).versionName.orEmpty()
+
+        @JavascriptInterface
         fun readRecord(key: String) = store.readRecord(key)
 
         @JavascriptInterface

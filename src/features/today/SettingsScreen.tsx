@@ -111,7 +111,7 @@ export function SettingsScreen() {
               setMessage(
                 androidApp()?.addWidget()
                   ? ''
-                  : '홈 화면을 길게 누르고 위젯에서 ‘하루 4문제’를 골라 주세요.',
+                  : '홈 화면을 길게 누르고 위젯에서 ‘짬짬중국어’를 골라 주세요.',
               )
             }
           >
@@ -176,6 +176,7 @@ export function SettingsScreen() {
           />
         </label>
       </section>
+      {androidApp() && <p className="count-label">짬짬중국어 {androidApp()?.version()}</p>}
     </div>
   )
 }

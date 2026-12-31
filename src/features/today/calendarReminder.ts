@@ -29,5 +29,5 @@ export function buildReminder(time: string, startDate: string, url: string) {
 
 export function downloadReminder(time: string, startDate: string) {
   const text = buildReminder(time, startDate, `${window.location.origin}/today`)
-  return saveFile('daily-four.ics', 'text/calendar;charset=utf-8', text)
+  return saveFile('jjamjjam.ics', 'text/calendar;charset=utf-8', text)
 }

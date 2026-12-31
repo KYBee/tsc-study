@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">하루 4문제</string>
-    <string name="widget_name">하루 4문제</string>
-    <string name="widget_description">TSC와 BCT 문제를 홈 화면에서 풉니다.</string>
+    <string name="app_name">짬짬중국어</string>
+    <string name="widget_name">짬짬중국어</string>
+    <string name="widget_description">틈날 때 한 문제, 한 단어</string>
     <string name="title_streak">%1$d일째</string>
     <string name="listen">▶ 듣기</string>
     <string name="open_app">앱에서 풀기</string>

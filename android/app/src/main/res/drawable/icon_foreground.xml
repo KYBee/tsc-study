@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@drawable/icon_image"
-    android:inset="16%" />
+<!-- The mouth of 中 is a speech bubble. Same shapes as public/logo.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M40,38H68A10,10 0 0 1 78,48V59A10,10 0 0 1 68,69H40A10,10 0 0 1 30,59V48A10,10 0 0 1 40,38ZM41,45A4,4 0 0 0 37,49V58A4,4 0 0 0 41,62H67A4,4 0 0 0 71,58V49A4,4 0 0 0 67,45Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M37,62L36,77L51,66Z" />
+    <path android:fillColor="#FFC94A" android:pathData="M54,28A3.5,3.5 0 0 1 57.5,31.5V76.5A3.5,3.5 0 0 1 50.5,76.5V31.5A3.5,3.5 0 0 1 54,28Z" />
+</vector>

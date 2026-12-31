@@ -98,9 +98,10 @@ export function TodayScreen() {
   return (
     <div className="page">
       <header className="hero hero--compact">
-        <p className="eyebrow">
-          TSC·BCT 하루 문제
-          {daysLeft !== null && daysLeft >= 0 && ` · BCT까지 ${daysLeft}일`}
+        <p className="brand">
+          <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" />
+          <strong>짬짬중국어</strong>
+          {daysLeft !== null && daysLeft >= 0 && <span>BCT까지 {daysLeft}일</span>}
         </p>
         <h1>{left === 0 ? '오늘 문제 끝' : `오늘의 ${daily.items.length}문제`}</h1>
       </header>
