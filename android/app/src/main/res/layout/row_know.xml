@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="4dp">
+
+    <TextView android:id="@+id/forget" style="@style/Action.Quiet" android:text="@string/forget" />
+    <TextView android:id="@+id/know" style="@style/Action" android:text="@string/know" />
+</LinearLayout>
